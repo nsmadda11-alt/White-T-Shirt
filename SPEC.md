@@ -82,8 +82,8 @@ Keep when:
 
 Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
 
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
+| Spec ID   | Files             | Issue / PR        | Actual checks and observations                                                 |
+| --------- | ----------------- | ----------------- | ------------------------------------------------------------------------------ |
 | BRAND-001 | public/brand.json | feature/BRAND-001 | npm run check passed; Null Variable identity rendered on studio and storefront |
 
 ## Later
