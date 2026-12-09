@@ -1,0 +1,29 @@
+Plan Portfolio
+Reader and goal
+Reader: A recruiter or hiring manager for applied AI/software engineering roles, including AI Solutions Engineer and Forward Deployed AI Engineer roles from my career research.
+Goal: Help the reader quickly inspect how I build software, organize technical work, and connect projects to user needs. My research found that these roles involve prototyping, iterative problem-solving, and translating workflows into useful software.
+Career research: Role research. This research already counts as portfolio research; I will not make a second comparison report.
+Two portfolio page approaches
+Both approaches will use accurate project claims and link to the same evidence.
+
+A — Project-first (preferred): Brief introduction, then project stories with live pages, repositories, and documentation. Place résumé, LinkedIn, and GitHub links in clear navigation. This gives a technical recruiter direct access to evidence.
+B — Résumé-first: Open with a résumé-style summary, then list projects and links. This is familiar but makes the reader reach the project evidence later.
+Decision and check: I prefer A because the roles I researched emphasize building and deploying practical solutions. A peer will try to find both project stories, my contribution, and the profile/résumé links. I will record whether they can find them and revise the page if needed. This choice still needs peer review.
+Checkable portfolio stories
+Individual T-shirt project: As a recruiter, I want to find the live T-shirt project and its source repository so I can inspect the result and code. Check: Open the published site and repository; confirm both links work and the repository explains the project.
+Shared group project: As a recruiter, I want to identify my contribution to the team project so I can distinguish my work from the team's. Check: Open the shared repository, find noah_madda.md, and follow PR #7, which records my update.
+Career fit: As a recruiter, I want to see why these projects relate to applied AI/software engineering roles so I can assess the connection to my goals. Check: Find the linked career research and compare its role requirements with the project descriptions; do not imply the T-shirt site itself uses AI.
+Professional links: As a recruiter, I want to find my résumé, LinkedIn, and GitHub profile so I can review my background and contact/profile information. Check: Open each link below from the portfolio page.
+Profiles and project repositories
+LinkedIn: Noel Madda. Plan: align the headline and project links with my applied AI/software engineering interests.
+GitHub: nsmadda11-alt. Plan: keep the profile description and pinned repositories focused on relevant project evidence.
+Résumé: Noel Madda résumé. Plan: link it from the portfolio and keep project claims consistent with repository evidence.
+Individual T-shirt repository: White-T-Shirt; published site.
+Shared group repository: collaborative-book-is117. Its README lists Thomas Vivas (@thomasvivas), Sebastian Hernandez (@DecearingApple), Noah Madda (@nsmadda11-alt), and Collin Castillo (@cic7-collab). My documented contribution is noah_madda.md, merged in PR #7.
+Portfolio repository/site: Still to add; I have not identified a separate portfolio project repository or published portfolio site.
+Peer review and submission evidence
+Review request: Ask a classmate to find both project stories, identify my contribution, and locate my profile/résumé links. Record the request, feedback, my decision and reasoning, any linked commit/PR, and verification in a GitHub issue. Ask the reviewer to retry accepted changes before resolving the issue.
+Status: Plan review and feedback issue are still pending. If I cannot get peer feedback, I will document the review request and contact the instructor promptly.
+Current project links: T-shirt repository · T-shirt documentation record · published T-shirt site · T-shirt issues · shared group repository.
+Open questions: Where is the separate portfolio repository/site? Which GitHub issue will hold peer feedback and response? The linked group repository describes a collaborative book, while the assignment calls for a group business project; confirm with the instructor that this is the intended group project.
+Scope and accuracy: The T-shirt repository describes a size selector and temporary demo bag. This Plan does not claim real checkout, order storage, payment, AI functionality, or unsupported product facts. This checkpoint records plans; feature and peer-review evidence must be linked only after it exists.
