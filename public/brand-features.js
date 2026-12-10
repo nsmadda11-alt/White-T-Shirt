@@ -97,7 +97,7 @@
         heroMark.textContent = savedDesign.phrase;
         heroMark.hidden = !savedDesign.phrase;
       }
-    } catch (error) {
+    } catch {
       safelyRemove(DESIGN_KEY);
     }
   }
