@@ -124,7 +124,8 @@
   document.querySelector("[data-save-design]").addEventListener("click", () => {
     const phrase = canvasInput.value.trim().slice(0, 24);
     if (!phrase) {
-      canvasStatus.textContent = "Add a word or phrase before saving your mark.";
+      canvasStatus.textContent =
+        "Add a word or phrase before saving your mark.";
       canvasInput.focus();
       return;
     }
@@ -140,7 +141,9 @@
     }
   });
 
-  document.querySelector("[data-reset-design]").addEventListener("click", () => {
+  document
+    .querySelector("[data-reset-design]")
+    .addEventListener("click", () => {
     safelyRemove(DESIGN_KEY);
     canvasInput.value = "";
     setInk("carbon");
@@ -200,7 +203,9 @@
   document
     .querySelector("[data-close-prompt]")
     .addEventListener("click", () => promptDialog.close());
-  document.querySelector("[data-deal-prompt]").addEventListener("click", nextPrompt);
+  document
+    .querySelector("[data-deal-prompt]")
+    .addEventListener("click", nextPrompt);
   promptDialog.addEventListener("click", (event) => {
     if (event.target === promptDialog) promptDialog.close();
   });
