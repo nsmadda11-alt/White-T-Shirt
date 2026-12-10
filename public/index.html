@@ -5,48 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="An unfinished, neutral T-shirt storefront for the IS117 Brand Studio. Build a brand through deliberate, visible design choices."
+      content="Null Variable storefront Version A — Editorial layout with demo bag, checkout, and persistent order history."
     />
-    <title>Your Brand — neutral storefront starter</title>
+    <title>Null Variable — Storefront (Version A)</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
     <script src="shop.js" defer></script>
   </head>
-  <body>
+  <body data-store-version="Version A (Editorial)">
     <a class="skip-link" href="#main">Skip to content</a>
-    <aside class="starter-notice" aria-label="Starter information">
-      <span
-        ><strong>Unfinished by design.</strong> This is a neutral teaching
-        starter. Replace its identity after your Null Variable decisions.</span
-      >
-      <a href="studio.html"
-        >Enter the studio <span aria-hidden="true">↗</span></a
-      >
+    <aside class="starter-notice" aria-label="A/B test switcher">
+      <span>
+        <strong>Version A (Editorial Layout).</strong> Testing two storefront flows for Review 3.
+      </span>
+      <a href="store-b.html">Switch to Version B (Express Checkout) <span aria-hidden="true">↗</span></a>
     </aside>
+
     <header class="site-header wrap">
-      <a
-        class="brand-link"
-        href="index.html"
-        aria-label="Your Brand storefront home"
-        ><img
-         <span style="font=weight: 700; font-size: 1.25rem; letter spacing: -0.02em;">Null Variable</span>
+      <a class="brand-link" href="index.html" aria-label="Null Variable storefront home">
+        <span style="font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em;">Null Variable</span>
+      </a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link" href="index.html" aria-current="page">Shop</a>
+        <a class="nav-link" href="index.html" aria-current="page">Shop (A)</a>
+        <a class="nav-link" href="store-b.html">Shop (B)</a>
         <a class="nav-link" href="styleguide.html">Style guide</a>
-        <a class="nav-link" href="studio.html"
-          >Studio <span aria-hidden="true">↗</span></a
-        >
+        <a class="nav-link" href="studio.html">Studio <span aria-hidden="true">↗</span></a>
       </nav>
-      <a class="bag-link" href="#demo-bag" aria-label="View demo bag"
-        >Demo bag <span id="bag-count" class="bag-count">0</span></a
-      >
+      <a class="bag-link" href="#demo-bag" aria-label="View demo bag">
+        Demo bag <span id="bag-count" class="bag-count">0</span>
+      </a>
     </header>
 
     <main id="main">
       <section class="product-section wrap" aria-labelledby="product-title">
         <div class="product-visual">
           <div class="visual-label">
-            <span>001 / The starting point</span><span>Unbranded</span>
+            <span>001 / Null Variable Drop</span><span>Limited Demo</span>
           </div>
           <img
             class="shirt-image"
@@ -57,66 +51,76 @@
             fetchpriority="high"
           />
           <div class="image-caption">
-            <span>One product. Room for your point of view.</span
-            ><span aria-hidden="true">↙</span>
+            <span>One product. Room for your point of view.</span>
+            <span aria-hidden="true">↗</span>
           </div>
         </div>
+
         <div class="product-information">
           <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span> Neutral product
-            / demo only
+            <span class="status-dot" aria-hidden="true"></span> Null Variable / Demo Store A
           </p>
           <h1 id="product-title">The syntax hoodie<br />T-shirt.</h1>
-          <p class="product-intro"> A new way to express your looks.</p>
+          <p class="product-intro">A new way to express your looks.</p>
           <p class="muted product-description">
-            This starter has a working product page and room for a brand. Its
-            audience, personality, message, and visual direction are still yours
-            to decide.
+            Heavyweight white cotton blank designed for clean, minimal everyday wear. Select a size and quantity below to test the demo bag and order history.
           </p>
+
           <div class="price-row">
             <p class="price">$100 <span>USD</span></p>
             <span class="micro-label">Fictional demo price</span>
           </div>
+
           <form id="product-form" class="product-form" novalidate>
             <fieldset aria-describedby="size-help size-error">
               <legend>Choose a size</legend>
-              <p id="size-help" class="field-help">
-                Demo sizes: S, M, L, and XL.
-              </p>
+              <p id="size-help" class="field-help">Demo sizes: S, M, L, and XL.</p>
               <div class="size-options">
-                <label class="size-option"
-                  ><input type="radio" name="size" value="S" /><span
-                    >S</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="M" /><span
-                    >M</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="L" /><span
-                    >L</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="XL" /><span
-                    >XL</span
-                  ></label
-                >
+                <label class="size-option">
+                  <input type="radio" name="size" value="S" /><span>S</span>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" value="M" /><span>M</span>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" value="L" /><span>L</span>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" value="XL" /><span>XL</span>
+                </label>
               </div>
               <p id="size-error" class="field-error" role="alert" hidden>
                 Choose a size before adding the shirt to your demo bag.
               </p>
             </fieldset>
+
+            <div style="margin-top: 1rem;">
+              <label for="quantity-input" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">
+                Quantity (1–10)
+              </label>
+              <input
+                id="quantity-input"
+                name="quantity"
+                type="number"
+                min="1"
+                max="10"
+                value="1"
+                style="padding: 0.55rem 0.75rem; width: 110px; border: 1px solid var(--color-line, #ccc); font: inherit;"
+              />
+              <p id="qty-error" class="field-error" role="alert" hidden>
+                Enter a whole quantity between 1 and 10.
+              </p>
+            </div>
+
             <button class="button button-primary add-button" type="submit">
               Add to demo bag <span aria-hidden="true">↗</span>
             </button>
           </form>
+
           <p class="demo-disclaimer">
-            A classroom interaction, using fictional product data. No order,
-            payment, or personal information is collected.
+            A classroom interaction using fictional product data. Demo orders save only to your own browser's localStorage.
           </p>
+
           <dl class="product-facts">
             <div>
               <dt>Color</dt>
@@ -124,70 +128,68 @@
             </div>
             <div>
               <dt>Brand identity</dt>
-              <dd>Not decided yet</dd>
+              <dd>Null Variable</dd>
             </div>
             <div>
-              <dt>Product claims</dt>
-              <dd>None supplied</dd>
+              <dt>Unit price</dt>
+              <dd>$100 USD</dd>
             </div>
           </dl>
         </div>
       </section>
 
-      <section
-        id="demo-bag"
-        class="bag-section wrap"
-        aria-labelledby="bag-title"
-      >
+      <section id="demo-bag" class="bag-section wrap" aria-labelledby="bag-title">
         <div>
-          <p class="eyebrow">A small working interaction</p>
+          <p class="eyebrow">Step 2 · Bag &amp; Demo Checkout</p>
           <h2 id="bag-title">Your demo bag.</h2>
         </div>
         <div class="bag-details">
-          <p
-            id="bag-status"
-            class="bag-message"
-            role="status"
-            aria-live="polite"
-            aria-atomic="true"
-          >
-            Your demo bag is empty. Choose a size to try it.
+          <p id="bag-status" class="bag-message" role="status" aria-live="polite" aria-atomic="true">
+            Your demo bag is empty. Choose a size and quantity to try it.
           </p>
           <ul id="bag-items" class="bag-items"></ul>
+          <p style="font-weight: 700; margin-top: 0.75rem;">
+            Current Total: <span id="bag-total">$0 USD</span>
+          </p>
           <button id="clear-bag" class="text-button" type="button" disabled>
             Empty demo bag
           </button>
-          <p class="field-help">
-            The bag resets when this page reloads. There is no checkout.
-          </p>
-        </div>
-      </section>
 
-      <section class="starter-next wrap" aria-labelledby="next-title">
-        <p class="eyebrow">For the person building this site</p>
-        <h2 id="next-title">The shirt stays.<br />The story is your work.</h2>
-        <div>
-          <p>
-            Choose who this is for, decide what the brand should express, and
-            make those choices visible. Keep the storefront and its
-            <a href="styleguide.html">live style guide</a> in sync.
-          </p>
-          <a class="button button-secondary" href="studio.html"
-            >See the studio brief <span aria-hidden="true">↗</span></a
-          >
+          <hr style="margin: 1.5rem 0; border: 0; border-top: 1px solid var(--color-line, #ddd);" />
+
+          <h3>Place Demo Order (Fake Info Only)</h3>
+          <form id="checkout-form" novalidate style="display: grid; gap: 0.75rem; max-width: 420px; margin-top: 0.75rem;">
+            <div>
+              <label for="customer-name" style="display: block; font-size: 0.85rem; margin-bottom: 0.25rem;">Demo Full Name</label>
+              <input id="customer-name" type="text" placeholder="Jordan Lee" style="width: 100%; padding: 0.55rem; border: 1px solid var(--color-line, #ccc); font: inherit;" />
+            </div>
+            <div>
+              <label for="customer-email" style="display: block; font-size: 0.85rem; margin-bottom: 0.25rem;">Demo Email</label>
+              <input id="customer-email" type="email" placeholder="jordan@example.com" style="width: 100%; padding: 0.55rem; border: 1px solid var(--color-line, #ccc); font: inherit;" />
+            </div>
+            <p id="checkout-error" class="field-error" role="alert" hidden></p>
+            <button class="button button-primary" type="submit">Complete Demo Purchase</button>
+          </form>
+
+          <p id="order-confirmation" role="status" hidden style="margin-top: 1rem; padding: 0.9rem; border: 1px solid var(--color-ink, #111); background: var(--color-soft, #f6f6f6);"></p>
+
+          <hr style="margin: 1.5rem 0; border: 0; border-top: 1px solid var(--color-line, #ddd);" />
+
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h3>Saved Order History (Persists on Reload)</h3>
+            <button id="clear-history" class="text-button" type="button" disabled>Clear history</button>
+          </div>
+          <ul id="order-history-list" style="list-style: none; padding: 0; margin-top: 0.5rem;"></ul>
         </div>
       </section>
     </main>
 
     <footer class="site-footer wrap">
       <p>
-        IS117 Brand Studio <span class="footer-separator"> / </span> Neutral
-        starter
+        IS117 Brand Studio <span class="footer-separator">/</span> Null Variable Storefront (Version A)
       </p>
       <p class="footer-tagline">Fictional product. Real design decisions.</p>
-      <a href="https://github.com/kaw393939/is117-brand-studio#readme"
-        >Project README <span aria-hidden="true">↗</span></a
-      >
+      <a href="store-b.html">Compare with Version B <span aria-hidden="true">↗</span></a>
     </footer>
   </body>
 </html>
