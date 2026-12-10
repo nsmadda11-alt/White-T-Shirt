@@ -1664,3 +1664,320 @@ legend {
     gap: 0.35rem;
   }
 }
+
+
+/* Outlaw blank-canvas hero: a vivid stage with hand-cut label details. */
+.product-section-editorial,
+.product-section-express {
+  --hero-night: #29223f;
+  --hero-pop: #ff765e;
+  --hero-canvas: #e7ef55;
+  --hero-paper: #f5f1e8;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: none;
+  padding: clamp(2.5rem, 6vw, 6rem) max(3rem, calc((100vw - var(--page-width)) / 2 + 3rem));
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(3rem, 7vw, 7rem);
+  align-items: center;
+  overflow: hidden;
+  background: var(--hero-night);
+  color: var(--hero-paper);
+}
+
+.product-section-editorial .product-visual,
+.product-section-express .product-visual {
+  z-index: 1;
+  overflow: visible;
+  background: var(--hero-pop);
+  box-shadow: 14px 14px 0 var(--hero-canvas);
+}
+
+.product-section-editorial .shirt-image,
+.product-section-express .shirt-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: clamp(1.25rem, 3vw, 3rem);
+  aspect-ratio: 800 / 880;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 16px rgb(0 0 0 / 20%));
+}
+
+.product-section-editorial .visual-label,
+.product-section-express .visual-label {
+  z-index: 2;
+  color: var(--hero-night);
+  font-weight: 700;
+}
+
+.product-section-editorial .image-caption,
+.product-section-express .image-caption {
+  position: relative;
+  z-index: 2;
+  border-color: rgb(41 34 63 / 30%);
+  color: var(--hero-night);
+}
+
+.hero-sticker {
+  position: absolute;
+  z-index: 3;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  line-height: 1.15;
+  box-shadow: 5px 6px 0 rgb(41 34 63 / 78%);
+  animation: sticker-arrive 600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.hero-sticker-signal {
+  top: 16%;
+  left: -1.2rem;
+  width: clamp(6rem, 10vw, 8.2rem);
+  aspect-ratio: 1;
+  padding: 0.7rem;
+  border: 2px solid var(--hero-night);
+  border-radius: 50%;
+  background: var(--hero-canvas);
+  color: var(--hero-night);
+  font-size: clamp(0.62rem, 1vw, 0.83rem);
+  transform: rotate(-11deg);
+}
+
+.hero-sticker-signal strong {
+  display: block;
+  color: #a52e38;
+}
+
+.hero-sticker-note {
+  top: 48%;
+  right: -2.2rem;
+  padding: 0.75rem 1rem;
+  background: var(--hero-night);
+  color: var(--hero-paper);
+  font-size: clamp(0.55rem, 0.9vw, 0.7rem);
+  transform: rotate(5deg);
+  animation-delay: 120ms;
+}
+
+.hero-sticker-number {
+  right: 5%;
+  bottom: 12%;
+  width: 6.3rem;
+  height: 6.3rem;
+  padding: 0.5rem;
+  border: 2px solid var(--hero-night);
+  border-radius: 50%;
+  background: var(--hero-paper);
+  color: var(--hero-night);
+  font-size: 0.55rem;
+  transform: rotate(-8deg);
+  animation-delay: 220ms;
+}
+
+.product-section-editorial .product-information,
+.product-section-express .product-information {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  padding-block: 0;
+}
+
+.product-section-editorial .eyebrow,
+.product-section-express .eyebrow {
+  color: var(--hero-canvas);
+}
+
+.product-section-editorial .status-dot,
+.product-section-express .status-dot {
+  background: var(--hero-pop);
+}
+
+.product-section-editorial .product-information h1,
+.product-section-express .product-information h1 {
+  max-width: 10ch;
+  margin-top: 1.4rem;
+  font-size: clamp(3.5rem, 7.3vw, 7.4rem);
+  text-wrap: balance;
+}
+
+.product-section-editorial .product-intro,
+.product-section-express .product-intro {
+  max-width: 32rem;
+  margin-top: 1.35rem;
+  color: var(--hero-paper);
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+}
+
+.hero-make-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.1rem;
+  padding: 0.62rem 0.85rem;
+  border: 1px solid var(--hero-canvas);
+  color: var(--hero-canvas);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.hero-make-link:hover {
+  transform: translateY(-3px);
+  background: var(--hero-canvas);
+  color: var(--hero-night);
+}
+
+.product-section-editorial .product-description,
+.product-section-express .product-description {
+  margin-top: 1.25rem;
+  color: rgb(245 241 232 / 72%);
+}
+
+.product-section-editorial .price-row,
+.product-section-express .price-row {
+  border-color: rgb(245 241 232 / 32%);
+}
+
+.product-section-editorial .price-row .micro-label,
+.product-section-express .price-row .micro-label {
+  color: rgb(245 241 232 / 64%);
+}
+
+.product-section-editorial .offer-clarity,
+.product-section-express .offer-clarity {
+  border-color: rgb(245 241 232 / 30%);
+  background: rgb(245 241 232 / 8%);
+}
+
+.product-section-editorial .offer-clarity-icon,
+.product-section-express .offer-clarity-icon {
+  color: var(--hero-canvas);
+}
+
+.product-section-editorial .offer-clarity-label,
+.product-section-express .offer-clarity-label,
+.product-section-editorial .field-help,
+.product-section-express .field-help {
+  color: rgb(245 241 232 / 68%);
+}
+
+.product-section-editorial .size-option span,
+.product-section-express .size-option span {
+  border-color: rgb(245 241 232 / 38%);
+  background: transparent;
+  color: var(--hero-paper);
+}
+
+.product-section-editorial .size-option input:checked + span,
+.product-section-express .size-option input:checked + span {
+  border-color: var(--hero-canvas);
+  background: var(--hero-canvas);
+  color: var(--hero-night);
+}
+
+.product-section-editorial .size-option input:hover + span,
+.product-section-express .size-option input:hover + span {
+  border-color: var(--hero-pop);
+}
+
+.product-section-editorial .button-primary,
+.product-section-express .button-primary {
+  border-color: var(--hero-canvas);
+  background: var(--hero-canvas);
+  color: var(--hero-night);
+}
+
+.product-section-editorial .button-primary:hover,
+.product-section-express .button-primary:hover {
+  border-color: var(--hero-paper);
+  background: var(--hero-paper);
+}
+
+.product-section-editorial .demo-disclaimer,
+.product-section-express .demo-disclaimer,
+.product-section-editorial .product-facts dt,
+.product-section-express .product-facts dt {
+  color: rgb(245 241 232 / 66%);
+}
+
+.product-section-editorial .product-facts div,
+.product-section-express .product-facts div {
+  border-color: rgb(245 241 232 / 28%);
+}
+
+@keyframes sticker-arrive {
+  from { opacity: 0; translate: 0 14px; scale: 0.82; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
+}
+
+@media (max-width: 900px) {
+  .product-section-editorial,
+  .product-section-express {
+    padding-inline: 2rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: 2.5rem;
+  }
+
+  .hero-sticker-signal {
+    left: -1rem;
+  }
+
+  .hero-sticker-note {
+    right: -1.3rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .product-section-editorial,
+  .product-section-express {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    padding: 2.5rem 1.5rem 3.5rem;
+  }
+
+  .product-section-editorial .product-visual,
+  .product-section-express .product-visual {
+    width: calc(100% - 0.75rem);
+    margin-inline: auto;
+  }
+
+  .hero-sticker-signal {
+    top: 12%;
+    left: -0.7rem;
+  }
+
+  .hero-sticker-note {
+    right: -1rem;
+  }
+
+  .hero-sticker-number {
+    right: 2%;
+    bottom: 13%;
+    width: 5rem;
+    height: 5rem;
+    font-size: 0.48rem;
+  }
+
+  .product-section-editorial .product-information h1,
+  .product-section-express .product-information h1 {
+    max-width: 12ch;
+    font-size: clamp(3.2rem, 13vw, 5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-sticker {
+    animation: none;
+  }
+
+  .hero-make-link {
+    transition: none;
+  }
+}
