@@ -23,7 +23,9 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
     .click();
   await expect(page.locator("#bag-count")).toHaveText("1");
   await expect(page.locator("#bag-status")).toContainText("M");
-  await expect(page.locator("#bag-items")).toContainText("The syntax T-shirt");
+  await expect(page.locator("#bag-items")).toContainText(
+    "For everyone and anytime",
+  );
   await page.locator('input[name="size"][value="L"]').check();
   await page
     .getByRole("button", { name: "Add to demo bag", exact: true })
@@ -35,6 +37,26 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
   await expect(page.locator("#bag-count")).toHaveText("0");
   await page.reload();
   await expect(page.locator("#bag-count")).toHaveText("0");
+});
+
+test("all storefront versions share the grounded product copy and demo disclaimer", async ({
+  page,
+}) => {
+  for (const route of ["/", "/version-b.html", "/store-b.html"]) {
+    await page.goto(route);
+    await expect(page.locator("#product-title")).toHaveText(
+      "For everyone and anytime",
+    );
+    await expect(page.locator(".product-intro")).toHaveText(
+      "A simple white tee for the plans and routines that make up everyday life.",
+    );
+    await expect(page.locator(".product-description")).toHaveText(
+      "Just a plain white T-shirt for this classroom demo. We have not provided material, measurement, or fit details.",
+    );
+    await expect(page.locator(".micro-label")).toHaveText(
+      "Fictional demo price",
+    );
+  }
 });
 
 test("Version B puts the fit information first and keeps the shared product data", async ({

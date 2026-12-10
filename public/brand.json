@@ -4,9 +4,9 @@
   "description": "Engineered for developers and creators who value pure utility and clean design.",
   "accentColor": "#000000",
   "product": {
-    "name": "The syntax T-shirt",
-    "intro": "A new way to express your looks.",
-    "description": "A plain white T-shirt for this classroom demo. No additional material, measurement, or fit details are provided.",
+    "name": "For everyone and anytime",
+    "intro": "A simple white tee for the plans and routines that make up everyday life.",
+    "description": "Just a plain white T-shirt for this classroom demo. We have not provided material, measurement, or fit details.",
     "priceCents": 10000,
     "currency": "USD",
     "sizes": ["S", "M", "L", "XL"],
