@@ -6,10 +6,14 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- Stage: Review 4 — Improve — T-shirt.
-- Current feature: Clarify Version A's offer, shopping controls, demo checkout, and saved history.
-- Status: Version A selected for launch; uncoached classmate observations remain unrecorded.
-- Next small step: Run the uncoached classmate task and record actual hesitation or questions.
+- Stage: Review 4 — Improve — T-shirt, with the Outlaw brand extension in progress.
+- Current feature: Add three original browser-local maker features: Canvas Lab, Prompt Contraband, and Personal Field Note.
+- Status: Version A remains the launch choice. The selected audience is independent creatives and makers seeking a blank canvas for self-expression; the archetype is Outlaw. The visual direction, final brand brief, and uncoached classmate observations remain in progress.
+- Next small step: Review PR #15, then test the storefront with an uncoached classmate and record their feedback while finishing the brand brief.
+- Stage: Audience and primary archetype selected; visual direction and final brand brief remain in progress.
+- Current feature: `BRAND-001` — first branded storefront and live style guide.
+- Status: Scope in progress on issue [#8](https://github.com/nsmadda11-alt/White-T-Shirt/issues/8) and branch `feature/BRAND-001-outlaw-20261210`.
+- Next small decision: Choose which hero direction better serves the selected audience and explain one visible detail.
 
 ## Product boundary
 
@@ -17,43 +21,41 @@ The product is the same white T-shirt throughout the comparison. The baseline of
 
 ## Audience hypotheses
 
-The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
+The primary need guides the page. The selected audience and need are learner choices; they remain assumptions until supported by real audience feedback.
 
-| Tiny card                             | Primary audience          | Secondary audience        |
-| ------------------------------------- | ------------------------- | ------------------------- |
-| Person in a concrete situation        | Not chosen yet            | Not chosen yet            |
-| Goal or meaning they seek             | Not chosen yet            | Not chosen yet            |
-| Concern before choosing               | Not chosen yet            | Not chosen yet            |
-| What the page should help them decide | Not chosen yet            | Not chosen yet            |
-| Evidence or assumption                | Assumption; not validated | Assumption; not validated |
+| Tiny card                             | Primary audience                                      | Secondary audience        |
+| ------------------------------------- | ----------------------------------------------------- | ------------------------- |
+| Person in a concrete situation        | Independent creatives and makers                      | Not chosen yet            |
+| Goal or meaning they seek             | A blank canvas for self-expression                     | Not chosen yet            |
+| Concern before choosing               | Not chosen yet                                        | Not chosen yet            |
+| What the page should help them decide | Not chosen yet                                        | Not chosen yet            |
+| Evidence or assumption                | Learner choice; assumption, not validated             | Assumption; not validated |
 
 ## Early brand brief
 
-| Decision                                 | Agreement      |
-| ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
+| Decision                                 | Agreement |
+| ---------------------------------------- | --------- |
+| Brand name                               | Not chosen yet; current site uses Null Variable |
 | One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | Not chosen yet |
+| Primary archetype: the brand's character | The Outlaw (learner-selected) |
 | Three voice traits                       | Not chosen yet |
-| One example line in this voice           | Not chosen yet |
+| One example line in this voice           | AI draft in previews: “A blank canvas. No default.” Not approved. |
 | Learner's predicted audience effect      | Not chosen yet |
 
 ## Visual decision
 
-Compare two small hero previews before building the whole page. Hold the product, headline, supporting copy, and action identical. Use specific real design references and annotate visual choices, intended effect, and risk.
-
-A simple original SVG wordmark is enough. Show small-size and one-color presentations; they may use the same asset when it works.
+Both previews use the same white T-shirt, AI-drafted headline/support/action, product price label, and size-choice link. The copy remains a proposal, not a final learner decision.
 
 | Item                                              | Agreement or evidence |
 | ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | Not chosen yet        |
-| Modernist preview, reference, and annotations     | Not chosen yet        |
-| Postmodernist preview, reference, and annotations | Not chosen yet        |
-| Chosen direction and reason                       | Not chosen yet        |
-| Original SVG logo                                 | Not chosen yet        |
-| Monochrome and small-size variants                | Not chosen yet        |
-| Logo review at actual use size                    | Not checked yet       |
-| Shared palette, typography, spacing, and assets   | Not chosen yet        |
+| Shared headline / support / action                | AI draft: “A blank canvas. No default.” / plain white tee for independent creatives and makers seeking space for their point of view / “Choose a demo size.” |
+| Modernist preview, reference, and annotations     | Draft in [outlaw-hero-directions.html](public/explorations/outlaw-hero-directions.html); Edward McKnight Kauffer, *Drawing* (1934), V&A no. E.3770-2004. Grid, angular framing, hard rules, one warning-red signal. Intended to make the message read as a challenge to a default uniform; risk: could feel severe or technical. [V&A reference](https://www.vam.ac.uk/articles/what-was-modernism). |
+| Postmodernist preview, reference, and annotations | Same file; Martine Bedin (for Memphis), *Super lamp prototype* (1981), V&A no. M.1-2011. Layered labels, tilted stamp, bright color collisions, playful shapes. Intended to invite creative self-expression; risk: clutter may distract from the shirt or controls. [V&A reference](https://www.vam.ac.uk/articles/what-is-postmodernism). |
+| Chosen direction and reason                       | Not chosen yet |
+| Original SVG logo                                 | Not chosen yet |
+| Monochrome and small-size variants                | Not chosen yet |
+| Logo review at actual use size                    | Not checked yet |
+| Shared palette, typography, spacing, and assets   | Exploratory only; final system not chosen yet |
 
 ## Ethical persuasion
 
