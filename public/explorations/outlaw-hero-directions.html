@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outlaw White Tee — Hero Direction Study</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #171715;
+      --paper: #f4f0e6;
+      --muted: #5b5a53;
+      --red: #df3c21;
+      --blue: #2039c7;
+      --yellow: #f3df42;
+      --pink: #f4a8b9;
+      font-family: Arial, Helvetica, sans-serif;
+      font-synthesis: none;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #d9d5cb;
+      line-height: 1.5;
+    }
+    a { color: inherit; }
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 1.5rem;
+      padding: clamp(1.25rem, 4vw, 3rem);
+      border-bottom: 1px solid #aaa69d;
+      background: #f8f6f0;
+    }
+    .masthead h1 { max-width: 14ch; margin: 0; font-size: clamp(1.8rem, 4vw, 3.1rem); line-height: .98; letter-spacing: -.045em; }
+    .masthead p { max-width: 48ch; margin: 0; color: #4c4a44; }
+    main { max-width: 1500px; margin: 0 auto; padding: clamp(1rem, 3vw, 2.5rem); }
+    .options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2.25rem); }
+    .option { min-width: 0; }
+    .option-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0 0 .7rem; }
+    .option-heading h2 { margin: 0; font-size: 1.15rem; }
+    .option-heading span { font: 700 .72rem/1.2 "Courier New", monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .preview {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+      min-height: 455px;
+      overflow: hidden;
+    }
+    .preview-product { position: relative; display: grid; place-items: center; min-width: 0; overflow: hidden; }
+    .preview-product img { display: block; width: 100%; max-height: 410px; object-fit: contain; }
+    .product-index { position: absolute; top: 1rem; left: 1rem; z-index: 2; font: 700 .65rem/1.2 "Courier New", monospace; letter-spacing: .08em; }
+    .price-note { position: absolute; right: .8rem; bottom: .65rem; font: 700 .62rem/1.2 "Courier New", monospace; letter-spacing: .06em; text-transform: uppercase; }
+    .preview-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(1.1rem, 2vw, 2rem); }
+    .archetype { margin: 0 0 1rem; font: 700 .68rem/1.2 "Courier New", monospace; letter-spacing: .12em; text-transform: uppercase; }
+    .preview-copy h3 { max-width: 9ch; margin: 0 0 1rem; font-size: clamp(2rem, 3.4vw, 3.5rem); line-height: .91; letter-spacing: -.055em; }
+    .support-copy { max-width: 31ch; margin: 0 0 1.3rem; font-size: clamp(.95rem, 1.2vw, 1.08rem); }
+    .action {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: .7rem;
+      padding: .85rem 1rem;
+      border: 2px solid currentColor;
+      font-size: .86rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .action span { font-size: 1.1rem; }
+    .notes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .9rem 1.25rem;
+      padding: 1rem 0 0;
+      font-size: .82rem;
+    }
+    .notes p { margin: 0; }
+    .notes strong { display: block; margin-bottom: .2rem; font: 700 .65rem/1.3 "Courier New", monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .source { grid-column: 1 / -1; color: #47443e; }
+    .source a { font-weight: 700; }
+    .modern .preview { border: 2px solid var(--ink); background: var(--paper); }
+    .modern .preview-product { background-color: #dfe2d7; border-right: 2px solid var(--ink); }
+    .modern .preview-product::before,
+    .modern .preview-product::after { content: ""; position: absolute; z-index: 1; pointer-events: none; }
+    .modern .preview-product::before { inset: 12% 9%; border: 1px solid rgba(23,23,21,.42); }
+    .modern .preview-product::after { top: 0; bottom: 0; left: 50%; border-left: 1px solid rgba(23,23,21,.25); }
+    .modern .product-index { padding: .32rem .45rem; color: white; background: var(--ink); }
+    .modern .price-note { color: var(--red); }
+    .modern .archetype { color: var(--red); }
+    .modern .preview-copy h3 { text-transform: uppercase; }
+    .modern .action { color: white; background: var(--ink); border-color: var(--ink); }
+    .modern .action:hover { color: var(--ink); background: var(--yellow); }
+    .postmodern .preview { background: var(--blue); border: 3px solid var(--ink); box-shadow: 9px 9px 0 var(--ink); }
+    .postmodern .preview-product { background: var(--yellow); border-right: 3px solid var(--ink); }
+    .postmodern .preview-product img { position: relative; z-index: 1; transform: rotate(-3deg) scale(.92); }
+    .postmodern .preview-product::before { content: ""; position: absolute; width: 65%; aspect-ratio: 1; top: 18%; left: 24%; border: 12px solid var(--pink); border-radius: 50%; }
+    .postmodern .preview-product::after { content: "NO DEFAULT"; position: absolute; z-index: 2; left: 8%; bottom: 15%; padding: .45rem .65rem; color: var(--ink); background: var(--pink); border: 2px solid var(--ink); font: 900 .8rem/1 "Arial Black", Arial, sans-serif; transform: rotate(-8deg); }
+    .postmodern .product-index { top: 1.15rem; left: 1rem; padding: .35rem .5rem; background: white; transform: rotate(3deg); }
+    .postmodern .price-note { color: var(--yellow); }
+    .postmodern .preview-copy { color: white; }
+    .postmodern .archetype { display: inline-block; align-self: flex-start; padding: .35rem .55rem; color: var(--ink); background: var(--pink); transform: rotate(-2deg); }
+    .postmodern .preview-copy h3 { max-width: 9ch; color: var(--yellow); }
+    .postmodern .support-copy { color: #fff; }
+    .postmodern .action { color: var(--ink); background: var(--yellow); border-color: var(--ink); box-shadow: 4px 4px 0 var(--pink); }
+    .postmodern .action:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--pink); }
+    .closing-note { margin: 2rem 0 0; padding: 1rem 1.2rem; border-left: 5px solid var(--red); background: #f8f6f0; color: #34322d; }
+    @media (max-width: 900px) {
+      .options { grid-template-columns: 1fr; }
+      .preview { min-height: 420px; }
+      .preview-copy h3 { font-size: clamp(2.2rem, 7vw, 3.5rem); }
+    }
+    @media (max-width: 560px) {
+      .masthead { display: block; }
+      .masthead p { margin-top: 1rem; }
+      .preview { grid-template-columns: 1fr; }
+      .preview-product img { max-height: 290px; }
+      .preview-copy { min-height: 300px; }
+      .notes { grid-template-columns: 1fr; }
+      .source { grid-column: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <h1>Null Variable<br>Outlaw direction study</h1>
+    <p>Two original visual routes for the same plain white tee. Both use the same message, product, and action; the difference is how each direction makes self-expression feel.</p>
+  </header>
+  <main>
+    <div class="options">
+      <article class="option modern">
+        <div class="option-heading"><h2><a href="#modernist">01 — Modernist: the deliberate break</a></h2><span>Order, then disruption</span></div>
+        <section class="preview" id="modernist" aria-label="Modernist Outlaw hero preview">
+          <div class="preview-product">
+            <span class="product-index">OBJECT 001 / WHITE TEE</span>
+            <img src="../assets/white-shirt.svg" alt="Plain white, unbranded short-sleeved T-shirt">
+            <span class="price-note">$100 USD · fictional demo price</span>
+          </div>
+          <div class="preview-copy">
+            <p class="archetype">The Outlaw / make your own rules</p>
+            <h3>A blank canvas.<br>No default.</h3>
+            <p class="support-copy">A plain white tee for independent creatives and makers who want a space for their own point of view.</p>
+            <a class="action" href="../index.html#product-form">Choose a demo size <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+        <div class="notes">
+          <p><strong>Design moves</strong>Strict grid, angular framing, hard black rules, and one warning-red signal create a clear system with a visible break in it.</p>
+          <p><strong>Audience effect</strong>The message reads like a challenge to the default uniform; the shirt stays the quiet blank canvas.</p>
+          <p><strong>Risk</strong>The ordered layout could feel severe or too technical for a creative audience.</p>
+          <p class="source"><strong>Reference</strong>Edward McKnight Kauffer, <em>Drawing</em>, 1934, V&amp;A Museum no. E.3770-2004. The preview borrows the reference’s strong geometric contrast and directional composition, not its artwork. <a href="https://www.vam.ac.uk/articles/what-was-modernism" target="_blank" rel="noopener">V&amp;A: What was Modernism?</a></p>
+        </div>
+      </article>
+
+      <article class="option postmodern">
+        <div class="option-heading"><h2><a href="#postmodernist">02 — Postmodernist: remix the uniform</a></h2><span>Play, clash, reclaim</span></div>
+        <section class="preview" id="postmodernist" aria-label="Postmodernist Outlaw hero preview">
+          <div class="preview-product">
+            <span class="product-index">OBJECT 001 / WHITE TEE</span>
+            <img src="../assets/white-shirt.svg" alt="Plain white, unbranded short-sleeved T-shirt">
+            <span class="price-note">$100 USD · fictional demo price</span>
+          </div>
+          <div class="preview-copy">
+            <p class="archetype">The Outlaw / make your own rules</p>
+            <h3>A blank canvas.<br>No default.</h3>
+            <p class="support-copy">A plain white tee for independent creatives and makers who want a space for their own point of view.</p>
+            <a class="action" href="../index.html#product-form">Choose a demo size <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+        <div class="notes">
+          <p><strong>Design moves</strong>Layered labels, a tilted stamp, loud color collisions, and playful shapes turn the navigation and product card into a collage.</p>
+          <p><strong>Audience effect</strong>The page feels more like a creative statement, inviting makers to add their own meaning to a basic.</p>
+          <p><strong>Risk</strong>Too many collisions could distract from the shirt or make the buying controls harder to scan.</p>
+          <p class="source"><strong>Reference</strong>Martine Bedin (for Memphis), <em>Super lamp prototype</em>, 1981, V&amp;A Museum no. M.1-2011. The preview responds to its playful object/lighting contradiction and bold color relationships without copying the lamp. <a href="https://www.vam.ac.uk/articles/what-is-postmodernism" target="_blank" rel="noopener">V&amp;A: What is Postmodernism?</a></p>
+        </div>
+      </article>
+    </div>
+    <p class="closing-note"><strong>Product and claims stay consistent:</strong> this is a plain white T-shirt prototype with a clearly fictional $100 demo price. The repository does not supply verified fabric, measurement, fit, or shipping details. The button points to the existing size selector.</p>
+  </main>
+</body>
+</html>
