@@ -27,6 +27,14 @@ test("serves the storefront and shared stylesheet with useful MIME types", async
   const page = await fetch(base);
   assert.equal(page.status, 200);
   assert.match(page.headers.get("content-type"), /text\/html/);
+  for (const route of ["/version-b.html", "/build-ab.html"]) {
+    const response = await fetch(`${base}${route}`);
+    assert.equal(response.status, 200, route);
+    assert.match(response.headers.get("content-type"), /text\/html/, route);
+  }
+  const product = await fetch(`${base}/brand.json`);
+  assert.match(product.headers.get("content-type"), /application\/json/);
+  assert.equal((await product.json()).product.priceCents, 10000);
   const css = await fetch(`${base}/styles.css`);
   assert.equal(css.status, 200);
   assert.match(css.headers.get("content-type"), /text\/css/);

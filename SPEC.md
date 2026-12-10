@@ -13,7 +13,7 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Product boundary
 
-The product is the same white T-shirt throughout the comparison. The baseline offers a size selector and temporary demo bag. No real orders, payment, accounts, or persistence. Keep product facts stable between directions; do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
+The product is the same white T-shirt throughout the comparison. The baseline offers a size selector and temporary demo bag. There are no real orders, payment, customer accounts, or server persistence. Review 3 adds only browser-local demo order history. Keep product facts stable between directions; do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
 
 ## Audience hypotheses
 
@@ -104,8 +104,8 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 
 Both approaches use the same white T-shirt, product facts, price, size choices, and simulated checkout.
 
-- **A — Size guide first:** Show the product, price, size guide, and size choices together.
-- **B — Fit explanation first:** Show a short fit explanation, then the same product and shopping controls.
+- **A — Product and size details together:** Show the product, price, available demo size labels, and shopping controls together; the demo bag follows below.
+- **B — Fit information first:** Explain the limits of available size information before showing the same product and shopping controls.
 - **Comparison:** Ask a peer to find the fit information, choose a size, review the order, and complete the demo checkout in each version. Record where they hesitate or ask questions. Keep the offer and wording steady; note that the order of information changes.
 
 ### User stories, features, and checks
@@ -129,14 +129,14 @@ Ask your classmate to choose one story from your plan and explain how they would
    Check: Missing required information shows an error. Valid information produces a confirmation. No real payment is taken.
 
 5. **As a shopper, I want my demo order saved so I can confirm it was recorded.**
-   Feature: Working SQLite backend.
-   Check: Complete a valid simulated order, confirm it appears in SQLite, close and reopen the app, and confirm the record remains.
+   Feature: Browser-local `localStorage` history shared by both storefront versions.
+   Check: Complete valid simulated orders in both versions, reload, and confirm both unique references and totals remain visible in either version.
 
 ### Scope and status
 
-- **Included:** One plain white T-shirt, Null Variable developer branding, the two fit-information approaches, size and quantity selection, order summary, simulated checkout, and SQLite order storage.
+- **Included:** One plain white T-shirt, Null Variable developer branding, two fit-information approaches, size and quantity selection, order summary, simulated checkout, and browser-local order history.
 - **Not claimed:** Real payment, real order fulfillment, or unsupported claims about fit, materials, delivery, or popularity.
-- **Status:** Planned; checks to be run during implementation.
+- **Status:** A/B storefronts and browser-local demo checkout implemented; automated checks pass. Uncoached comparison and final version choice remain pending.
 
 ## Plan Portfolio
 
@@ -177,7 +177,7 @@ Both approaches will use accurate project claims and link to the same evidence.
 - **Current project links:** [T-shirt repository](https://github.com/nsmadda11-alt/White-T-Shirt) · [T-shirt documentation record](https://github.com/nsmadda11-alt/White-T-Shirt/blob/feature/BRAND-001/SPEC.md#plan) · [published T-shirt site](https://nsmadda11-alt.github.io/White-T-Shirt/) · [T-shirt issues](https://github.com/nsmadda11-alt/White-T-Shirt/issues) · [shared group repository](https://github.com/thomasvivas/collaborative-book-is117).
 - **Open questions:** Where is the separate portfolio repository/site? Which GitHub issue will hold peer feedback and response? The linked group repository describes a collaborative book, while the assignment calls for a group business project; confirm with the instructor that this is the intended group project.
 
-**Scope and accuracy:** The T-shirt repository describes a size selector and temporary demo bag. This Plan does not claim real checkout, order storage, payment, AI functionality, or unsupported product facts. This checkpoint records plans; feature and peer-review evidence must be linked only after it exists.
+**Scope and accuracy:** The Review 3 demo checkout does not claim real payment, backend order storage, fulfillment, AI functionality, or unsupported product facts. Human comparison evidence must be linked only after it exists.
 
 ## Build A/B Update (Review 3)
 
@@ -210,3 +210,13 @@ Both approaches will use accurate project claims and link to the same evidence.
 ### Peer Feedback & Review Status
 
 - [Record any GitHub feedback items, your decision—fix, investigate, save for later, or decline—with reasoning, linked commit/PR/issue numbers, and retry requests; or note if waiting on a reviewer and whether Professor Williams was contacted.]
+
+## Review 3 — Build A/B — T-shirt
+
+- **Version A:** [public/index.html](public/index.html) — editorial product and shopping layout.
+- **Version B:** [public/version-b.html](public/version-b.html) — fit-information-first layout; it states that measurements and fit guidance are not available.
+- **Shared behavior/data:** [public/shop.js](public/shop.js), [public/brand.json](public/brand.json), and [public/styles.css](public/styles.css). Demo orders are saved only in browser `localStorage`; no server receives checkout information.
+- **Project record:** [public/build-ab.html](public/build-ab.html) includes setup, links, automated results, the order-reload notes, and uncoached comparison fields.
+- **Automated verification:** `npm run check` — passed: formatting, ESLint, HTML validation, Stylelint, 7 server tests, and 19 Chromium browser tests. See [browser tests](tests/browser/studio.spec.js) for Version B, invalid inputs, unique totals, and order-history persistence across reloads and versions.
+- **Uncoached classmate notes:** Not recorded yet.
+- **Final version choice and learner rationale:** Not chosen yet; decide after a real comparison.

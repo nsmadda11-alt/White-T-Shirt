@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Review 3 Build A/B record for the Null Variable T-shirt storefront."
+    />
+    <title>Review 3 Build A/B — Null Variable</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand-link brand-wordmark" href="index.html">Null Variable</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Shop (A)</a>
+        <a class="nav-link" href="version-b.html">Shop (B)</a>
+        <a class="nav-link" href="build-ab.html" aria-current="page"
+          >Build A/B</a
+        >
+      </nav>
+      <a
+        class="button button-secondary"
+        href="https://github.com/nsmadda11-alt/White-T-Shirt"
+        >GitHub repository</a
+      >
+    </header>
+
+    <main id="main">
+      <section class="page-hero wrap" aria-labelledby="report-title">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span> Review 3 / Build
+          A/B / T-shirt
+        </p>
+        <h1 id="report-title">Same shirt.<br />Two ways in.</h1>
+        <p class="hero-summary">
+          Both pages use the same product, price, sizes, shared CSS, bag, and
+          browser-local demo checkout. Their difference is the order and
+          emphasis of information, not a different offer.
+        </p>
+      </section>
+
+      <section class="ab-report-section wrap" aria-labelledby="versions-title">
+        <div class="section-heading">
+          <span class="section-number">01 / Compare</span>
+          <h2 id="versions-title">Open either live version.</h2>
+        </div>
+        <div class="ab-version-grid">
+          <article class="ab-version-card">
+            <p class="eyebrow">Version A / Editorial</p>
+            <h3>Product story alongside the item.</h3>
+            <p>
+              The product image and shopping details share the opening
+              two-column layout; the demo bag follows below.
+            </p>
+            <a class="button button-primary" href="index.html"
+              >Open Version A <span aria-hidden="true">↗</span></a
+            >
+          </article>
+          <article class="ab-version-card">
+            <p class="eyebrow">Version B / Fit information first</p>
+            <h3>Known size details before the item.</h3>
+            <p>
+              A fit-information panel leads. It states the limits of the
+              available data before the same product and shopping controls.
+            </p>
+            <a class="button button-primary" href="version-b.html"
+              >Open Version B <span aria-hidden="true">↗</span></a
+            >
+          </article>
+        </div>
+        <p class="guide-note">
+          Version B does not invent measurements or fit claims: it explains that
+          only demo size labels are available.
+        </p>
+      </section>
+
+      <section class="ab-report-section wrap" aria-labelledby="setup-title">
+        <div class="section-heading">
+          <span class="section-number">02 / Run it</span>
+          <h2 id="setup-title">Repository &amp; setup.</h2>
+        </div>
+        <div class="ab-report-content">
+          <p>
+            <a href="https://github.com/nsmadda11-alt/White-T-Shirt"
+              >nsmadda11-alt/White-T-Shirt</a
+            >
+            ·
+            <a
+              href="https://github.com/nsmadda11-alt/White-T-Shirt/blob/feature/BRAND-001/README.md#start-here"
+              >README setup instructions</a
+            >
+          </p>
+          <ol class="ab-steps">
+            <li>Use Node.js 22.16+ on the 22 LTS line, or Node.js 24+.</li>
+            <li>From the cloned repository, run <code>npm ci</code>.</li>
+            <li>Run <code>npm run dev</code> and open its printed address.</li>
+            <li>Run <code>npm run check</code> for the prepared validation.</li>
+          </ol>
+          <p class="demo-disclaimer">
+            The checkout accepts fictional demo information only. It does not
+            send orders, take payment, or store data on a server.
+          </p>
+        </div>
+      </section>
+
+      <section class="ab-report-section wrap" aria-labelledby="checks-title">
+        <div class="section-heading">
+          <span class="section-number">03 / Verify</span>
+          <h2 id="checks-title">Automated checks.</h2>
+        </div>
+        <div class="ab-report-content">
+          <dl class="ab-results">
+            <div>
+              <dt>Command</dt>
+              <dd><code>npm run check</code></dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>
+                Passed: 7 server tests and 19 Chromium browser tests; formatting
+                and all lint checks passed.
+              </dd>
+            </div>
+            <div>
+              <dt>Coverage</dt>
+              <dd>
+                Formatting, ESLint, HTML validation, Stylelint, server tests,
+                and Chromium/axe browser tests.
+              </dd>
+            </div>
+          </dl>
+          <p>
+            Automated checks cover code and specified browser behavior. They do
+            not establish customer preference or complete accessibility.
+          </p>
+        </div>
+      </section>
+
+      <section class="ab-report-section wrap" aria-labelledby="reload-title">
+        <div class="section-heading">
+          <span class="section-number">04 / Order history</span>
+          <h2 id="reload-title">Demo order reload notes.</h2>
+        </div>
+        <div class="ab-report-content">
+          <p>
+            Automated browser journey: clear the demo history, place a Version A
+            order with a selected size, quantity, and fictional name/email;
+            reload, open Version B, then place a second order there.
+          </p>
+          <p>
+            Assertions verify each confirmation has a unique reference and
+            calculated total, and that both versions can read both saved records
+            after reload. The records use this browser's shared
+            <code>localStorage</code> key; clearing browser storage removes
+            them.
+          </p>
+          <p class="draft-label">
+            Automated observation only; no classmate test is claimed.
+          </p>
+        </div>
+      </section>
+
+      <section class="ab-report-section wrap" aria-labelledby="classmate-title">
+        <div class="section-heading">
+          <span class="section-number">05 / Human comparison</span>
+          <h2 id="classmate-title">Uncoached classmate notes.</h2>
+        </div>
+        <div class="ab-report-content">
+          <p>
+            No classmate observation has been recorded yet. Use the same task in
+            both versions and avoid explaining the layout before the person
+            tries it.
+          </p>
+          <p>
+            <strong>Uncoached task:</strong> Choose a size, set quantity to 2,
+            review the total, complete a demo order using fictional information,
+            and find it in the saved history.
+          </p>
+          <dl class="ab-notes">
+            <div>
+              <dt>Tester / date</dt>
+              <dd>Not recorded yet</dd>
+            </div>
+            <div>
+              <dt>Task and any hesitation in Version A</dt>
+              <dd>Record the tester's observable hesitation or question.</dd>
+            </div>
+            <div>
+              <dt>Task and any hesitation in Version B</dt>
+              <dd>
+                Record the same task and observable hesitation or question.
+              </dd>
+            </div>
+            <div>
+              <dt>Tester feedback</dt>
+              <dd>Not recorded yet</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="ab-report-section wrap" aria-labelledby="choice-title">
+        <div class="section-heading">
+          <span class="section-number">06 / Decision</span>
+          <h2 id="choice-title">Final version &amp; rationale.</h2>
+        </div>
+        <div class="ab-report-content">
+          <p class="draft-label">
+            Pending a real comparison and learner decision
+          </p>
+          <p><strong>Chosen version:</strong> Not chosen yet.</p>
+          <p>
+            <strong>Rationale:</strong> Record which visible detail helped the
+            intended visitor, what the uncoached comparison showed, and why the
+            chosen version should be kept or revised. No classmate result or
+            final choice is claimed here.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>
+        IS117 Brand Studio <span class="footer-separator">/</span> Review 3
+        Build A/B
+      </p>
+      <p class="footer-tagline">Fictional product. Real design decisions.</p>
+      <a href="index.html">Return to Version A</a>
+    </footer>
+  </body>
+</html>

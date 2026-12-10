@@ -5,23 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Null Variable storefront Version A — Editorial layout with demo bag, checkout, and persistent order history."
+      content="Null Variable storefront Version B — Fit information first, with the same demo product and checkout."
     />
-    <title>Null Variable — Storefront (Version A)</title>
+    <title>Null Variable — Storefront (Version B)</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
     <script src="shop.js" defer></script>
   </head>
-  <body data-store-version="Version A (Editorial)">
+  <body data-store-version="Version B (Fit First)">
     <a class="skip-link" href="#main">Skip to content</a>
     <aside class="starter-notice" aria-label="A/B test switcher">
       <span>
-        <strong>Version A (Editorial Layout).</strong> Testing two storefront
-        flows for Review 3.
+        <strong>Version B (Fit Information First).</strong> The product and
+        order details match Version A.
       </span>
-      <a href="store-b.html"
-        >Switch to Version B (Express Checkout)
-        <span aria-hidden="true">↗</span></a
+      <a href="index.html"
+        >Compare Version A (Editorial) <span aria-hidden="true">↗</span></a
       >
     </aside>
 
@@ -34,8 +33,10 @@
         <span class="inline-fix-1">Null Variable</span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link" href="index.html" aria-current="page">Shop (A)</a>
-        <a class="nav-link" href="store-b.html">Shop (B)</a>
+        <a class="nav-link" href="index.html">Shop (A)</a>
+        <a class="nav-link" href="version-b.html" aria-current="page"
+          >Shop (B)</a
+        >
         <a class="nav-link" href="styleguide.html">Style guide</a>
         <a class="nav-link" href="studio.html"
           >Studio <span aria-hidden="true">↗</span></a
@@ -47,15 +48,40 @@
     </header>
 
     <main id="main">
-      <section class="product-section wrap" aria-labelledby="product-title">
+      <section class="fit-first-panel wrap" aria-labelledby="fit-first-title">
+        <div>
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span> Version B / Fit
+            information first
+          </p>
+          <h2 id="fit-first-title">Start with what is known.</h2>
+        </div>
+        <div class="fit-first-copy">
+          <p>
+            Demo size labels are
+            <span data-product-sizes>S, M, L, and XL</span>. This project has no
+            garment measurements or fit guidance, so choose a label only to try
+            the demo flow.
+          </p>
+          <a class="button button-secondary" href="#product-form"
+            >Choose a demo size <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
+      <p id="store-error" class="field-error wrap" role="alert" hidden></p>
+      <section
+        class="product-section product-section-express wrap"
+        aria-labelledby="product-title"
+      >
         <div class="product-visual">
           <div class="visual-label">
-            <span>001 / Null Variable Drop</span><span>Limited Demo</span>
+            <span>001 / Null Variable Drop</span><span>Demo Item</span>
           </div>
           <img
             class="shirt-image"
             src="assets/white-shirt.svg"
             alt="Plain white, unbranded short-sleeved T-shirt"
+            data-product-image
             width="800"
             height="880"
             fetchpriority="high"
@@ -69,18 +95,22 @@
         <div class="product-information">
           <p class="eyebrow">
             <span class="status-dot" aria-hidden="true"></span> Null Variable /
-            Demo Store A
+            Demo Store B
           </p>
-          <h1 id="product-title">The syntax hoodie<br />T-shirt.</h1>
-          <p class="product-intro">A new way to express your looks.</p>
-          <p class="muted product-description">
-            Heavyweight white cotton blank designed for clean, minimal everyday
-            wear. Select a size and quantity below to test the demo bag and
-            order history.
+          <h1 id="product-title" data-product-name>The syntax T-shirt</h1>
+          <p class="product-intro" data-product-intro>
+            A new way to express your looks.
+          </p>
+          <p class="muted product-description" data-product-description>
+            A plain white T-shirt for this classroom demo. No additional
+            material, measurement, or fit details are provided.
           </p>
 
           <div class="price-row">
-            <p class="price">$100 <span>USD</span></p>
+            <p class="price">
+              <span data-product-price>$100</span>
+              <span data-product-currency>USD</span>
+            </p>
             <span class="micro-label">Fictional demo price</span>
           </div>
 
@@ -90,20 +120,7 @@
               <p id="size-help" class="field-help">
                 Demo sizes: S, M, L, and XL.
               </p>
-              <div class="size-options">
-                <label class="size-option">
-                  <input type="radio" name="size" value="S" /><span>S</span>
-                </label>
-                <label class="size-option">
-                  <input type="radio" name="size" value="M" /><span>M</span>
-                </label>
-                <label class="size-option">
-                  <input type="radio" name="size" value="L" /><span>L</span>
-                </label>
-                <label class="size-option">
-                  <input type="radio" name="size" value="XL" /><span>XL</span>
-                </label>
-              </div>
+              <div class="size-options" data-size-options></div>
               <p id="size-error" class="field-error" role="alert" hidden>
                 Choose a size before adding the shirt to your demo bag.
               </p>
@@ -119,9 +136,15 @@
                 type="number"
                 min="1"
                 max="10"
+                step="1"
                 value="1"
                 class="inline-fix-4"
+                aria-describedby="quantity-help qty-error"
+                required
               />
+              <p id="quantity-help" class="field-help">
+                Enter a whole number from 1 to 10.
+              </p>
               <p id="qty-error" class="field-error" role="alert" hidden>
                 Enter a whole quantity between 1 and 10.
               </p>
@@ -133,8 +156,8 @@
           </form>
 
           <p class="demo-disclaimer">
-            A classroom interaction using fictional product data. Demo orders
-            save only to your own browser's localStorage.
+            Use fictional information only. Demo order history stays in this
+            browser and is not sent to a server.
           </p>
 
           <dl class="product-facts">
@@ -148,7 +171,10 @@
             </div>
             <div>
               <dt>Unit price</dt>
-              <dd>$100 USD</dd>
+              <dd>
+                <span data-product-price>$100</span>
+                <span data-product-currency>USD</span>
+              </dd>
             </div>
           </dl>
         </div>
@@ -194,6 +220,9 @@
                 type="text"
                 placeholder="Jordan Lee"
                 class="inline-fix-9"
+                autocomplete="off"
+                required
+                aria-describedby="checkout-error"
               />
             </div>
             <div>
@@ -205,6 +234,9 @@
                 type="email"
                 placeholder="jordan@example.com"
                 class="inline-fix-9"
+                autocomplete="off"
+                required
+                aria-describedby="checkout-error"
               />
             </div>
             <p id="checkout-error" class="field-error" role="alert" hidden></p>
@@ -233,6 +265,7 @@
               Clear history
             </button>
           </div>
+          <p id="history-error" class="field-error" role="alert" hidden></p>
           <ul id="order-history-list" class="inline-fix-12"></ul>
         </div>
       </section>
@@ -241,11 +274,14 @@
     <footer class="site-footer wrap">
       <p>
         IS117 Brand Studio <span class="footer-separator">/</span> Null Variable
-        Storefront (Version A)
+        Storefront (Version B)
       </p>
       <p class="footer-tagline">Fictional product. Real design decisions.</p>
-      <a href="store-b.html"
-        >Compare with Version B <span aria-hidden="true">↗</span></a
+      <a href="index.html"
+        >Compare with Version A <span aria-hidden="true">↗</span></a
+      >
+      <a href="build-ab.html"
+        >Review 3 Build A/B record <span aria-hidden="true">↗</span></a
       >
     </footer>
   </body>
