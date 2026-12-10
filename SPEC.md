@@ -161,8 +161,7 @@ Both approaches will use accurate project claims and link to the same evidence.
 - **Résumé:** [Noel Madda résumé](https://docs.google.com/document/d/1-78iNbw0_vsE9NScqhO4nhWfwky973-XLI-u1I8vD4Q/edit?tab=t.0). Plan: link it from the portfolio and keep project claims consistent with repository evidence.
 - **Individual T-shirt repository:** [White-T-Shirt](https://github.com/nsmadda11-alt/White-T-Shirt); [published site](https://nsmadda11-alt.github.io/White-T-Shirt/).
 - **Shared group repository:** [collaborative-book-is117](https://github.com/thomasvivas/collaborative-book-is117). Its README lists Thomas Vivas (`@thomasvivas`), Sebastian Hernandez (`@DecearingApple`), Noah Madda (`@nsmadda11-alt`), and Collin Castillo (`@cic7-collab`). My documented contribution is `noah_madda.md`, merged in [PR #7](https://github.com/thomasvivas/collaborative-book-is117/pull/7).
-- **Portfolio repository/site:** Still to add; I have not identified a separate portfolio project repository or published portfolio site.
-
+- * **Portfolio repository/site:** [portfolio repository](https://github.com/nsmadda11-alt/portfolio); [published portfolio site](https://nsmadda11-alt.github.io/portfolio/) (Layout A: `index.html`, Layout B: `layout-b.html`).
 ### Peer review and submission evidence
 - **Review request:** Ask a classmate to find both project stories, identify my contribution, and locate my profile/résumé links. Record the request, feedback, my decision and reasoning, any linked commit/PR, and verification in a GitHub issue. Ask the reviewer to retry accepted changes before resolving the issue.
 - **Status:** Plan review and feedback issue are still pending. If I cannot get peer feedback, I will document the review request and contact the instructor promptly.
