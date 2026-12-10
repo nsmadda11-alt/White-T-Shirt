@@ -2103,7 +2103,7 @@ body > .site-header.wrap {
 }
 
 .field-note-form textarea,
-:where(.canvas-controls) > input {
+#canvas-phrase {
   width: 100%;
   min-height: 3rem;
   padding: 0.75rem;
@@ -2155,7 +2155,7 @@ body > .site-header.wrap {
   color: #29223f;
 }
 
-:where(.saved-field-note) p {
+#saved-note-preview p {
   white-space: pre-wrap;
 }
 
@@ -2228,7 +2228,7 @@ body > .site-header.wrap {
   width: min(100%, 20rem);
 }
 
-:where(.canvas-preview) > span {
+#canvas-preview-mark {
   position: absolute;
   top: 48%;
   left: 50%;
@@ -2264,7 +2264,7 @@ body > .site-header.wrap {
   font-size: 0.78rem;
 }
 
-:where(.ink-picker) input {
+#canvas-dialog .ink-picker input {
   accent-color: #29223f;
 }
 
