@@ -112,24 +112,24 @@ Both approaches use the same white T-shirt, product facts, price, size choices, 
 
 Ask your classmate to choose one story from your plan and explain how they would check that it works.
 
-1. **As a shopper unsure about fit, I want to find the size guide so I can make an informed size choice.**  
-   Feature: Size guide linked to the product.  
+1. **As a shopper unsure about fit, I want to find the size guide so I can make an informed size choice.**
+   Feature: Size guide linked to the product.
    Check: A peer can find it, use its listed measurements, and select a size. The guide must describe only information we can support.
 
-2. **As a shopper, I want to choose a size and quantity so I can build my demo order.**  
-   Feature: Size selector and quantity control (`shop.js`).  
+2. **As a shopper, I want to choose a size and quantity so I can build my demo order.**
+   Feature: Size selector and quantity control (`shop.js`).
    Check: Changing either control updates the order summary correctly.
 
-3. **As a shopper, I want to review the quantity and total so I know what the demo order includes.**  
-   Feature: Order summary with item, size, quantity, and total.  
+3. **As a shopper, I want to review the quantity and total so I know what the demo order includes.**
+   Feature: Order summary with item, size, quantity, and total.
    Check: With a size selected and quantity 2, the summary shows that size and twice the unit price.
 
-4. **As a shopper, I want to submit a simulated order so I can see what checkout would do.**  
-   Feature: Demo checkout with required fields and clear errors.  
+4. **As a shopper, I want to submit a simulated order so I can see what checkout would do.**
+   Feature: Demo checkout with required fields and clear errors.
    Check: Missing required information shows an error. Valid information produces a confirmation. No real payment is taken.
 
-5. **As a shopper, I want my demo order saved so I can confirm it was recorded.**  
-   Feature: Working SQLite backend.  
+5. **As a shopper, I want my demo order saved so I can confirm it was recorded.**
+   Feature: Working SQLite backend.
    Check: Complete a valid simulated order, confirm it appears in SQLite, close and reopen the app, and confirm the record remains.
 
 ### Scope and status
@@ -168,7 +168,8 @@ Both approaches will use accurate project claims and link to the same evidence.
 - **Résumé:** [Noel Madda résumé](https://docs.google.com/document/d/1-78iNbw0_vsE9NScqhO4nhWfwky973-XLI-u1I8vD4Q/edit?tab=t.0). Plan: link it from the portfolio and keep project claims consistent with repository evidence.
 - **Individual T-shirt repository:** [White-T-Shirt](https://github.com/nsmadda11-alt/White-T-Shirt); [published site](https://nsmadda11-alt.github.io/White-T-Shirt/).
 - **Shared group repository:** [collaborative-book-is117](https://github.com/thomasvivas/collaborative-book-is117). Its README lists Thomas Vivas (`@thomasvivas`), Sebastian Hernandez (`@DecearingApple`), Noah Madda (`@nsmadda11-alt`), and Collin Castillo (`@cic7-collab`). My documented contribution is `noah_madda.md`, merged in [PR #7](https://github.com/thomasvivas/collaborative-book-is117/pull/7).
-- * **Portfolio repository/site:** [portfolio repository](https://github.com/nsmadda11-alt/portfolio); [published portfolio site](https://nsmadda11-alt.github.io/portfolio/) (Layout A: `index.html`, Layout B: `layout-b.html`).
+- **Portfolio repository/site:** [portfolio repository](https://github.com/nsmadda11-alt/portfolio); [published portfolio site](https://nsmadda11-alt.github.io/portfolio/) (Layout A: `index.html`, Layout B: `layout-b.html`).
+
 ### Peer review and submission evidence
 
 - **Review request:** Ask a classmate to find both project stories, identify my contribution, and locate my profile/résumé links. Record the request, feedback, my decision and reasoning, any linked commit/PR, and verification in a GitHub issue. Ask the reviewer to retry accepted changes before resolving the issue.
@@ -181,53 +182,31 @@ Both approaches will use accurate project claims and link to the same evidence.
 ## Build A/B Update (Review 3)
 
 ### Live Versions & Setup
-* **Portfolio Repository:** https://github.com/nsmadda11-alt/portfolio
-* **Layout A (Project-First — `index.html`):** https://nsmadda11-alt.github.io/portfolio/index.html
-* **Layout B (Résumé-First — `layout-b.html`):** https://nsmadda11-alt.github.io/portfolio/layout-b.html
-* **T-Shirt Project:** Live site at https://nsmadda11-alt.github.io/White-T-Shirt/ and repository at https://github.com/nsmadda11-alt/White-T-Shirt
-* **Group Project:** Repository at https://github.com/nsmadda11-alt/group-business---meal-prep (built with Sebastian; clearly distinguishes finished work from planned work and states my contribution)
-* **Résumé & Profiles:** Résumé draft, LinkedIn (`https://www.linkedin.com/in/noel-madda-b7a0b0450/`), and GitHub (`https://github.com/nsmadda11-alt`) linked across both pages.
+
+- **Portfolio Repository:** https://github.com/nsmadda11-alt/portfolio
+- **Layout A (Project-First — `index.html`):** https://nsmadda11-alt.github.io/portfolio/index.html
+- **Layout B (Résumé-First — `layout-b.html`):** https://nsmadda11-alt.github.io/portfolio/layout-b.html
+- **T-Shirt Project:** Live site at https://nsmadda11-alt.github.io/White-T-Shirt/ and repository at https://github.com/nsmadda11-alt/White-T-Shirt
+- **Group Project:** Repository at https://github.com/nsmadda11-alt/group-business---meal-prep (built with Sebastian; clearly distinguishes finished work from planned work and states my contribution)
+- **Résumé & Profiles:** Résumé draft, LinkedIn (`https://www.linkedin.com/in/noel-madda-b7a0b0450/`), and GitHub (`https://github.com/nsmadda11-alt`) linked across both pages.
 
 ### Build Notes & AI Assistance
-* **Built by me:** Planned the A/B approaches in `SPEC.md`, created the `portfolio` repository, configured GitHub Pages, wrote/verified accurate project claims and contribution details, and ran the classmate check.
-* **AI assistance:** Used AI to draft HTML/CSS structure for both layouts and verify required links/labels; manually checked that all links, repositories, and status labels matched my actual work.
+
+- **Built by me:** Planned the A/B approaches in `SPEC.md`, created the `portfolio` repository, configured GitHub Pages, wrote/verified accurate project claims and contribution details, and ran the classmate check.
+- **AI assistance:** Used AI to draft HTML/CSS structure for both layouts and verify required links/labels; manually checked that all links, repositories, and status labels matched my actual work.
 
 ### Uncoached Classmate Check Results
-* **Tester:** [Classmate Name / Initials] (tested without coaching)
-* **Layout A (`index.html`) findings:** [Record whether they found both projects, my role/contribution, and my résumé/profile/repo links, plus any friction points]
-* **Layout B (`layout-b.html`) findings:** [Record the exact same checks on Layout B]
+
+- **Tester:** [Classmate Name / Initials] (tested without coaching)
+- **Layout A (`index.html`) findings:** [Record whether they found both projects, my role/contribution, and my résumé/profile/repo links, plus any friction points]
+- **Layout B (`layout-b.html`) findings:** [Record the exact same checks on Layout B]
 
 ### Final Layout Choice & Reasoning
-* **Chosen layout:** [Layout A (`index.html`) / Layout B (`layout-b.html`)]
-* **Why:** [Explain why this layout fits your target AI/software engineering roles and what your classmate check showed]
-* *(Note: Career reflection kept private in Canvas.)*
+
+- **Chosen layout:** [Layout A (`index.html`) / Layout B (`layout-b.html`)]
+- **Why:** [Explain why this layout fits your target AI/software engineering roles and what your classmate check showed]
+- *(Note: Career reflection kept private in Canvas.)*
 
 ### Peer Feedback & Review Status
-* [Record any GitHub feedback items, your decision—fix, investigate, save for later, or decline—with reasoning, linked commit/PR/issue numbers, and retry requests; or note if waiting on a reviewer and whether Professor Williams was contacted.]
 
-## Build A/B Update (Review 3)
-
-### Live Versions & Setup
-* **Portfolio Repository:** https://github.com/nsmadda11-alt/portfolio
-* **Layout A (Project-First — `index.html`):** https://nsmadda11-alt.github.io/portfolio/index.html
-* **Layout B (Résumé-First — `layout-b.html`):** https://nsmadda11-alt.github.io/portfolio/layout-b.html
-* **T-Shirt Project:** Live site at https://nsmadda11-alt.github.io/White-T-Shirt/ and repository at https://github.com/nsmadda11-alt/White-T-Shirt
-* **Group Project:** Repository at https://github.com/nsmadda11-alt/group-business---meal-prep (built with Sebastian; clearly distinguishes finished work from planned work and states my contribution)
-* **Résumé & Profiles:** Résumé draft, LinkedIn (`https://www.linkedin.com/in/noel-madda-b7a0b0450/`), and GitHub (`https://github.com/nsmadda11-alt`) linked across both pages.
-
-### Build Notes & AI Assistance
-* **Built by me:** Planned the A/B approaches in `SPEC.md`, created the `portfolio` repository, configured GitHub Pages, wrote/verified accurate project claims and contribution details, and ran the classmate check.
-* **AI assistance:** Used AI to draft HTML/CSS structure for both layouts and verify required links/labels; manually checked that all links, repositories, and status labels matched my actual work.
-
-### Uncoached Classmate Check Results
-* **Tester:** [Classmate Name / Initials] (tested without coaching)
-* **Layout A (`index.html`) findings:** [Record whether they found both projects, my role/contribution, and my résumé/profile/repo links, plus any friction points]
-* **Layout B (`layout-b.html`) findings:** [Record the exact same checks on Layout B]
-
-### Final Layout Choice & Reasoning
-* **Chosen layout:** [Layout A (`index.html`) / Layout B (`layout-b.html`)]
-* **Why:** [Explain why this layout fits your target AI/software engineering roles and what your classmate check showed]
-* *(Note: Career reflection kept private in Canvas.)*
-
-### Peer Feedback & Review Status
-* [Record any GitHub feedback items, your decision—fix, investigate, save for later, or decline—with reasoning, linked commit/PR/issue numbers, and retry requests; or note if waiting on a reviewer and whether Professor Williams was contacted.]
+- [Record any GitHub feedback items, your decision—fix, investigate, save for later, or decline—with reasoning, linked commit/PR/issue numbers, and retry requests; or note if waiting on a reviewer and whether Professor Williams was contacted.]
