@@ -152,7 +152,8 @@
     clearBagBtn.addEventListener("click", () => {
       bag = [];
       renderBag();
-      bagStatus.textContent = "Your demo bag is empty. Choose a size and quantity to try it again.";
+      bagStatus.textContent =
+        "Your demo bag is empty. Choose a size and quantity to try it again.";
     });
   }
 
@@ -165,13 +166,15 @@
       const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
       if (bag.length === 0) {
-        checkoutError.textContent = "Add at least one shirt to your bag before placing a demo order.";
+        checkoutError.textContent =
+          "Add at least one shirt to your bag before placing a demo order.";
         checkoutError.hidden = false;
         return;
       }
 
       if (!name || !emailValid) {
-        checkoutError.textContent = "Enter a demo name and a valid fake email address (e.g., alex@example.com).";
+        checkoutError.textContent =
+          "Enter a demo name and a valid fake email address (e.g., alex@example.com).";
         checkoutError.hidden = false;
         return;
       }
@@ -189,7 +192,7 @@
         summary,
         customer: `${name} (${email})`,
         version,
-        date: new Date().toLocaleString()
+        date: new Date().toLocaleString(),
       };
 
       const orders = loadOrders();
