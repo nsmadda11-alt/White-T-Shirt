@@ -82,8 +82,8 @@ Keep when:
 
 Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
 
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
+| Spec ID   | Files             | Issue / PR        | Actual checks and observations                                                 |
+| --------- | ----------------- | ----------------- | ------------------------------------------------------------------------------ |
 | BRAND-001 | public/brand.json | feature/BRAND-001 | npm run check passed; Null Variable identity rendered on studio and storefront |
 
 ## Later
@@ -93,6 +93,7 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 ## Plan
 
 ### Audience and brand
+
 - **Audience:** Developers and minimalists looking for clean, straightforward apparel without marketing fluff.
 - **Need and promise:** Shoppers need clear fit information and a streamlined purchasing experience before ordering. We will help them compare sizes easily and understand what their demo order includes.
 - **Archetype and voice:** Technical, Minimalist; precise, transparent, modern.
@@ -100,6 +101,7 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 - **Honest persuasion:** Standard garment measurements and clear frontend architecture. Limits: No claims of miracle fabrics, proprietary cotton tech, or unverified comfort metrics.
 
 ### Two approaches to the fit question
+
 Both approaches use the same white T-shirt, product facts, price, size choices, and simulated checkout.
 
 - **A — Size guide first:** Show the product, price, size guide, and size choices together.
@@ -131,6 +133,7 @@ Ask your classmate to choose one story from your plan and explain how they would
    Check: Complete a valid simulated order, confirm it appears in SQLite, close and reopen the app, and confirm the record remains.
 
 ### Scope and status
+
 - **Included:** One plain white T-shirt, Null Variable developer branding, the two fit-information approaches, size and quantity selection, order summary, simulated checkout, and SQLite order storage.
 - **Not claimed:** Real payment, real order fulfillment, or unsupported claims about fit, materials, delivery, or popularity.
 - **Status:** Planned; checks to be run during implementation.
@@ -138,11 +141,13 @@ Ask your classmate to choose one story from your plan and explain how they would
 ## Plan Portfolio
 
 ### Reader and goal
+
 - **Reader:** A recruiter or hiring manager for applied AI/software engineering roles, including AI Solutions Engineer and Forward Deployed AI Engineer roles from my career research.
 - **Goal:** Help the reader quickly inspect how I build software, organize technical work, and connect projects to user needs. My research found that these roles involve prototyping, iterative problem-solving, and translating workflows into useful software.
 - **Career research:** [Role research](https://github.com/nsmadda11-alt/White-T-Shirt/blob/feature/career-research/research.md). This research already counts as portfolio research; I will not make a second comparison report.
 
 ### Two portfolio page approaches
+
 Both approaches will use accurate project claims and link to the same evidence.
 
 - **A — Project-first (preferred):** Brief introduction, then project stories with live pages, repositories, and documentation. Place résumé, LinkedIn, and GitHub links in clear navigation. This gives a technical recruiter direct access to evidence.
@@ -150,12 +155,14 @@ Both approaches will use accurate project claims and link to the same evidence.
 - **Decision and check:** I prefer A because the roles I researched emphasize building and deploying practical solutions. A peer will try to find both project stories, my contribution, and the profile/résumé links. I will record whether they can find them and revise the page if needed. This choice still needs peer review.
 
 ### Checkable portfolio stories
+
 1. **Individual T-shirt project:** As a recruiter, I want to find the live T-shirt project and its source repository so I can inspect the result and code. **Check:** Open the [published site](https://nsmadda11-alt.github.io/White-T-Shirt/) and [repository](https://github.com/nsmadda11-alt/White-T-Shirt); confirm both links work and the repository explains the project.
 2. **Shared group project:** As a recruiter, I want to identify my contribution to the team project so I can distinguish my work from the team's. **Check:** Open the [shared repository](https://github.com/thomasvivas/collaborative-book-is117), find `noah_madda.md`, and follow [PR #7](https://github.com/thomasvivas/collaborative-book-is117/pull/7), which records my update.
 3. **Career fit:** As a recruiter, I want to see why these projects relate to applied AI/software engineering roles so I can assess the connection to my goals. **Check:** Find the linked career research and compare its role requirements with the project descriptions; do not imply the T-shirt site itself uses AI.
 4. **Professional links:** As a recruiter, I want to find my résumé, LinkedIn, and GitHub profile so I can review my background and contact/profile information. **Check:** Open each link below from the portfolio page.
 
 ### Profiles and project repositories
+
 - **LinkedIn:** [Noel Madda](https://www.linkedin.com/in/noel-madda-b7a0b0450/). Plan: align the headline and project links with my applied AI/software engineering interests.
 - **GitHub:** [nsmadda11-alt](https://github.com/nsmadda11-alt). Plan: keep the profile description and pinned repositories focused on relevant project evidence.
 - **Résumé:** [Noel Madda résumé](https://docs.google.com/document/d/1-78iNbw0_vsE9NScqhO4nhWfwky973-XLI-u1I8vD4Q/edit?tab=t.0). Plan: link it from the portfolio and keep project claims consistent with repository evidence.
@@ -163,6 +170,7 @@ Both approaches will use accurate project claims and link to the same evidence.
 - **Shared group repository:** [collaborative-book-is117](https://github.com/thomasvivas/collaborative-book-is117). Its README lists Thomas Vivas (`@thomasvivas`), Sebastian Hernandez (`@DecearingApple`), Noah Madda (`@nsmadda11-alt`), and Collin Castillo (`@cic7-collab`). My documented contribution is `noah_madda.md`, merged in [PR #7](https://github.com/thomasvivas/collaborative-book-is117/pull/7).
 - * **Portfolio repository/site:** [portfolio repository](https://github.com/nsmadda11-alt/portfolio); [published portfolio site](https://nsmadda11-alt.github.io/portfolio/) (Layout A: `index.html`, Layout B: `layout-b.html`).
 ### Peer review and submission evidence
+
 - **Review request:** Ask a classmate to find both project stories, identify my contribution, and locate my profile/résumé links. Record the request, feedback, my decision and reasoning, any linked commit/PR, and verification in a GitHub issue. Ask the reviewer to retry accepted changes before resolving the issue.
 - **Status:** Plan review and feedback issue are still pending. If I cannot get peer feedback, I will document the review request and contact the instructor promptly.
 - **Current project links:** [T-shirt repository](https://github.com/nsmadda11-alt/White-T-Shirt) · [T-shirt documentation record](https://github.com/nsmadda11-alt/White-T-Shirt/blob/feature/BRAND-001/SPEC.md#plan) · [published T-shirt site](https://nsmadda11-alt.github.io/White-T-Shirt/) · [T-shirt issues](https://github.com/nsmadda11-alt/White-T-Shirt/issues) · [shared group repository](https://github.com/thomasvivas/collaborative-book-is117).
