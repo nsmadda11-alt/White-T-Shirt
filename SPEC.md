@@ -6,6 +6,10 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
+- Stage: Review 4 — Improve — T-shirt, with the Outlaw brand extension in progress.
+- Current feature: Add three original browser-local maker features: Canvas Lab, Prompt Contraband, and Personal Field Note.
+- Status: Version A remains the launch choice. The selected audience is independent creatives and makers seeking a blank canvas for self-expression; the archetype is Outlaw. The visual direction, final brand brief, and uncoached classmate observations remain in progress.
+- Next small step: Review PR #15, then test the storefront with an uncoached classmate and record their feedback while finishing the brand brief.
 - Stage: Audience and primary archetype selected; visual direction and final brand brief remain in progress.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
 - Status: Scope in progress on issue [#8](https://github.com/nsmadda11-alt/White-T-Shirt/issues/8) and branch `feature/BRAND-001-outlaw-20261210`.
@@ -19,39 +23,39 @@ The product is the same white T-shirt throughout the comparison. The baseline of
 
 The primary need guides the page. The selected audience and need are learner choices; they remain assumptions until supported by real audience feedback.
 
-| Tiny card                             | Primary audience                                      | Secondary audience        |
-| ------------------------------------- | ----------------------------------------------------- | ------------------------- |
-| Person in a concrete situation        | Independent creatives and makers                      | Not chosen yet            |
-| Goal or meaning they seek             | A blank canvas for self-expression                     | Not chosen yet            |
-| Concern before choosing               | Not chosen yet                                        | Not chosen yet            |
-| What the page should help them decide | Not chosen yet                                        | Not chosen yet            |
-| Evidence or assumption                | Learner choice; assumption, not validated             | Assumption; not validated |
+| Tiny card                             | Primary audience                          | Secondary audience        |
+| ------------------------------------- | ----------------------------------------- | ------------------------- |
+| Person in a concrete situation        | Independent creatives and makers          | Not chosen yet            |
+| Goal or meaning they seek             | A blank canvas for self-expression        | Not chosen yet            |
+| Concern before choosing               | Not chosen yet                            | Not chosen yet            |
+| What the page should help them decide | Not chosen yet                            | Not chosen yet            |
+| Evidence or assumption                | Learner choice; assumption, not validated | Assumption; not validated |
 
 ## Early brand brief
 
-| Decision                                 | Agreement |
-| ---------------------------------------- | --------- |
-| Brand name                               | Not chosen yet; current site uses Null Variable |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | The Outlaw (learner-selected) |
-| Three voice traits                       | Not chosen yet |
+| Decision                                 | Agreement                                                         |
+| ---------------------------------------- | ----------------------------------------------------------------- |
+| Brand name                               | Not chosen yet; current site uses Null Variable                   |
+| One-sentence promise                     | Not chosen yet                                                    |
+| Primary archetype: the brand's character | The Outlaw (learner-selected)                                     |
+| Three voice traits                       | Not chosen yet                                                    |
 | One example line in this voice           | AI draft in previews: “A blank canvas. No default.” Not approved. |
-| Learner's predicted audience effect      | Not chosen yet |
+| Learner's predicted audience effect      | Not chosen yet                                                    |
 
 ## Visual decision
 
 Both previews use the same white T-shirt, AI-drafted headline/support/action, product price label, and size-choice link. The copy remains a proposal, not a final learner decision.
 
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | AI draft: “A blank canvas. No default.” / plain white tee for independent creatives and makers seeking space for their point of view / “Choose a demo size.” |
-| Modernist preview, reference, and annotations     | Draft in [outlaw-hero-directions.html](public/explorations/outlaw-hero-directions.html); Edward McKnight Kauffer, *Drawing* (1934), V&A no. E.3770-2004. Grid, angular framing, hard rules, one warning-red signal. Intended to make the message read as a challenge to a default uniform; risk: could feel severe or technical. [V&A reference](https://www.vam.ac.uk/articles/what-was-modernism). |
-| Postmodernist preview, reference, and annotations | Same file; Martine Bedin (for Memphis), *Super lamp prototype* (1981), V&A no. M.1-2011. Layered labels, tilted stamp, bright color collisions, playful shapes. Intended to invite creative self-expression; risk: clutter may distract from the shirt or controls. [V&A reference](https://www.vam.ac.uk/articles/what-is-postmodernism). |
-| Chosen direction and reason                       | Not chosen yet |
-| Original SVG logo                                 | Not chosen yet |
-| Monochrome and small-size variants                | Not chosen yet |
-| Logo review at actual use size                    | Not checked yet |
-| Shared palette, typography, spacing, and assets   | Exploratory only; final system not chosen yet |
+| Item                                              | Agreement or evidence                                                                                                                                                                                                                                                                                                                                                                                |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shared headline / support / action                | AI draft: “A blank canvas. No default.” / plain white tee for independent creatives and makers seeking space for their point of view / “Choose a demo size.”                                                                                                                                                                                                                                         |
+| Modernist preview, reference, and annotations     | Draft in [outlaw-hero-directions.html](public/explorations/outlaw-hero-directions.html); Edward McKnight Kauffer, _Drawing_ (1934), V&A no. E.3770-2004. Grid, angular framing, hard rules, one warning-red signal. Intended to make the message read as a challenge to a default uniform; risk: could feel severe or technical. [V&A reference](https://www.vam.ac.uk/articles/what-was-modernism). |
+| Postmodernist preview, reference, and annotations | Same file; Martine Bedin (for Memphis), _Super lamp prototype_ (1981), V&A no. M.1-2011. Layered labels, tilted stamp, bright color collisions, playful shapes. Intended to invite creative self-expression; risk: clutter may distract from the shirt or controls. [V&A reference](https://www.vam.ac.uk/articles/what-is-postmodernism).                                                           |
+| Chosen direction and reason                       | Not chosen yet                                                                                                                                                                                                                                                                                                                                                                                       |
+| Original SVG logo                                 | Not chosen yet                                                                                                                                                                                                                                                                                                                                                                                       |
+| Monochrome and small-size variants                | Not chosen yet                                                                                                                                                                                                                                                                                                                                                                                       |
+| Logo review at actual use size                    | Not checked yet                                                                                                                                                                                                                                                                                                                                                                                      |
+| Shared palette, typography, spacing, and assets   | Exploratory only; final system not chosen yet                                                                                                                                                                                                                                                                                                                                                        |
 
 ## Ethical persuasion
 
@@ -134,7 +138,7 @@ Ask your classmate to choose one story from your plan and explain how they would
 
 - **Included:** One plain white T-shirt, Null Variable developer branding, two fit-information approaches, size and quantity selection, order summary, simulated checkout, and browser-local order history.
 - **Not claimed:** Real payment, real order fulfillment, or unsupported claims about fit, materials, delivery, or popularity.
-- **Status:** A/B storefronts and browser-local demo checkout implemented; automated checks pass. Uncoached comparison and final version choice remain pending.
+- **Status:** A/B storefronts and browser-local demo checkout implemented; automated checks pass. The uncoached comparison remains pending; Version A is selected for launch in Review 4.
 
 ## Plan Portfolio
 
@@ -217,4 +221,14 @@ Both approaches will use accurate project claims and link to the same evidence.
 - **Project record:** [public/build-ab.html](public/build-ab.html) includes setup, links, automated results, the order-reload notes, and uncoached comparison fields.
 - **Automated verification:** `npm run check` — passed: formatting, ESLint, HTML validation, Stylelint, 7 server tests, and 19 Chromium browser tests. See [browser tests](tests/browser/studio.spec.js) for Version B, invalid inputs, unique totals, and order-history persistence across reloads and versions.
 - **Uncoached classmate notes:** Not recorded yet.
-- **Final version choice and learner rationale:** Not chosen yet; decide after a real comparison.
+- **Final version choice:** Version A (`public/index.html`) selected for launch in Review 4. A rationale based on an uncoached comparison is not yet recorded.
+
+## Review 4 — Improve — T-shirt
+
+- **Launch choice:** Version A — [public/index.html](public/index.html), selected by the learner. Version B remains available at [public/version-b.html](public/version-b.html).
+- **Improvement:** Version A adds a clearly labeled fictional offer, explicit size/quantity guidance, and a four-step illustrated explanation of the offer, controls, fake-information checkout, and browser-local order history.
+- **Classmate evidence:** Uncoached observations and hesitation points are not recorded yet.
+- **GitHub feedback:** [Issue #4](https://github.com/nsmadda11-alt/White-T-Shirt/issues/4) raised an item-name mismatch. Current product data, heading, bag entry, and image description consistently identify a T-shirt. The add-to-bag test checks the displayed name; issue closure is deferred for reporter verification.
+- **Automated retry:** `npm run check` passed formatting, lint, 7 server tests, and 20 Chromium browser tests. The browser journey confirms the generated Version A reference and $200 USD total remain after reload, then checks a distinct Version B reference and $100 USD total across reloads and both versions.
+- **Render inspection:** Desktop 1280 × 800 and phone 375 × 812; Version A's image loaded, the guide reflows from four columns to one, and Version A, Version B, Build A/B record, style guide, and studio overview showed no horizontal overflow at either size.
+- **Links and user stories:** Automated page-integrity checks passed for internal links; browser journeys cover size/quantity selection, calculated totals, invalid checkout feedback, and saved order lookup.

@@ -188,9 +188,9 @@
 
     quantityInput.max = String(product.quantityLimit);
     document.querySelector("label[for='quantity-input']").textContent =
-      `Quantity (1–${product.quantityLimit})`;
+      `Quantity to add (1–${product.quantityLimit})`;
     document.querySelector("#quantity-help").textContent =
-      `Enter a whole number from 1 to ${product.quantityLimit}.`;
+      `Choose a whole number from 1 to ${product.quantityLimit}. The bag total updates after you add it.`;
     quantityError.textContent = `Enter a whole quantity between 1 and ${product.quantityLimit}.`;
     renderSizeOptions();
   };

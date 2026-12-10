@@ -43,12 +43,26 @@ jobs:
             echo 'Checks passed. To publish later, choose GitHub Actions in Settings → Pages, then run this workflow. See the README.' >> "$GITHUB_STEP_SUMMARY"
           fi
 
-  publish:
+  upload:
     needs: [check, pages-status]
     if: needs.pages-status.outputs.enabled == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          name: github-pages
+          path: public
+
+  publish:
+    needs: [pages-status, upload]
+    if: needs.pages-status.outputs.enabled == 'true'
+    runs-on: ubuntu-latest
+    permissions:
       pages: write
       id-token: write
     environment:
@@ -58,11 +72,8 @@ jobs:
       group: pages
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: public
       - name: Publish the checked website
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages

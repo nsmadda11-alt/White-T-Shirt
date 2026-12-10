@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Review 3 Build A/B record for the Null Variable T-shirt storefront."
+      content="Review 3 Build A/B and Review 4 Improve record for the Null Variable T-shirt storefront."
     />
-    <title>Review 3 Build A/B — Null Variable</title>
+    <title>Build A/B + Improve — Null Variable</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -21,6 +21,7 @@
         <a class="nav-link" href="build-ab.html" aria-current="page"
           >Build A/B</a
         >
+        <a class="nav-link" href="#improve">Improve</a>
       </nav>
       <a
         class="button button-secondary"
@@ -121,7 +122,7 @@
             <div>
               <dt>Result</dt>
               <dd>
-                Passed: 7 server tests and 19 Chromium browser tests; formatting
+                Passed: 7 server tests and 20 Chromium browser tests; formatting
                 and all lint checks passed.
               </dd>
             </div>
@@ -153,10 +154,11 @@
           </p>
           <p>
             Assertions verify each confirmation has a unique reference and
-            calculated total, and that both versions can read both saved records
-            after reload. The records use this browser's shared
+            calculated total, and that both references and totals remain visible
+            after reload in either version. The records use this browser's
+            shared
             <code>localStorage</code> key; clearing browser storage removes
-            them.
+            them. The Playwright journey uses its isolated browser context.
           </p>
           <p class="draft-label">
             Automated observation only; no classmate test is claimed.
@@ -210,15 +212,104 @@
         </div>
         <div class="ab-report-content">
           <p class="draft-label">
-            Pending a real comparison and learner decision
+            Launch choice recorded; classmate comparison remains open
           </p>
-          <p><strong>Chosen version:</strong> Not chosen yet.</p>
           <p>
-            <strong>Rationale:</strong> Record which visible detail helped the
-            intended visitor, what the uncoached comparison showed, and why the
-            chosen version should be kept or revised. No classmate result or
-            final choice is claimed here.
+            <strong>Chosen launch version:</strong> Version A —
+            <a href="index.html">index.html</a>.
           </p>
+          <p>
+            <strong>Rationale:</strong> Version A was selected for launch as
+            requested. A reason based on an uncoached comparison has not been
+            recorded; no classmate result is claimed here.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="improve"
+        class="ab-report-section wrap"
+        aria-labelledby="improve-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">07 / Improve</span>
+          <h2 id="improve-title">Make the next step clear.</h2>
+        </div>
+        <div class="ab-report-content">
+          <p>
+            Review 4 keeps both versions available while preparing Version A for
+            launch. Human test notes remain separate from automated checks.
+          </p>
+          <dl class="ab-notes">
+            <div>
+              <dt>Chosen launch version</dt>
+              <dd>
+                Version A —
+                <a href="index.html"><code>index.html</code></a
+                >. Version B remains available at
+                <a href="version-b.html">version-b.html</a>.
+              </dd>
+            </div>
+            <div>
+              <dt>Uncoached classmate observations and hesitation</dt>
+              <dd>
+                Not recorded yet. Add the actual task, what the classmate did or
+                asked, and any hesitation after an uncoached try.
+              </dd>
+            </div>
+            <div>
+              <dt>Improvement made</dt>
+              <dd>
+                Version A now labels the one-shirt demo offer and adds a
+                four-step visual guide for the offer, size and quantity
+                controls, fake-information checkout, and saved order history.
+              </dd>
+            </div>
+            <div>
+              <dt>Retry test results</dt>
+              <dd>
+                <p>
+                  Passed <code>npm run check</code>: formatting, all lint
+                  checks, 7 server tests, and 20 Chromium browser tests.
+                </p>
+                <p>
+                  The automated retry generated a unique Version A order for
+                  quantity 2 ($200 USD). The same generated reference and total
+                  remained in history after reload and in Version B. A distinct
+                  Version B reference and its $100 USD total also remained after
+                  reload and were visible again in Version A.
+                </p>
+                <p>
+                  Desktop render (1280 × 800) and phone render (375 × 812) were
+                  inspected: no horizontal overflow, the shirt image loaded, and
+                  the four-step guide changes from four columns to one. Version
+                  B, this record, the style guide, and studio overview also
+                  rendered at both sizes without overflow.
+                </p>
+                <p>
+                  Browser checks passed for internal links and user stories:
+                  choose a size and quantity, see the calculated total, reject
+                  invalid checkout details, save a fake order, and find its
+                  reference and total across reloads and both versions.
+                </p>
+              </dd>
+            </div>
+            <div>
+              <dt>GitHub feedback decision</dt>
+              <dd>
+                <a
+                  href="https://github.com/nsmadda11-alt/White-T-Shirt/issues/4"
+                  >Issue #4</a
+                >
+                raised a hoodie-versus-T-shirt name mismatch. The current
+                product data, Version A heading, bag entries, and shirt image
+                consistently identify a T-shirt, so no additional name change is
+                needed in this improvement. Keep the issue open for its reporter
+                to verify; the add-to-bag test also checks the item name. Do not
+                claim the issue is closed.
+              </dd>
+            </div>
+          </dl>
         </div>
       </section>
     </main>

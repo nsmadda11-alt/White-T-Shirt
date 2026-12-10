@@ -9,15 +9,16 @@
     />
     <title>Null Variable — Storefront (Version A)</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=outlaw-tools-1" />
     <script src="shop.js" defer></script>
+    <script src="brand-features.js?v=outlaw-tools-1" defer></script>
   </head>
   <body data-store-version="Version A (Editorial)">
     <a class="skip-link" href="#main">Skip to content</a>
     <aside class="starter-notice" aria-label="A/B test switcher">
       <span>
-        <strong>Version A (Editorial Layout).</strong> Testing two storefront
-        flows for Review 3.
+        <strong>Version A (Launch choice).</strong> Version B remains available
+        for comparison.
       </span>
       <a href="version-b.html"
         >Compare Version B (Fit Information First)
@@ -65,8 +66,23 @@
             height="880"
             fetchpriority="high"
           />
+          <span
+            id="hero-personal-mark"
+            class="hero-personal-mark"
+            aria-live="polite"
+            hidden
+          ></span>
+          <span class="hero-sticker hero-sticker-signal" aria-hidden="true"
+            >NO DEFAULT<br /><strong>JUST YOURS</strong></span
+          >
+          <span class="hero-sticker hero-sticker-note" aria-hidden="true"
+            >BLANK / BY DESIGN</span
+          >
+          <span class="hero-sticker hero-sticker-number" aria-hidden="true"
+            >001<br />MAKE IT MEAN SOMETHING</span
+          >
           <div class="image-caption">
-            <span>One product. Room for your point of view.</span>
+            <span>Offer shown: one plain white short-sleeved T-shirt.</span>
             <span aria-hidden="true">↗</span>
           </div>
         </div>
@@ -76,13 +92,18 @@
             <span class="status-dot" aria-hidden="true"></span> Null Variable /
             Demo Store A
           </p>
-          <h1 id="product-title" data-product-name>The syntax T-shirt</h1>
+          <h1 id="product-title" data-product-name>
+            No rules. Just a blank canvas.
+          </h1>
           <p class="product-intro" data-product-intro>
-            A new way to express your looks.
+            A plain white tee for independent makers to make their own.
           </p>
+          <a class="hero-make-link" href="#product-form"
+            >MAKE IT YOURS <span aria-hidden="true">↘</span></a
+          >
           <p class="muted product-description" data-product-description>
-            A plain white T-shirt for this classroom demo. No additional
-            material, measurement, or fit details are provided.
+            Just a plain white T-shirt for this classroom demo. We have not
+            provided material, measurement, or fit details.
           </p>
 
           <div class="price-row">
@@ -93,11 +114,47 @@
             <span class="micro-label">Fictional demo price</span>
           </div>
 
+          <aside
+            class="offer-clarity"
+            aria-label="What the demo offer includes"
+          >
+            <svg
+              class="offer-clarity-icon"
+              viewBox="0 0 48 48"
+              aria-hidden="true"
+            >
+              <path
+                d="m17 8-7 3-7 8 6 6 4-4v19h22V21l4 4 6-6-7-8-7-3c-1.6 3-3.6 4.5-7 4.5S18.6 11 17 8Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M17 8c1 5 3.4 7.5 7 7.5S30 13 31 8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+            <div>
+              <p class="offer-clarity-label">What is included</p>
+              <p class="offer-clarity-copy">
+                <strong>One plain white T-shirt.</strong> This is a fictional
+                demo offer; no real payment or shipment is placed.
+              </p>
+            </div>
+          </aside>
+
           <form id="product-form" class="product-form" novalidate>
             <fieldset aria-describedby="size-help size-error">
-              <legend>Choose a size</legend>
+              <legend>Choose a demo size</legend>
               <p id="size-help" class="field-help">
                 Demo sizes: S, M, L, and XL.
+              </p>
+              <p class="field-help size-fit-note">
+                These labels are only for trying the demo; garment measurements
+                and fit guidance are not available.
               </p>
               <div class="size-options" data-size-options></div>
               <p id="size-error" class="field-error" role="alert" hidden>
@@ -107,7 +164,7 @@
 
             <div class="inline-fix-2">
               <label for="quantity-input" class="inline-fix-3">
-                Quantity (1–10)
+                Quantity to add (1–10)
               </label>
               <input
                 id="quantity-input"
@@ -122,7 +179,8 @@
                 required
               />
               <p id="quantity-help" class="field-help">
-                Enter a whole number from 1 to 10.
+                Choose how many demo shirts to add. The bag total updates after
+                you add them.
               </p>
               <p id="qty-error" class="field-error" role="alert" hidden>
                 Enter a whole quantity between 1 and 10.
@@ -159,13 +217,344 @@
         </div>
       </section>
 
+      <section class="demo-flow wrap" aria-labelledby="demo-flow-title">
+        <div class="demo-flow-heading">
+          <div>
+            <p class="eyebrow">How to use this demo</p>
+            <h2 id="demo-flow-title">Four clear steps. No real purchase.</h2>
+          </div>
+          <p>
+            The product image and price describe a fictional demo item. This
+            page does not take payment or place a shipment.
+          </p>
+        </div>
+        <ol class="demo-flow-steps">
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="m17 8-7 3-7 8 6 6 4-4v19h22V21l4 4 6-6-7-8-7-3c-1.6 3-3.6 4.5-7 4.5S18.6 11 17 8Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M17 8c1 5 3.4 7.5 7 7.5S30 13 31 8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">01 / Offer</span>
+            <h3>One white T-shirt</h3>
+            <p>
+              The offer is one plain white short-sleeved shirt at the fictional
+              demo price shown above.
+            </p>
+          </li>
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect
+                x="5"
+                y="7"
+                width="38"
+                height="34"
+                rx="2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+              <path
+                d="M5 16h38M13 23v11m6-11h-6m18-1v13m-6-7h6"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">02 / Controls</span>
+            <h3>Choose size + quantity</h3>
+            <p>
+              Select a demo size label and a whole quantity from 1 to 10. Fit
+              measurements are not provided; the bag shows your calculated
+              total.
+            </p>
+          </li>
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect
+                x="5"
+                y="9"
+                width="38"
+                height="30"
+                rx="3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+              <path
+                d="M5 18h38m-28 9h11m-11 5h7m14-18 7 7m0-7-7 7"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">03 / Checkout</span>
+            <h3>Use fake information</h3>
+            <p>
+              Enter fictional name and email details only. No payment is
+              requested; those details are saved in this browser's demo order
+              history.
+            </p>
+          </li>
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M12 5h18l7 7v31H12z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M29 5v9h8M18 22h13m-13 6h13m-13 6h8"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M7 16v27h23"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">04 / History</span>
+            <h3>Find your saved order</h3>
+            <p>
+              Your reference and total remain in this browser after reload and
+              are shared by Version A and Version B.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="outlaw-toolkit wrap" aria-labelledby="toolkit-title">
+        <div class="toolkit-heading">
+          <p class="eyebrow">OUTLAW FIELD KIT / 001</p>
+          <h2 id="toolkit-title">The blank is yours to break.</h2>
+          <p>
+            Three small tools to turn a basic white tee into a point of view.
+          </p>
+        </div>
+        <div class="toolkit-grid">
+          <article class="tool-card tool-card-canvas">
+            <p class="tool-card-index">01 / MAKE</p>
+            <h3>Canvas Lab</h3>
+            <p>
+              Write a short mark, choose its ink, and see it land on the shirt.
+            </p>
+            <button
+              class="button button-primary"
+              type="button"
+              data-open-canvas
+            >
+              Open the Canvas Lab <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article class="tool-card tool-card-prompt">
+            <p class="tool-card-index">02 / DEFY</p>
+            <h3>Prompt Contraband</h3>
+            <p>Pull a creative dare when the blank page feels too blank.</p>
+            <button
+              class="button button-primary"
+              type="button"
+              data-open-prompt
+            >
+              Deal me a prompt <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article class="tool-card tool-card-note">
+            <p class="tool-card-index">03 / KEEP</p>
+            <h3>Personal Field Note</h3>
+            <p>Save the idea behind your mark. It stays in this browser.</p>
+            <form id="field-note-form" class="field-note-form">
+              <label for="field-note-text">What rule are you rewriting?</label>
+              <textarea
+                id="field-note-text"
+                name="field-note"
+                rows="3"
+                maxlength="200"
+                placeholder="A phrase, a memory, a reason..."
+              ></textarea>
+              <div class="field-note-actions">
+                <button class="button button-primary" type="submit">
+                  Save my note <span aria-hidden="true">↗</span>
+                </button>
+                <button class="text-button" type="button" data-clear-note>
+                  Clear note
+                </button>
+              </div>
+              <p
+                id="field-note-status"
+                class="field-note-status"
+                role="status"
+                aria-live="polite"
+              >
+                Notes stay on this device; they are not sent anywhere.
+              </p>
+              <blockquote
+                id="saved-note-preview"
+                class="saved-field-note"
+                data-saved-note-card
+                hidden
+              >
+                <p data-saved-note></p>
+              </blockquote>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <dialog
+        class="outlaw-dialog"
+        id="canvas-dialog"
+        aria-labelledby="canvas-dialog-title"
+      >
+        <div class="outlaw-dialog-inner">
+          <button
+            class="dialog-close"
+            type="button"
+            data-close-canvas
+            aria-label="Close Canvas Lab"
+          >
+            ×
+          </button>
+          <p class="eyebrow">FIELD KIT / TOOL 01</p>
+          <h2 id="canvas-dialog-title">Make your mark.</h2>
+          <p class="dialog-intro">
+            A quick mockup, saved only in this browser.
+          </p>
+          <div class="canvas-lab-layout">
+            <div class="canvas-preview">
+              <svg
+                class="canvas-preview-shirt"
+                viewBox="0 0 320 360"
+                aria-hidden="true"
+              >
+                <path
+                  d="m95 45-50 15-33 58 45 44 25-23v180h156V139l25 23 45-44-33-58-50-15c-12 27-28 40-65 40s-53-13-65-40Z"
+                  fill="#fffdfa"
+                  stroke="#d8d2c6"
+                  stroke-width="3"
+                />
+                <path
+                  d="M95 45c12 27 28 40 65 40s53-13 65-40"
+                  fill="none"
+                  stroke="#d8d2c6"
+                  stroke-width="3"
+                />
+              </svg>
+              <span id="canvas-preview-mark">MAKE YOUR OWN</span>
+            </div>
+            <div class="canvas-controls">
+              <label for="canvas-phrase">Your words (24 characters max)</label>
+              <input
+                id="canvas-phrase"
+                name="canvas-phrase"
+                type="text"
+                maxlength="24"
+                value="MAKE YOUR OWN"
+                autocomplete="off"
+              />
+              <fieldset class="ink-picker">
+                <legend>Choose your ink</legend>
+                <label>
+                  <input
+                    type="radio"
+                    name="canvas-ink"
+                    value="carbon"
+                    checked
+                  />
+                  <span class="ink-swatch ink-carbon" aria-hidden="true"></span>
+                  <span>Carbon</span>
+                </label>
+                <label>
+                  <input type="radio" name="canvas-ink" value="signal" />
+                  <span class="ink-swatch ink-signal" aria-hidden="true"></span>
+                  <span>Signal</span>
+                </label>
+                <label>
+                  <input type="radio" name="canvas-ink" value="bruise" />
+                  <span class="ink-swatch ink-bruise" aria-hidden="true"></span>
+                  <span>Bruise</span>
+                </label>
+                <label>
+                  <input type="radio" name="canvas-ink" value="riot" />
+                  <span class="ink-swatch ink-riot" aria-hidden="true"></span>
+                  <span>Riot</span>
+                </label>
+              </fieldset>
+              <p
+                id="canvas-status"
+                class="feature-status"
+                role="status"
+                aria-live="polite"
+              >
+                Your design is a visual demo, not a real print order.
+              </p>
+              <div class="dialog-actions">
+                <button
+                  class="button button-primary"
+                  type="button"
+                  data-save-design
+                >
+                  Save this mark <span aria-hidden="true">↗</span>
+                </button>
+                <button class="text-button" type="button" data-reset-design>
+                  Reset canvas
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog
+        class="outlaw-dialog prompt-dialog"
+        id="prompt-dialog"
+        aria-labelledby="prompt-dialog-title"
+      >
+        <div class="outlaw-dialog-inner">
+          <button
+            class="dialog-close"
+            type="button"
+            data-close-prompt
+            aria-label="Close Prompt Contraband"
+          >
+            ×
+          </button>
+          <p class="eyebrow">FIELD KIT / TOOL 02</p>
+          <h2 id="prompt-dialog-title">A dare for the blank.</h2>
+          <blockquote class="prompt-slip" id="prompt-slip" aria-live="polite">
+            Make a uniform for the version of you that refuses to blend in.
+          </blockquote>
+          <button class="button button-primary" type="button" data-deal-prompt>
+            Deal another <span aria-hidden="true">↻</span>
+          </button>
+        </div>
+      </dialog>
+
       <section
         id="demo-bag"
         class="bag-section wrap"
         aria-labelledby="bag-title"
       >
         <div>
-          <p class="eyebrow">Step 2 · Bag &amp; Demo Checkout</p>
+          <p class="eyebrow">Review &amp; complete the demo</p>
           <h2 id="bag-title">Your demo bag.</h2>
         </div>
         <div class="bag-details">
@@ -188,11 +577,15 @@
 
           <hr class="inline-fix-6" />
 
-          <h3>Place Demo Order (Fake Info Only)</h3>
+          <h3>Demo checkout — fake information only</h3>
+          <p id="checkout-help" class="field-help">
+            Use made-up details. No payment or shipment is placed; the name and
+            email are saved only in this browser's demo order history.
+          </p>
           <form id="checkout-form" novalidate class="inline-fix-7">
             <div>
               <label for="customer-name" class="inline-fix-8"
-                >Demo Full Name</label
+                >Fake full name</label
               >
               <input
                 id="customer-name"
@@ -201,12 +594,12 @@
                 class="inline-fix-9"
                 autocomplete="off"
                 required
-                aria-describedby="checkout-error"
+                aria-describedby="checkout-help checkout-error"
               />
             </div>
             <div>
               <label for="customer-email" class="inline-fix-8"
-                >Demo Email</label
+                >Fake email address</label
               >
               <input
                 id="customer-email"
@@ -215,7 +608,7 @@
                 class="inline-fix-9"
                 autocomplete="off"
                 required
-                aria-describedby="checkout-error"
+                aria-describedby="checkout-help checkout-error"
               />
             </div>
             <p id="checkout-error" class="field-error" role="alert" hidden></p>
@@ -234,7 +627,7 @@
           <hr class="inline-fix-6" />
 
           <div class="inline-fix-11">
-            <h3>Saved Order History (Persists on Reload)</h3>
+            <h3>Saved demo order history</h3>
             <button
               id="clear-history"
               class="text-button"
@@ -244,8 +637,16 @@
               Clear history
             </button>
           </div>
+          <p id="history-help" class="field-help">
+            Reload this browser or open Version B to find saved references and
+            totals. Clearing browser storage removes this local demo history.
+          </p>
           <p id="history-error" class="field-error" role="alert" hidden></p>
-          <ul id="order-history-list" class="inline-fix-12"></ul>
+          <ul
+            id="order-history-list"
+            class="inline-fix-12"
+            aria-describedby="history-help"
+          ></ul>
         </div>
       </section>
     </main>
@@ -257,7 +658,7 @@
       </p>
       <p class="footer-tagline">Fictional product. Real design decisions.</p>
       <a href="build-ab.html"
-        >Review 3 Build A/B record <span aria-hidden="true">↗</span></a
+        >Build A/B + Improve record <span aria-hidden="true">↗</span></a
       >
     </footer>
   </body>
