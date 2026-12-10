@@ -2015,3 +2015,8 @@ body > .site-header.wrap {
 .site-header :focus-visible {
   outline-color: #ff765e;
 }
+
+.site-header .button-secondary {
+  border-color: rgb(245 241 232 / 72%);
+  color: #f5f1e8;
+}
