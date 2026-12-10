@@ -36,6 +36,117 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
   await expect(page.locator("#bag-count")).toHaveText("0");
 });
 
+test("Version B puts the fit information first and keeps the shared product data", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const productName = await page.locator("#product-title").innerText();
+  const price = await page.locator(".price").innerText();
+  const sizes = await page
+    .locator('input[name="size"]')
+    .evaluateAll((inputs) => inputs.map((input) => input.value));
+
+  await page.goto("/version-b.html");
+  await expect(page.locator(".fit-first-panel")).toBeVisible();
+  await expect(page.locator(".fit-first-panel")).toContainText(
+    "no garment measurements or fit guidance",
+  );
+  await expect(page.locator("#product-title")).toHaveText(productName);
+  await expect(page.locator(".price")).toHaveText(price);
+  await expect(page.locator("[data-product-sizes]")).toHaveText(
+    sizes.join(", "),
+  );
+  expect(
+    await page
+      .locator('input[name="size"]')
+      .evaluateAll((inputs) => inputs.map((input) => input.value)),
+  ).toEqual(sizes);
+  await expect(page.locator("#bag-count")).toHaveText("0");
+});
+
+test("invalid size, quantity, and checkout details do not create an order", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.locator("#quantity-input").fill("0");
+  await page
+    .getByRole("button", { name: "Add to demo bag", exact: true })
+    .click();
+  await expect(page.locator("#size-error")).toBeVisible();
+  await expect(page.locator("#qty-error")).toBeVisible();
+  await expect(page.locator("#bag-count")).toHaveText("0");
+
+  await page.locator('input[name="size"][value="M"]').check();
+  await page.locator("#quantity-input").fill("1");
+  await page
+    .getByRole("button", { name: "Add to demo bag", exact: true })
+    .click();
+  await page.locator("#customer-name").fill("Demo Visitor");
+  await page.locator("#customer-email").fill("not-an-email");
+  await page
+    .getByRole("button", { name: "Complete Demo Purchase", exact: true })
+    .click();
+  await expect(page.locator("#checkout-error")).toBeVisible();
+  await expect(page.locator("#order-confirmation")).toBeHidden();
+  expect(
+    await page.evaluate(() => localStorage.getItem("null_variable_orders_v1")),
+  ).toBeNull();
+});
+
+test("demo orders keep unique totals in shared history across reloads and versions", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.evaluate(() => localStorage.removeItem("null_variable_orders_v1"));
+  await page.locator('input[name="size"][value="M"]').check();
+  await page.locator("#quantity-input").fill("2");
+  await page
+    .getByRole("button", { name: "Add to demo bag", exact: true })
+    .click();
+  await expect(page.locator("#bag-total")).toHaveText("$200 USD");
+  await page.locator("#customer-name").fill("Demo Visitor A");
+  await page.locator("#customer-email").fill("visitor-a@example.com");
+  await page
+    .getByRole("button", { name: "Complete Demo Purchase", exact: true })
+    .click();
+
+  const referenceA = await page.locator("#order-confirmation code").innerText();
+  await expect(page.locator("#order-confirmation")).toContainText("$200 USD");
+  await expect(page.locator("#order-history-list")).toContainText(
+    "Version A (Editorial)",
+  );
+  await page.reload();
+  await expect(page.locator("#order-history-list")).toContainText(referenceA);
+
+  await page.goto("/version-b.html");
+  await expect(page.locator("#order-history-list")).toContainText(referenceA);
+  await page.locator('input[name="size"][value="S"]').check();
+  await page.locator("#quantity-input").fill("1");
+  await page
+    .getByRole("button", { name: "Add to demo bag", exact: true })
+    .click();
+  await expect(page.locator("#bag-total")).toHaveText("$100 USD");
+  await page.locator("#customer-name").fill("Demo Visitor B");
+  await page.locator("#customer-email").fill("visitor-b@example.com");
+  await page
+    .getByRole("button", { name: "Complete Demo Purchase", exact: true })
+    .click();
+
+  const referenceB = await page.locator("#order-confirmation code").innerText();
+  expect(referenceB).not.toBe(referenceA);
+  await expect(page.locator("#order-confirmation")).toContainText("$100 USD");
+  await expect(page.locator("#order-history-list")).toContainText(
+    "Version B (Fit First)",
+  );
+  await expect(page.locator("#order-history-list")).toContainText(referenceA);
+
+  await page.reload();
+  await expect(page.locator("#order-history-list")).toContainText(referenceB);
+  await page.goto("/");
+  await expect(page.locator("#order-history-list")).toContainText(referenceA);
+  await expect(page.locator("#order-history-list")).toContainText(referenceB);
+});
+
 test("keyboard: the skip link reaches main and the size controls work without a mouse", async ({
   page,
 }) => {
@@ -50,6 +161,8 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await page.keyboard.press("ArrowRight");
   await expect(page.locator('input[name="size"][value="M"]')).toBeChecked();
   await page.keyboard.press("Tab");
+  await expect(page.locator("#quantity-input")).toBeFocused();
+  await page.keyboard.press("Tab");
   await expect(
     page.getByRole("button", { name: "Add to demo bag", exact: true }),
   ).toBeFocused();
@@ -57,7 +170,14 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await expect(page.locator("#bag-count")).toHaveText("1");
 });
 
-for (const route of ["/", "/styleguide.html", "/studio.html"]) {
+for (const route of [
+  "/",
+  "/version-b.html",
+  "/store-b.html",
+  "/build-ab.html",
+  "/styleguide.html",
+  "/studio.html",
+]) {
   test(`page integrity and automated accessibility: ${route}`, async ({
     page,
   }) => {

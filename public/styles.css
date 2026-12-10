@@ -1301,3 +1301,253 @@ legend {
   font-size: 1.25rem;
   letter-spacing: -0.02em;
 }
+
+/* Extracted inline styles for html-validate no-inline-style */
+.inline-fix-1 {
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.inline-fix-2 {
+  margin-top: 1rem;
+}
+
+.inline-fix-3 {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.inline-fix-4 {
+  padding: 0.55rem 0.75rem;
+  width: 110px;
+  border: 1px solid var(--color-line, #ccc);
+  font: inherit;
+}
+
+.inline-fix-5 {
+  font-weight: 700;
+  margin-top: 0.75rem;
+}
+
+.inline-fix-6 {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--color-line, #ddd);
+}
+
+.inline-fix-7 {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 420px;
+  margin-top: 0.75rem;
+}
+
+.inline-fix-8 {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.inline-fix-9 {
+  width: 100%;
+  padding: 0.55rem;
+  border: 1px solid var(--color-line, #ccc);
+  font: inherit;
+}
+
+.inline-fix-10 {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border: 1px solid var(--color-ink, #111);
+  background: var(--color-soft, #f6f6f6);
+}
+
+.inline-fix-11 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inline-fix-12 {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}
+
+.history-entry {
+  display: grid;
+  gap: 0.2rem;
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.history-entry-meta {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+.fit-first-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 1.5rem 3rem;
+  padding: 2rem 2.5rem;
+  margin-top: 2rem;
+  background: var(--color-accent);
+}
+
+.fit-first-panel h2 {
+  margin-top: 0.7rem;
+  font-size: clamp(2rem, 3.2vw, 3.4rem);
+}
+
+.fit-first-copy {
+  max-width: 500px;
+}
+
+.fit-first-copy p {
+  font-size: 0.86rem;
+}
+
+.fit-first-copy .button {
+  margin-top: 1rem;
+}
+
+.product-section-express {
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.product-section-express .product-information {
+  padding: 2rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+}
+
+.ab-report-section {
+  display: grid;
+  grid-template-columns: 0.32fr 1fr;
+  column-gap: 3rem;
+  padding-block: 3rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.ab-version-grid {
+  display: grid;
+  grid-column: 2;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ab-version-card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.8rem;
+  padding: 1.4rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-white);
+}
+
+.ab-version-card h3 {
+  font-size: 1.1rem;
+}
+
+.ab-version-card p:not(.eyebrow) {
+  color: var(--color-muted);
+  font-size: 0.84rem;
+}
+
+.ab-version-card .button {
+  margin-top: auto;
+}
+
+.ab-report-section > .guide-note,
+.ab-report-content {
+  grid-column: 2;
+}
+
+.ab-report-content {
+  display: grid;
+  gap: 1rem;
+  max-width: 760px;
+}
+
+.ab-steps {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0;
+  padding-left: 1.3rem;
+  font-size: 0.84rem;
+}
+
+.ab-results,
+.ab-notes {
+  margin: 0;
+}
+
+.ab-results > div,
+.ab-notes > div {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.4fr) 1fr;
+  gap: 1rem;
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 0.82rem;
+}
+
+.ab-results dt,
+.ab-notes dt {
+  color: var(--color-muted);
+}
+
+.ab-results dd,
+.ab-notes dd {
+  margin: 0;
+}
+
+.ab-report-content .draft-label {
+  justify-self: start;
+}
+
+@media (width <= 760px) {
+  .fit-first-panel {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    padding: 1.5rem;
+  }
+
+  .product-section-express {
+    grid-template-columns: 1fr;
+  }
+
+  .product-section-express .product-information {
+    padding: 1.25rem;
+  }
+
+  .ab-report-section {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-block: 2.3rem;
+  }
+
+  .ab-version-grid,
+  .ab-report-section > .guide-note,
+  .ab-report-content {
+    grid-column: 1;
+  }
+}
+
+@media (width <= 520px) {
+  .ab-version-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ab-results > div,
+  .ab-notes > div {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}

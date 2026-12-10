@@ -31,7 +31,7 @@ This template starts with a working, deliberately neutral storefront. Your audie
 
 Save an HTML, CSS, JavaScript, or asset file under `public/` to refresh the local browser automatically; unsaved edits do not appear. A refresh resets the temporary demo bag. `npm start` is an alias for this same development mode. Press **Ctrl+C** in the terminal running the server to stop it. To switch to a plain preview, stop the server first, then use `npm run preview` and reopen its printed address. Refresh the browser yourself after saving. These commands serve your local files; publishing to GitHub Pages is a later step.
 
-**First success checkpoint:** you can see the neutral white T-shirt page, choose a size, and add it to the demo bag. Tell the agent what you actually see. The bag is a demonstration; it does not take payments, persist between visits, or place orders.
+**First success checkpoint:** you can see the neutral white T-shirt page, choose a size, and add it to the demo bag. Tell the agent what you actually see. Demo checkout accepts fictional information only; it does not take payments or send orders to a server. Demo order history is stored in this browser's `localStorage`, while the bag itself resets on reload.
 
 If a command fails, paste the real error into the same chat. If the port is in use, let the agent help you stop your earlier preview or use `PORT=5175 npm run dev`, then open its printed address. You can ask for a hint, an example, or a small recommendation at any time. You do not need to know the branding vocabulary first.
 
@@ -56,7 +56,10 @@ You work at your own pace. There is no required class demonstration, quiz, separ
 
 | File                                   | Purpose                                                                                                    |
 | -------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| `public/index.html`                    | Working storefront; the first branding feature is still pending                                            |
+| `public/index.html`                    | Version A editorial storefront                                                                             |
+| `public/version-b.html`                | Version B fit-information-first storefront; shares product data and styles with Version A                  |
+| `public/build-ab.html`                 | Review 3 A/B links, setup, actual check results, and space for human comparison notes                      |
+| `public/shop.js` / `public/brand.json` | Shared store behavior and product data for both versions                                                   |
 | `public/styleguide.html`               | Live identity board using the storefront's shared styles and assets                                        |
 | `public/studio.html`                   | Short studio overview, also [available online](https://kaw393939.github.io/is117-brand-studio/studio.html) |
 | [SPEC.md](SPEC.md)                     | The concise record of your chosen decisions and evidence                                                   |
@@ -66,6 +69,8 @@ You work at your own pace. There is no required class demonstration, quiz, separ
 
 The README is the authoritative startup path. The online overview introduces the exercise; it does not replace your local project or chat.
 
+For Review 3, open [Version A](public/index.html), [Version B](public/version-b.html), or the [Build A/B record](public/build-ab.html). Both storefronts use the same product and browser-local demo order history; the record leaves classmate findings and the final choice open until those decisions are actually made.
+
 ## Prepared checks
 
 `npm run check` runs formatting, HTML/CSS/JavaScript lint, server tests, and a real Chromium browser journey with Playwright and axe accessibility checks. Use `npm run format` to fix formatting, then check again. Fix lint problems in the source; keep the prepared rules. If Chromium is missing, the agent can explain and run `npm run setup:browser`, then retry. That command installs the browser dependency; it is not an additional tool choice.
@@ -74,7 +79,7 @@ Positive cases check intended behavior, such as adding a selected size. Negative
 
 Checks can find defects and some accessibility barriers. They do not verify that the page and guide express the same identity; compare their logo, typography, components, and voice in the browser. They cannot prove that your audience will value the brand, that a claim is true, or that every person can use the site. Your own browser observation adds evidence; it does not stand in for customer research.
 
-After `BRAND-001`, choose **one** next cycle with less guidance: perhaps a useful brand story, a fit guide with supported information, or a richer demo bag. A real checkout would be a separate project decision.
+After `BRAND-001`, choose **one** next cycle with less guidance: perhaps a useful brand story, a fit guide with supported information, or richer demo-bag behavior. The Review 3 checkout is only a browser-local demonstration; a real checkout would be a separate project decision.
 
 ## Publish when you keep the site
 
