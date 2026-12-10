@@ -185,13 +185,15 @@ p + p {
   align-items: center;
   gap: 1.5rem;
   padding: 0.8rem 3rem;
-  background: var(--color-accent);
+  background: #ff765e;
+  color: #29223f;
   font-size: 0.73rem;
   line-height: 1.5;
 }
 
 .starter-notice a {
   flex-shrink: 0;
+  color: #29223f;
   font-weight: 650;
 }
 
@@ -200,7 +202,9 @@ p + p {
   display: flex;
   align-items: center;
   gap: 3rem;
-  border-bottom: 1px solid var(--color-line);
+  border-bottom: 1px solid rgb(245 241 232 / 28%);
+  background: #29223f;
+  color: #f5f1e8;
 }
 
 .brand-link {
@@ -1994,4 +1998,25 @@ legend {
   .hero-make-link {
     transition: none;
   }
+}
+
+/* Keep the navigation background full-width while aligning content to the page grid. */
+body > .site-header.wrap {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+  padding-inline: max(1.25rem, calc((100vw - var(--page-width)) / 2));
+}
+
+.site-header .bag-count {
+  border-color: rgb(245 241 232 / 72%);
+}
+
+.site-header :focus-visible {
+  outline-color: #ff765e;
+}
+
+.site-header .button-secondary {
+  border-color: rgb(245 241 232 / 72%);
+  color: #f5f1e8;
 }
