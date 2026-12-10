@@ -16,8 +16,8 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <aside class="starter-notice" aria-label="A/B test switcher">
       <span>
-        <strong>Version A (Editorial Layout).</strong> Testing two storefront
-        flows for Review 3.
+        <strong>Version A (Launch choice).</strong> Version B remains available
+        for comparison.
       </span>
       <a href="version-b.html"
         >Compare Version B (Fit Information First)
@@ -66,7 +66,7 @@
             fetchpriority="high"
           />
           <div class="image-caption">
-            <span>One product. Room for your point of view.</span>
+            <span>Offer shown: one plain white short-sleeved T-shirt.</span>
             <span aria-hidden="true">↗</span>
           </div>
         </div>
@@ -93,11 +93,47 @@
             <span class="micro-label">Fictional demo price</span>
           </div>
 
+          <aside
+            class="offer-clarity"
+            aria-label="What the demo offer includes"
+          >
+            <svg
+              class="offer-clarity-icon"
+              viewBox="0 0 48 48"
+              aria-hidden="true"
+            >
+              <path
+                d="m17 8-7 3-7 8 6 6 4-4v19h22V21l4 4 6-6-7-8-7-3c-1.6 3-3.6 4.5-7 4.5S18.6 11 17 8Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M17 8c1 5 3.4 7.5 7 7.5S30 13 31 8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+            <div>
+              <p class="offer-clarity-label">What is included</p>
+              <p class="offer-clarity-copy">
+                <strong>One plain white T-shirt.</strong> This is a fictional
+                demo offer; no real payment or shipment is placed.
+              </p>
+            </div>
+          </aside>
+
           <form id="product-form" class="product-form" novalidate>
             <fieldset aria-describedby="size-help size-error">
-              <legend>Choose a size</legend>
+              <legend>Choose a demo size</legend>
               <p id="size-help" class="field-help">
                 Demo sizes: S, M, L, and XL.
+              </p>
+              <p class="field-help size-fit-note">
+                These labels are only for trying the demo; garment measurements
+                and fit guidance are not available.
               </p>
               <div class="size-options" data-size-options></div>
               <p id="size-error" class="field-error" role="alert" hidden>
@@ -107,7 +143,7 @@
 
             <div class="inline-fix-2">
               <label for="quantity-input" class="inline-fix-3">
-                Quantity (1–10)
+                Quantity to add (1–10)
               </label>
               <input
                 id="quantity-input"
@@ -122,7 +158,8 @@
                 required
               />
               <p id="quantity-help" class="field-help">
-                Enter a whole number from 1 to 10.
+                Choose how many demo shirts to add. The bag total updates after
+                you add them.
               </p>
               <p id="qty-error" class="field-error" role="alert" hidden>
                 Enter a whole quantity between 1 and 10.
@@ -159,13 +196,138 @@
         </div>
       </section>
 
+      <section class="demo-flow wrap" aria-labelledby="demo-flow-title">
+        <div class="demo-flow-heading">
+          <div>
+            <p class="eyebrow">How to use this demo</p>
+            <h2 id="demo-flow-title">Four clear steps. No real purchase.</h2>
+          </div>
+          <p>
+            The product image and price describe a fictional demo item. This
+            page does not take payment or place a shipment.
+          </p>
+        </div>
+        <ol class="demo-flow-steps">
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="m17 8-7 3-7 8 6 6 4-4v19h22V21l4 4 6-6-7-8-7-3c-1.6 3-3.6 4.5-7 4.5S18.6 11 17 8Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M17 8c1 5 3.4 7.5 7 7.5S30 13 31 8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">01 / Offer</span>
+            <h3>One white T-shirt</h3>
+            <p>
+              The offer is one plain white short-sleeved shirt at the fictional
+              demo price shown above.
+            </p>
+          </li>
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect
+                x="5"
+                y="7"
+                width="38"
+                height="34"
+                rx="2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+              <path
+                d="M5 16h38M13 23v11m6-11h-6m18-1v13m-6-7h6"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">02 / Controls</span>
+            <h3>Choose size + quantity</h3>
+            <p>
+              Select a demo size label and a whole quantity from 1 to 10. Fit
+              measurements are not provided; the bag shows your calculated
+              total.
+            </p>
+          </li>
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect
+                x="5"
+                y="9"
+                width="38"
+                height="30"
+                rx="3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+              <path
+                d="M5 18h38m-28 9h11m-11 5h7m14-18 7 7m0-7-7 7"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">03 / Checkout</span>
+            <h3>Use fake information</h3>
+            <p>
+              Enter fictional name and email details only. No payment is
+              requested; those details are saved in this browser's demo order
+              history.
+            </p>
+          </li>
+          <li class="demo-flow-step">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M12 5h18l7 7v31H12z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M29 5v9h8M18 22h13m-13 6h13m-13 6h8"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+              <path
+                d="M7 16v27h23"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.8"
+              />
+            </svg>
+            <span class="demo-step-number">04 / History</span>
+            <h3>Find your saved order</h3>
+            <p>
+              Your reference and total remain in this browser after reload and
+              are shared by Version A and Version B.
+            </p>
+          </li>
+        </ol>
+      </section>
+
       <section
         id="demo-bag"
         class="bag-section wrap"
         aria-labelledby="bag-title"
       >
         <div>
-          <p class="eyebrow">Step 2 · Bag &amp; Demo Checkout</p>
+          <p class="eyebrow">Review &amp; complete the demo</p>
           <h2 id="bag-title">Your demo bag.</h2>
         </div>
         <div class="bag-details">
@@ -188,11 +350,15 @@
 
           <hr class="inline-fix-6" />
 
-          <h3>Place Demo Order (Fake Info Only)</h3>
+          <h3>Demo checkout — fake information only</h3>
+          <p id="checkout-help" class="field-help">
+            Use made-up details. No payment or shipment is placed; the name and
+            email are saved only in this browser's demo order history.
+          </p>
           <form id="checkout-form" novalidate class="inline-fix-7">
             <div>
               <label for="customer-name" class="inline-fix-8"
-                >Demo Full Name</label
+                >Fake full name</label
               >
               <input
                 id="customer-name"
@@ -201,12 +367,12 @@
                 class="inline-fix-9"
                 autocomplete="off"
                 required
-                aria-describedby="checkout-error"
+                aria-describedby="checkout-help checkout-error"
               />
             </div>
             <div>
               <label for="customer-email" class="inline-fix-8"
-                >Demo Email</label
+                >Fake email address</label
               >
               <input
                 id="customer-email"
@@ -215,7 +381,7 @@
                 class="inline-fix-9"
                 autocomplete="off"
                 required
-                aria-describedby="checkout-error"
+                aria-describedby="checkout-help checkout-error"
               />
             </div>
             <p id="checkout-error" class="field-error" role="alert" hidden></p>
@@ -234,7 +400,7 @@
           <hr class="inline-fix-6" />
 
           <div class="inline-fix-11">
-            <h3>Saved Order History (Persists on Reload)</h3>
+            <h3>Saved demo order history</h3>
             <button
               id="clear-history"
               class="text-button"
@@ -244,8 +410,16 @@
               Clear history
             </button>
           </div>
+          <p id="history-help" class="field-help">
+            Reload this browser or open Version B to find saved references and
+            totals. Clearing browser storage removes this local demo history.
+          </p>
           <p id="history-error" class="field-error" role="alert" hidden></p>
-          <ul id="order-history-list" class="inline-fix-12"></ul>
+          <ul
+            id="order-history-list"
+            class="inline-fix-12"
+            aria-describedby="history-help"
+          ></ul>
         </div>
       </section>
     </main>
@@ -257,7 +431,7 @@
       </p>
       <p class="footer-tagline">Fictional product. Real design decisions.</p>
       <a href="build-ab.html"
-        >Review 3 Build A/B record <span aria-hidden="true">↗</span></a
+        >Build A/B + Improve record <span aria-hidden="true">↗</span></a
       >
     </footer>
   </body>

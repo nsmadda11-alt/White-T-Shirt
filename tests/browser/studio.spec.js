@@ -23,6 +23,7 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
     .click();
   await expect(page.locator("#bag-count")).toHaveText("1");
   await expect(page.locator("#bag-status")).toContainText("M");
+  await expect(page.locator("#bag-items")).toContainText("The syntax T-shirt");
   await page.locator('input[name="size"][value="L"]').check();
   await page
     .getByRole("button", { name: "Add to demo bag", exact: true })
@@ -62,6 +63,45 @@ test("Version B puts the fit information first and keeps the shared product data
       .evaluateAll((inputs) => inputs.map((input) => input.value)),
   ).toEqual(sizes);
   await expect(page.locator("#bag-count")).toHaveText("0");
+});
+
+test("Version A explains the offer, controls, checkout, and saved history", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto("/");
+
+  await expect(page.locator(".shirt-image")).toHaveAttribute(
+    "alt",
+    "Plain white, unbranded short-sleeved T-shirt",
+  );
+  await expect(page.locator(".offer-clarity")).toContainText(
+    "One plain white T-shirt",
+  );
+  await expect(page.locator(".demo-flow-steps > li")).toHaveCount(4);
+  await expect(page.locator(".demo-flow-steps")).toContainText(
+    "Choose size + quantity",
+  );
+  await expect(page.locator(".demo-flow-steps")).toContainText(
+    "Use fake information",
+  );
+  await expect(page.locator(".demo-flow-steps")).toContainText(
+    "Find your saved order",
+  );
+  await expect(
+    page.getByLabel("Quantity to add (1–10)", { exact: true }),
+  ).toBeVisible();
+  await expect(page.locator("#checkout-help")).toContainText(
+    "No payment or shipment is placed",
+  );
+  await expect(page.locator("#history-help")).toContainText(
+    "Reload this browser",
+  );
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= window.innerWidth,
+    ),
+  ).toBeTruthy();
 });
 
 test("invalid size, quantity, and checkout details do not create an order", async ({
@@ -117,9 +157,11 @@ test("demo orders keep unique totals in shared history across reloads and versio
   );
   await page.reload();
   await expect(page.locator("#order-history-list")).toContainText(referenceA);
+  await expect(page.locator("#order-history-list")).toContainText("$200 USD");
 
   await page.goto("/version-b.html");
   await expect(page.locator("#order-history-list")).toContainText(referenceA);
+  await expect(page.locator("#order-history-list")).toContainText("$200 USD");
   await page.locator('input[name="size"][value="S"]').check();
   await page.locator("#quantity-input").fill("1");
   await page
@@ -142,9 +184,12 @@ test("demo orders keep unique totals in shared history across reloads and versio
 
   await page.reload();
   await expect(page.locator("#order-history-list")).toContainText(referenceB);
+  await expect(page.locator("#order-history-list")).toContainText("$100 USD");
   await page.goto("/");
   await expect(page.locator("#order-history-list")).toContainText(referenceA);
   await expect(page.locator("#order-history-list")).toContainText(referenceB);
+  await expect(page.locator("#order-history-list")).toContainText("$200 USD");
+  await expect(page.locator("#order-history-list")).toContainText("$100 USD");
 });
 
 test("keyboard: the skip link reaches main and the size controls work without a mouse", async ({

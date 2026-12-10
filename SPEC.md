@@ -6,10 +6,10 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- Stage: Baseline ready to try; brand decisions pending.
-- Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Pending learner scope agreement.
-- Next small decision: Confirm the first slice after trying the neutral storefront.
+- Stage: Review 4 — Improve — T-shirt.
+- Current feature: Clarify Version A's offer, shopping controls, demo checkout, and saved history.
+- Status: Version A selected for launch; uncoached classmate observations remain unrecorded.
+- Next small step: Run the uncoached classmate task and record actual hesitation or questions.
 
 ## Product boundary
 
@@ -136,7 +136,7 @@ Ask your classmate to choose one story from your plan and explain how they would
 
 - **Included:** One plain white T-shirt, Null Variable developer branding, two fit-information approaches, size and quantity selection, order summary, simulated checkout, and browser-local order history.
 - **Not claimed:** Real payment, real order fulfillment, or unsupported claims about fit, materials, delivery, or popularity.
-- **Status:** A/B storefronts and browser-local demo checkout implemented; automated checks pass. Uncoached comparison and final version choice remain pending.
+- **Status:** A/B storefronts and browser-local demo checkout implemented; automated checks pass. The uncoached comparison remains pending; Version A is selected for launch in Review 4.
 
 ## Plan Portfolio
 
@@ -219,4 +219,14 @@ Both approaches will use accurate project claims and link to the same evidence.
 - **Project record:** [public/build-ab.html](public/build-ab.html) includes setup, links, automated results, the order-reload notes, and uncoached comparison fields.
 - **Automated verification:** `npm run check` — passed: formatting, ESLint, HTML validation, Stylelint, 7 server tests, and 19 Chromium browser tests. See [browser tests](tests/browser/studio.spec.js) for Version B, invalid inputs, unique totals, and order-history persistence across reloads and versions.
 - **Uncoached classmate notes:** Not recorded yet.
-- **Final version choice and learner rationale:** Not chosen yet; decide after a real comparison.
+- **Final version choice:** Version A (`public/index.html`) selected for launch in Review 4. A rationale based on an uncoached comparison is not yet recorded.
+
+## Review 4 — Improve — T-shirt
+
+- **Launch choice:** Version A — [public/index.html](public/index.html), selected by the learner. Version B remains available at [public/version-b.html](public/version-b.html).
+- **Improvement:** Version A adds a clearly labeled fictional offer, explicit size/quantity guidance, and a four-step illustrated explanation of the offer, controls, fake-information checkout, and browser-local order history.
+- **Classmate evidence:** Uncoached observations and hesitation points are not recorded yet.
+- **GitHub feedback:** [Issue #4](https://github.com/nsmadda11-alt/White-T-Shirt/issues/4) raised an item-name mismatch. Current product data, heading, bag entry, and image description consistently identify a T-shirt. The add-to-bag test checks the displayed name; issue closure is deferred for reporter verification.
+- **Automated retry:** `npm run check` passed formatting, lint, 7 server tests, and 20 Chromium browser tests. The browser journey confirms the generated Version A reference and $200 USD total remain after reload, then checks a distinct Version B reference and $100 USD total across reloads and both versions.
+- **Render inspection:** Desktop 1280 × 800 and phone 375 × 812; Version A's image loaded, the guide reflows from four columns to one, and Version A, Version B, Build A/B record, style guide, and studio overview showed no horizontal overflow at either size.
+- **Links and user stories:** Automated page-integrity checks passed for internal links; browser journeys cover size/quantity selection, calculated totals, invalid checkout feedback, and saved order lookup.
