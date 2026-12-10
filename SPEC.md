@@ -23,39 +23,39 @@ The product is the same white T-shirt throughout the comparison. The baseline of
 
 The primary need guides the page. The selected audience and need are learner choices; they remain assumptions until supported by real audience feedback.
 
-| Tiny card                             | Primary audience                                      | Secondary audience        |
-| ------------------------------------- | ----------------------------------------------------- | ------------------------- |
-| Person in a concrete situation        | Independent creatives and makers                      | Not chosen yet            |
-| Goal or meaning they seek             | A blank canvas for self-expression                     | Not chosen yet            |
-| Concern before choosing               | Not chosen yet                                        | Not chosen yet            |
-| What the page should help them decide | Not chosen yet                                        | Not chosen yet            |
-| Evidence or assumption                | Learner choice; assumption, not validated             | Assumption; not validated |
+| Tiny card                             | Primary audience                          | Secondary audience        |
+| ------------------------------------- | ----------------------------------------- | ------------------------- |
+| Person in a concrete situation        | Independent creatives and makers          | Not chosen yet            |
+| Goal or meaning they seek             | A blank canvas for self-expression        | Not chosen yet            |
+| Concern before choosing               | Not chosen yet                            | Not chosen yet            |
+| What the page should help them decide | Not chosen yet                            | Not chosen yet            |
+| Evidence or assumption                | Learner choice; assumption, not validated | Assumption; not validated |
 
 ## Early brand brief
 
-| Decision                                 | Agreement |
-| ---------------------------------------- | --------- |
-| Brand name                               | Not chosen yet; current site uses Null Variable |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | The Outlaw (learner-selected) |
-| Three voice traits                       | Not chosen yet |
+| Decision                                 | Agreement                                                         |
+| ---------------------------------------- | ----------------------------------------------------------------- |
+| Brand name                               | Not chosen yet; current site uses Null Variable                   |
+| One-sentence promise                     | Not chosen yet                                                    |
+| Primary archetype: the brand's character | The Outlaw (learner-selected)                                     |
+| Three voice traits                       | Not chosen yet                                                    |
 | One example line in this voice           | AI draft in previews: “A blank canvas. No default.” Not approved. |
-| Learner's predicted audience effect      | Not chosen yet |
+| Learner's predicted audience effect      | Not chosen yet                                                    |
 
 ## Visual decision
 
 Both previews use the same white T-shirt, AI-drafted headline/support/action, product price label, and size-choice link. The copy remains a proposal, not a final learner decision.
 
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | AI draft: “A blank canvas. No default.” / plain white tee for independent creatives and makers seeking space for their point of view / “Choose a demo size.” |
-| Modernist preview, reference, and annotations     | Draft in [outlaw-hero-directions.html](public/explorations/outlaw-hero-directions.html); Edward McKnight Kauffer, *Drawing* (1934), V&A no. E.3770-2004. Grid, angular framing, hard rules, one warning-red signal. Intended to make the message read as a challenge to a default uniform; risk: could feel severe or technical. [V&A reference](https://www.vam.ac.uk/articles/what-was-modernism). |
-| Postmodernist preview, reference, and annotations | Same file; Martine Bedin (for Memphis), *Super lamp prototype* (1981), V&A no. M.1-2011. Layered labels, tilted stamp, bright color collisions, playful shapes. Intended to invite creative self-expression; risk: clutter may distract from the shirt or controls. [V&A reference](https://www.vam.ac.uk/articles/what-is-postmodernism). |
-| Chosen direction and reason                       | Not chosen yet |
-| Original SVG logo                                 | Not chosen yet |
-| Monochrome and small-size variants                | Not chosen yet |
-| Logo review at actual use size                    | Not checked yet |
-| Shared palette, typography, spacing, and assets   | Exploratory only; final system not chosen yet |
+| Item                                              | Agreement or evidence                                                                                                                                                                                                                                                                                                                                                                                |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shared headline / support / action                | AI draft: “A blank canvas. No default.” / plain white tee for independent creatives and makers seeking space for their point of view / “Choose a demo size.”                                                                                                                                                                                                                                         |
+| Modernist preview, reference, and annotations     | Draft in [outlaw-hero-directions.html](public/explorations/outlaw-hero-directions.html); Edward McKnight Kauffer, _Drawing_ (1934), V&A no. E.3770-2004. Grid, angular framing, hard rules, one warning-red signal. Intended to make the message read as a challenge to a default uniform; risk: could feel severe or technical. [V&A reference](https://www.vam.ac.uk/articles/what-was-modernism). |
+| Postmodernist preview, reference, and annotations | Same file; Martine Bedin (for Memphis), _Super lamp prototype_ (1981), V&A no. M.1-2011. Layered labels, tilted stamp, bright color collisions, playful shapes. Intended to invite creative self-expression; risk: clutter may distract from the shirt or controls. [V&A reference](https://www.vam.ac.uk/articles/what-is-postmodernism).                                                           |
+| Chosen direction and reason                       | Not chosen yet                                                                                                                                                                                                                                                                                                                                                                                       |
+| Original SVG logo                                 | Not chosen yet                                                                                                                                                                                                                                                                                                                                                                                       |
+| Monochrome and small-size variants                | Not chosen yet                                                                                                                                                                                                                                                                                                                                                                                       |
+| Logo review at actual use size                    | Not checked yet                                                                                                                                                                                                                                                                                                                                                                                      |
+| Shared palette, typography, spacing, and assets   | Exploratory only; final system not chosen yet                                                                                                                                                                                                                                                                                                                                                        |
 
 ## Ethical persuasion
 
