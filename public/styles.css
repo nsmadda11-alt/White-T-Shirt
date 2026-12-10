@@ -2020,3 +2020,339 @@ body > .site-header.wrap {
   border-color: rgb(245 241 232 / 72%);
   color: #f5f1e8;
 }
+
+/* Outlaw field kit: original, browser-local maker interactions. */
+.outlaw-toolkit {
+  margin-block: 2rem 5rem;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  background: #29223f;
+  color: #f5f1e8;
+}
+
+.toolkit-heading {
+  max-width: 42rem;
+  margin-bottom: 2rem;
+}
+
+.toolkit-heading h2 {
+  margin-top: 0.5rem;
+}
+
+.toolkit-heading > p:last-child {
+  margin-top: 0.8rem;
+  color: rgb(245 241 232 / 78%);
+}
+
+.toolkit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: 1.5rem;
+  border-top: 5px solid #ff765e;
+  background: #f5f1e8;
+  color: #29223f;
+}
+
+.tool-card-prompt {
+  border-color: #9876b5;
+}
+
+.tool-card-note {
+  border-color: #a5a947;
+}
+
+.tool-card-index {
+  color: #5b5369;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+
+.tool-card h3 {
+  margin-top: 0.65rem;
+}
+
+.tool-card > p:not(.tool-card-index) {
+  margin-top: 0.5rem;
+  margin-bottom: 1.25rem;
+  color: #514c58;
+  font-size: 0.9rem;
+}
+
+.tool-card > .button {
+  margin-top: auto;
+}
+
+.field-note-form {
+  width: 100%;
+}
+
+.field-note-form label,
+.canvas-controls > label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.field-note-form textarea,
+.canvas-controls > input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem;
+  border: 1px solid #8b8493;
+  background: #fffdfa;
+  color: #29223f;
+  font: inherit;
+}
+
+.field-note-form textarea {
+  resize: vertical;
+}
+
+.field-note-actions,
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.field-note-actions .button,
+.dialog-actions .button,
+.tool-card .button {
+  gap: 0.8rem;
+  min-height: 2.8rem;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.76rem;
+}
+
+.field-note-actions .text-button,
+.dialog-actions .text-button {
+  color: #29223f;
+}
+
+.field-note-status,
+.feature-status {
+  margin-top: 0.75rem;
+  color: #514c58;
+  font-size: 0.75rem;
+}
+
+.saved-field-note {
+  margin: 1rem 0 0;
+  padding: 0.9rem 1rem;
+  border-left: 3px solid #ff765e;
+  background: #fffdfa;
+  color: #29223f;
+}
+
+.saved-field-note p {
+  white-space: pre-wrap;
+}
+
+.outlaw-dialog {
+  width: min(760px, calc(100% - 2rem));
+  max-width: none;
+  max-height: min(90vh, 54rem);
+  overflow: auto;
+  padding: 0;
+  border: 2px solid #ff765e;
+  background: #f5f1e8;
+  color: #29223f;
+  box-shadow: 14px 14px 0 #9876b5;
+}
+
+.outlaw-dialog::backdrop {
+  background: rgb(24 18 36 / 78%);
+}
+
+.outlaw-dialog-inner {
+  position: relative;
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+
+.outlaw-dialog-inner h2 {
+  max-width: 14ch;
+  margin-top: 0.5rem;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+}
+
+.dialog-intro {
+  margin-top: 0.6rem;
+  color: #514c58;
+}
+
+.dialog-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 1px solid #29223f;
+  background: #ff765e;
+  color: #29223f;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.canvas-lab-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.canvas-preview {
+  position: relative;
+  display: grid;
+  min-height: 17rem;
+  place-items: center;
+  overflow: hidden;
+  background: #ff765e;
+  box-shadow: 8px 8px 0 #e7ef55;
+}
+
+.canvas-preview img {
+  width: min(100%, 20rem);
+}
+
+.canvas-preview > span {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  width: 7rem;
+  transform: translate(-50%, -50%) rotate(-5deg);
+  color: var(--chosen-ink, #171a18);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.ink-picker {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 1.2rem;
+}
+
+.ink-picker legend {
+  margin-bottom: 0.5rem;
+}
+
+.ink-picker label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  font-size: 0.78rem;
+}
+
+.ink-picker input {
+  accent-color: #29223f;
+}
+
+.ink-swatch {
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid rgb(41 34 63 / 60%);
+  border-radius: 50%;
+}
+
+.ink-carbon {
+  background: #171a18;
+}
+
+.ink-signal {
+  background: #9d3429;
+}
+
+.ink-bruise {
+  background: #5a3479;
+}
+
+.ink-riot {
+  background: #536000;
+}
+
+.prompt-slip {
+  margin: 1.5rem 0;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border-left: 5px solid #ff765e;
+  background: #29223f;
+  color: #f5f1e8;
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.hero-personal-mark {
+  position: absolute;
+  z-index: 1;
+  top: 52%;
+  left: 49%;
+  display: grid;
+  width: min(18%, 8rem);
+  min-height: 2rem;
+  place-items: center;
+  padding: 0.3rem;
+  transform: translate(-50%, -50%) rotate(-5deg);
+  color: var(--personal-ink, #171a18);
+  font-family: var(--font-mono);
+  font-size: clamp(0.5rem, 1.1vw, 0.82rem);
+  font-weight: 850;
+  line-height: 1.1;
+  text-align: center;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+
+@media (width <= 900px) {
+  .toolkit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tool-card-note {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (width <= 600px) {
+  .outlaw-toolkit {
+    margin-block: 1rem 3rem;
+  }
+
+  .toolkit-grid,
+  .canvas-lab-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tool-card-note {
+    grid-column: auto;
+  }
+
+  .canvas-preview {
+    min-height: 14rem;
+  }
+
+  .field-note-actions {
+    align-items: flex-start;
+  }
+}
