@@ -104,11 +104,9 @@
   setInk(getSelectedInk());
 
   canvasInput.addEventListener("input", renderPhrase);
-  canvasDialog
-    .querySelectorAll('input[name="canvas-ink"]')
-    .forEach((input) => {
-      input.addEventListener("change", () => setInk(getSelectedInk()));
-    });
+  canvasDialog.querySelectorAll('input[name="canvas-ink"]').forEach((input) => {
+    input.addEventListener("change", () => setInk(getSelectedInk()));
+  });
 
   document.querySelector("[data-open-canvas]").addEventListener("click", () => {
     canvasDialog.showModal();
@@ -144,14 +142,14 @@
   document
     .querySelector("[data-reset-design]")
     .addEventListener("click", () => {
-    safelyRemove(DESIGN_KEY);
-    canvasInput.value = "";
-    setInk("carbon");
-    renderPhrase();
-    heroMark.hidden = true;
-    heroMark.textContent = "";
-    canvasStatus.textContent = "Canvas reset. Your mark was removed.";
-  });
+      safelyRemove(DESIGN_KEY);
+      canvasInput.value = "";
+      setInk("carbon");
+      renderPhrase();
+      heroMark.hidden = true;
+      heroMark.textContent = "";
+      canvasStatus.textContent = "Canvas reset. Your mark was removed.";
+    });
 
   const noteRaw = safelyRead(NOTE_KEY);
   if (noteRaw) {
