@@ -9,8 +9,9 @@
     />
     <title>Null Variable — Storefront (Version B)</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=outlaw-top-2" />
+    <link rel="stylesheet" href="styles.css?v=outlaw-tools-1" />
     <script src="shop.js" defer></script>
+    <script src="brand-features.js?v=outlaw-tools-1" defer></script>
   </head>
   <body data-store-version="Version B (Fit First)">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -86,6 +87,12 @@
             height="880"
             fetchpriority="high"
           />
+          <span
+            id="hero-personal-mark"
+            class="hero-personal-mark"
+            aria-live="polite"
+            hidden
+          ></span>
           <span class="hero-sticker hero-sticker-signal" aria-hidden="true"
             >NO DEFAULT<br /><strong>JUST YOURS</strong></span
           >
@@ -193,6 +200,108 @@
           </dl>
         </div>
       </section>
+
+      <section class="outlaw-toolkit wrap" aria-labelledby="toolkit-title">
+        <div class="toolkit-heading">
+          <p class="eyebrow">OUTLAW FIELD KIT / 001</p>
+          <h2 id="toolkit-title">The blank is yours to break.</h2>
+          <p>Three small tools to turn a basic white tee into a point of view.</p>
+        </div>
+        <div class="toolkit-grid">
+          <article class="tool-card tool-card-canvas">
+            <p class="tool-card-index">01 / MAKE</p>
+            <h3>Canvas Lab</h3>
+            <p>Write a short mark, choose its ink, and see it land on the shirt.</p>
+            <button class="button button-primary" type="button" data-open-canvas>
+              Open the Canvas Lab <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article class="tool-card tool-card-prompt">
+            <p class="tool-card-index">02 / DEFY</p>
+            <h3>Prompt Contraband</h3>
+            <p>Pull a creative dare when the blank page feels too blank.</p>
+            <button class="button button-primary" type="button" data-open-prompt>
+              Deal me a prompt <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article class="tool-card tool-card-note">
+            <p class="tool-card-index">03 / KEEP</p>
+            <h3>Personal Field Note</h3>
+            <p>Save the idea behind your mark. It stays in this browser.</p>
+            <form id="field-note-form" class="field-note-form">
+              <label for="field-note-text">What rule are you rewriting?</label>
+              <textarea id="field-note-text" name="field-note" rows="3" maxlength="200" placeholder="A phrase, a memory, a reason..."></textarea>
+              <div class="field-note-actions">
+                <button class="button button-primary" type="submit">Save my note <span aria-hidden="true">↗</span></button>
+                <button class="text-button" type="button" data-clear-note>Clear note</button>
+              </div>
+              <p id="field-note-status" class="field-note-status" role="status" aria-live="polite">
+                Notes stay on this device; they are not sent anywhere.
+              </p>
+              <blockquote class="saved-field-note" data-saved-note-card hidden>
+                <p data-saved-note></p>
+              </blockquote>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <dialog class="outlaw-dialog" id="canvas-dialog" aria-labelledby="canvas-dialog-title">
+        <div class="outlaw-dialog-inner">
+          <button class="dialog-close" type="button" data-close-canvas aria-label="Close Canvas Lab">×</button>
+          <p class="eyebrow">FIELD KIT / TOOL 01</p>
+          <h2 id="canvas-dialog-title">Make your mark.</h2>
+          <p class="dialog-intro">A quick mockup, saved only in this browser.</p>
+          <div class="canvas-lab-layout">
+            <div class="canvas-preview">
+              <img src="assets/white-shirt.svg" alt="" />
+              <span id="canvas-preview-mark">MAKE YOUR OWN</span>
+            </div>
+            <div class="canvas-controls">
+              <label for="canvas-phrase">Your words (24 characters max)</label>
+              <input id="canvas-phrase" name="canvas-phrase" type="text" maxlength="24" value="MAKE YOUR OWN" autocomplete="off" />
+              <fieldset class="ink-picker">
+                <legend>Choose your ink</legend>
+                <label>
+                  <input type="radio" name="canvas-ink" value="carbon" checked />
+                  <span class="ink-swatch ink-carbon" aria-hidden="true"></span><span>Carbon</span>
+                </label>
+                <label>
+                  <input type="radio" name="canvas-ink" value="signal" />
+                  <span class="ink-swatch ink-signal" aria-hidden="true"></span><span>Signal</span>
+                </label>
+                <label>
+                  <input type="radio" name="canvas-ink" value="bruise" />
+                  <span class="ink-swatch ink-bruise" aria-hidden="true"></span><span>Bruise</span>
+                </label>
+                <label>
+                  <input type="radio" name="canvas-ink" value="riot" />
+                  <span class="ink-swatch ink-riot" aria-hidden="true"></span><span>Riot</span>
+                </label>
+              </fieldset>
+              <p id="canvas-status" class="feature-status" role="status" aria-live="polite">
+                Your design is a visual demo, not a real print order.
+              </p>
+              <div class="dialog-actions">
+                <button class="button button-primary" type="button" data-save-design>Save this mark <span aria-hidden="true">↗</span></button>
+                <button class="text-button" type="button" data-reset-design>Reset canvas</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog class="outlaw-dialog prompt-dialog" id="prompt-dialog" aria-labelledby="prompt-dialog-title">
+        <div class="outlaw-dialog-inner">
+          <button class="dialog-close" type="button" data-close-prompt aria-label="Close Prompt Contraband">×</button>
+          <p class="eyebrow">FIELD KIT / TOOL 02</p>
+          <h2 id="prompt-dialog-title">A dare for the blank.</h2>
+          <blockquote class="prompt-slip" id="prompt-slip" aria-live="polite">
+            Make a uniform for the version of you that refuses to blend in.
+          </blockquote>
+          <button class="button button-primary" type="button" data-deal-prompt>Deal another <span aria-hidden="true">↻</span></button>
+        </div>
+      </dialog>
 
       <section
         id="demo-bag"
