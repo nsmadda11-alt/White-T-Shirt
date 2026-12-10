@@ -1295,3 +1295,9 @@ legend {
     animation: none !important;
   }
 }
+
+.brand-wordmark {
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
