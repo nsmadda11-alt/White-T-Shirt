@@ -1672,6 +1672,7 @@ legend {
   --hero-pop: #ff765e;
   --hero-canvas: #e7ef55;
   --hero-paper: #f5f1e8;
+
   position: relative;
   isolation: isolate;
   width: 100%;
@@ -1871,22 +1872,22 @@ legend {
   color: rgb(245 241 232 / 68%);
 }
 
-.product-section-editorial .size-option span,
-.product-section-express .size-option span {
+.product-section-editorial .product-form .size-option span,
+.product-section-express .product-form .size-option span {
   border-color: rgb(245 241 232 / 38%);
   background: transparent;
   color: var(--hero-paper);
 }
 
-.product-section-editorial .size-option input:checked + span,
-.product-section-express .size-option input:checked + span {
+.product-section-editorial .product-form .size-option input:checked + span,
+.product-section-express .product-form .size-option input:checked + span {
   border-color: var(--hero-canvas);
   background: var(--hero-canvas);
   color: var(--hero-night);
 }
 
-.product-section-editorial .size-option input:hover + span,
-.product-section-express .size-option input:hover + span {
+.product-section-editorial .product-form .size-option input:hover + span,
+.product-section-express .product-form .size-option input:hover + span {
   border-color: var(--hero-pop);
 }
 
@@ -1921,6 +1922,7 @@ legend {
     translate: 0 14px;
     scale: 0.82;
   }
+
   to {
     opacity: 1;
     translate: 0 0;
@@ -1928,7 +1930,7 @@ legend {
   }
 }
 
-@media (max-width: 900px) {
+@media (width <= 900px) {
   .product-section-editorial,
   .product-section-express {
     padding-inline: 2rem;
@@ -1945,7 +1947,7 @@ legend {
   }
 }
 
-@media (max-width: 680px) {
+@media (width <= 680px) {
   .product-section-editorial,
   .product-section-express {
     grid-template-columns: minmax(0, 1fr);
