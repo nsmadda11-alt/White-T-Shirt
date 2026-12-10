@@ -1784,6 +1784,7 @@ legend {
   position: relative;
   z-index: 1;
   max-width: 640px;
+  background-color: var(--hero-night);
   padding-block: 0;
 }
 
