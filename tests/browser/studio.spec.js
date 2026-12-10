@@ -24,7 +24,7 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
   await expect(page.locator("#bag-count")).toHaveText("1");
   await expect(page.locator("#bag-status")).toContainText("M");
   await expect(page.locator("#bag-items")).toContainText(
-    "For everyone and anytime",
+    "No rules. Just a blank canvas.",
   );
   await page.locator('input[name="size"][value="L"]').check();
   await page
@@ -45,10 +45,10 @@ test("all storefront versions share the grounded product copy and demo disclaime
   for (const route of ["/", "/version-b.html", "/store-b.html"]) {
     await page.goto(route);
     await expect(page.locator("#product-title")).toHaveText(
-      "For everyone and anytime",
+      "No rules. Just a blank canvas.",
     );
     await expect(page.locator(".product-intro")).toHaveText(
-      "A simple white tee for the plans and routines that make up everyday life.",
+      "A plain white tee for independent makers to make their own.",
     );
     await expect(page.locator(".product-description")).toHaveText(
       "Just a plain white T-shirt for this classroom demo. We have not provided material, measurement, or fit details.",

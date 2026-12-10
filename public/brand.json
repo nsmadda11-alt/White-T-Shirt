@@ -1,11 +1,11 @@
 {
   "name": "Null Variable",
-  "tagline": "Zero noise. Pure syntax.",
-  "description": "Engineered for developers and creators who value pure utility and clean design.",
-  "accentColor": "#000000",
+  "tagline": "Start blank. Make it yours.",
+  "description": "A plain white tee as a blank canvas for independent creatives and makers.",
+  "accentColor": "#e7ef55",
   "product": {
-    "name": "For everyone and anytime",
-    "intro": "A simple white tee for the plans and routines that make up everyday life.",
+    "name": "No rules. Just a blank canvas.",
+    "intro": "A plain white tee for independent makers to make their own.",
     "description": "Just a plain white T-shirt for this classroom demo. We have not provided material, measurement, or fit details.",
     "priceCents": 10000,
     "currency": "USD",
