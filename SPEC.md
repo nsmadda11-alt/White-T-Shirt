@@ -205,7 +205,7 @@ Both approaches will use accurate project claims and link to the same evidence.
 
 - **Chosen layout:** [Layout A (`index.html`) / Layout B (`layout-b.html`)]
 - **Why:** [Explain why this layout fits your target AI/software engineering roles and what your classmate check showed]
-- *(Note: Career reflection kept private in Canvas.)*
+- _(Note: Career reflection kept private in Canvas.)_
 
 ### Peer Feedback & Review Status
 
