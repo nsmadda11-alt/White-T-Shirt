@@ -1301,3 +1301,66 @@ legend {
   font-size: 1.25rem;
   letter-spacing: -0.02em;
 }
+
+/* Extracted inline styles for html-validate no-inline-style */
+.inline-fix-1 {
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+.inline-fix-2 {
+  margin-top: 1rem;
+}
+.inline-fix-3 {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+.inline-fix-4 {
+  padding: 0.55rem 0.75rem;
+  width: 110px;
+  border: 1px solid var(--color-line, #ccc);
+  font: inherit;
+}
+.inline-fix-5 {
+  font-weight: 700;
+  margin-top: 0.75rem;
+}
+.inline-fix-6 {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--color-line, #ddd);
+}
+.inline-fix-7 {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 420px;
+  margin-top: 0.75rem;
+}
+.inline-fix-8 {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+.inline-fix-9 {
+  width: 100%;
+  padding: 0.55rem;
+  border: 1px solid var(--color-line, #ccc);
+  font: inherit;
+}
+.inline-fix-10 {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border: 1px solid var(--color-ink, #111);
+  background: var(--color-soft, #f6f6f6);
+}
+.inline-fix-11 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.inline-fix-12 {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}

@@ -31,10 +31,7 @@
         href="index.html"
         aria-label="Null Variable storefront home"
       >
-        <span
-          style="font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em"
-          >Null Variable</span
-        >
+        <span class="inline-fix-1">Null Variable</span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html" aria-current="page">Shop (A)</a>
@@ -112,11 +109,8 @@
               </p>
             </fieldset>
 
-            <div style="margin-top: 1rem">
-              <label
-                for="quantity-input"
-                style="display: block; font-weight: 600; margin-bottom: 0.35rem"
-              >
+            <div class="inline-fix-2">
+              <label for="quantity-input" class="inline-fix-3">
                 Quantity (1–10)
               </label>
               <input
@@ -126,12 +120,7 @@
                 min="1"
                 max="10"
                 value="1"
-                style="
-                  padding: 0.55rem 0.75rem;
-                  width: 110px;
-                  border: 1px solid var(--color-line, #ccc);
-                  font: inherit;
-                "
+                class="inline-fix-4"
               />
               <p id="qty-error" class="field-error" role="alert" hidden>
                 Enter a whole quantity between 1 and 10.
@@ -185,74 +174,37 @@
             Your demo bag is empty. Choose a size and quantity to try it.
           </p>
           <ul id="bag-items" class="bag-items"></ul>
-          <p style="font-weight: 700; margin-top: 0.75rem">
+          <p class="inline-fix-5">
             Current Total: <span id="bag-total">$0 USD</span>
           </p>
           <button id="clear-bag" class="text-button" type="button" disabled>
             Empty demo bag
           </button>
 
-          <hr
-            style="
-              margin: 1.5rem 0;
-              border: 0;
-              border-top: 1px solid var(--color-line, #ddd);
-            "
-          />
+          <hr class="inline-fix-6" />
 
           <h3>Place Demo Order (Fake Info Only)</h3>
-          <form
-            id="checkout-form"
-            novalidate
-            style="
-              display: grid;
-              gap: 0.75rem;
-              max-width: 420px;
-              margin-top: 0.75rem;
-            "
-          >
+          <form id="checkout-form" novalidate class="inline-fix-7">
             <div>
-              <label
-                for="customer-name"
-                style="
-                  display: block;
-                  font-size: 0.85rem;
-                  margin-bottom: 0.25rem;
-                "
+              <label for="customer-name" class="inline-fix-8"
                 >Demo Full Name</label
               >
               <input
                 id="customer-name"
                 type="text"
                 placeholder="Jordan Lee"
-                style="
-                  width: 100%;
-                  padding: 0.55rem;
-                  border: 1px solid var(--color-line, #ccc);
-                  font: inherit;
-                "
+                class="inline-fix-9"
               />
             </div>
             <div>
-              <label
-                for="customer-email"
-                style="
-                  display: block;
-                  font-size: 0.85rem;
-                  margin-bottom: 0.25rem;
-                "
+              <label for="customer-email" class="inline-fix-8"
                 >Demo Email</label
               >
               <input
                 id="customer-email"
                 type="email"
                 placeholder="jordan@example.com"
-                style="
-                  width: 100%;
-                  padding: 0.55rem;
-                  border: 1px solid var(--color-line, #ccc);
-                  font: inherit;
-                "
+                class="inline-fix-9"
               />
             </div>
             <p id="checkout-error" class="field-error" role="alert" hidden></p>
@@ -265,29 +217,12 @@
             id="order-confirmation"
             role="status"
             hidden
-            style="
-              margin-top: 1rem;
-              padding: 0.9rem;
-              border: 1px solid var(--color-ink, #111);
-              background: var(--color-soft, #f6f6f6);
-            "
+            class="inline-fix-10"
           ></p>
 
-          <hr
-            style="
-              margin: 1.5rem 0;
-              border: 0;
-              border-top: 1px solid var(--color-line, #ddd);
-            "
-          />
+          <hr class="inline-fix-6" />
 
-          <div
-            style="
-              display: flex;
-              justify-content: space-between;
-              align-items: center;
-            "
-          >
+          <div class="inline-fix-11">
             <h3>Saved Order History (Persists on Reload)</h3>
             <button
               id="clear-history"
@@ -298,10 +233,7 @@
               Clear history
             </button>
           </div>
-          <ul
-            id="order-history-list"
-            style="list-style: none; padding: 0; margin-top: 0.5rem"
-          ></ul>
+          <ul id="order-history-list" class="inline-fix-12"></ul>
         </div>
       </section>
     </main>
