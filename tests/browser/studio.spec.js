@@ -48,7 +48,13 @@ test("all storefront versions share the grounded product copy and demo disclaime
       "No rules. Just a blank canvas.",
     );
     await expect(page.locator(".product-intro")).toHaveText(
-      "A plain white tee for independent makers to make their own.",
+      "For independent creatives and makers who want a plain white tee to turn into their own design.",
+    );
+    await expect(page.locator(".design-choice-label")).toHaveText(
+      "My design choice",
+    );
+    await expect(page.locator(".design-choice-note")).toContainText(
+      "I wanted to be unique and make my website feel more fictional and fantasy-like, with comical colors.",
     );
     await expect(page.locator(".product-description")).toHaveText(
       "Just a plain white T-shirt for this classroom demo. We have not provided material, measurement, or fit details.",
