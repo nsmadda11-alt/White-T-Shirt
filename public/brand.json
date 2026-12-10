@@ -9,12 +9,7 @@
     "description": "Just a plain white T-shirt for this classroom demo. We have not provided material, measurement, or fit details.",
     "priceCents": 10000,
     "currency": "USD",
-    "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
+    "sizes": ["S", "M", "L", "XL"],
     "quantityLimit": 10,
     "image": "assets/white-shirt.svg",
     "imageAlt": "Plain white, unbranded short-sleeved T-shirt"
