@@ -196,3 +196,30 @@ Both approaches will use accurate project claims and link to the same evidence.
 
 ### Peer Feedback & Review Status
 * [Record any GitHub feedback items, your decision—fix, investigate, save for later, or decline—with reasoning, linked commit/PR/issue numbers, and retry requests; or note if waiting on a reviewer and whether Professor Williams was contacted.]
+
+## Build A/B Update (Review 3)
+
+### Live Versions & Setup
+* **Portfolio Repository:** https://github.com/nsmadda11-alt/portfolio
+* **Layout A (Project-First — `index.html`):** https://nsmadda11-alt.github.io/portfolio/index.html
+* **Layout B (Résumé-First — `layout-b.html`):** https://nsmadda11-alt.github.io/portfolio/layout-b.html
+* **T-Shirt Project:** Live site at https://nsmadda11-alt.github.io/White-T-Shirt/ and repository at https://github.com/nsmadda11-alt/White-T-Shirt
+* **Group Project:** Repository at https://github.com/nsmadda11-alt/group-business---meal-prep (built with Sebastian; clearly distinguishes finished work from planned work and states my contribution)
+* **Résumé & Profiles:** Résumé draft, LinkedIn (`https://www.linkedin.com/in/noel-madda-b7a0b0450/`), and GitHub (`https://github.com/nsmadda11-alt`) linked across both pages.
+
+### Build Notes & AI Assistance
+* **Built by me:** Planned the A/B approaches in `SPEC.md`, created the `portfolio` repository, configured GitHub Pages, wrote/verified accurate project claims and contribution details, and ran the classmate check.
+* **AI assistance:** Used AI to draft HTML/CSS structure for both layouts and verify required links/labels; manually checked that all links, repositories, and status labels matched my actual work.
+
+### Uncoached Classmate Check Results
+* **Tester:** [Classmate Name / Initials] (tested without coaching)
+* **Layout A (`index.html`) findings:** [Record whether they found both projects, my role/contribution, and my résumé/profile/repo links, plus any friction points]
+* **Layout B (`layout-b.html`) findings:** [Record the exact same checks on Layout B]
+
+### Final Layout Choice & Reasoning
+* **Chosen layout:** [Layout A (`index.html`) / Layout B (`layout-b.html`)]
+* **Why:** [Explain why this layout fits your target AI/software engineering roles and what your classmate check showed]
+* *(Note: Career reflection kept private in Canvas.)*
+
+### Peer Feedback & Review Status
+* [Record any GitHub feedback items, your decision—fix, investigate, save for later, or decline—with reasoning, linked commit/PR/issue numbers, and retry requests; or note if waiting on a reviewer and whether Professor Williams was contacted.]
