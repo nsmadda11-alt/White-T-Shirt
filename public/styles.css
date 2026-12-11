@@ -2779,9 +2779,18 @@ body > .site-header.wrap {
   .product-section-editorial .product-information,
   .product-section-express .product-information {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:;
-    "eyebrow" "title" "intro" "design" "cta" "description";
-    "price" "offer" "form" "disclaimer" "facts";
+    grid-template-areas:
+      "eyebrow"
+      "title"
+      "intro"
+      "design"
+      "cta"
+      "description"
+      "price"
+      "offer"
+      "form"
+      "disclaimer"
+      "facts";
     row-gap: 1rem;
     padding: 1.25rem;
   }
