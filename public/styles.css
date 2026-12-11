@@ -375,7 +375,7 @@ p + p {
 .offer-clarity-label,
 .demo-step-number {
   margin-bottom: 0.35rem;
-  color: var(--color-muted);
+  color: var(--hero-night);
   font-family: var(--font-mono);
   font-size: 0.62rem;
   text-transform: uppercase;
@@ -383,6 +383,7 @@ p + p {
 
 .offer-clarity-copy {
   margin-bottom: 0;
+  color: var(--hero-night);
   font-size: 0.76rem;
   line-height: 1.55;
 }
@@ -2378,192 +2379,8 @@ body > .site-header.wrap {
   }
 }
 
-/* Editorial product composition: product art stays in view beside the buying details. */
-.product-section-editorial,
-.product-section-express {
-  align-items: start;
-  grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
-  gap: clamp(1.75rem, 4.5vw, 5rem);
-  padding-block: clamp(2rem, 4vw, 3.5rem) 5rem;
-  overflow: visible;
-  background: var(--hero-paper);
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-visual,
-.product-section-express .product-visual {
-  position: sticky;
-  top: 7.5rem;
-  align-self: start;
-  border: 1px solid rgb(41 34 63 / 10%);
-  box-shadow: 12px 12px 0 var(--hero-canvas);
-}
-
-.product-section-editorial .product-information,
-.product-section-express .product-information {
-  align-self: start;
-  max-width: none;
-  margin: 0;
-  padding: clamp(1.25rem, 2.4vw, 2.5rem);
-  border: 1px solid rgb(41 34 63 / 12%);
-  border-left: 4px solid var(--hero-pop);
-  background: var(--hero-paper);
-  color: var(--hero-night);
-  box-shadow: 0 14px 36px rgb(41 34 63 / 9%);
-}
-
-.product-section-editorial .product-information h1,
-.product-section-express .product-information h1 {
-  max-width: 10ch;
-  margin-top: 0.9rem;
-  color: var(--hero-night);
-  font-size: clamp(3.2rem, 5.3vw, 5.2rem);
-  line-height: 0.99;
-  letter-spacing: -0.055em;
-}
-
-.product-section-editorial .eyebrow,
-.product-section-express .eyebrow {
-  color: var(--hero-night);
-}
-
-.product-section-editorial .status-dot,
-.product-section-express .status-dot {
-  background: var(--hero-pop);
-}
-
-.product-section-editorial .product-intro,
-.product-section-express .product-intro {
-  max-width: 34rem;
-  margin-top: 1rem;
-  color: var(--hero-night);
-  font-size: clamp(1.05rem, 1.55vw, 1.35rem);
-  line-height: 1.5;
-}
-
-.product-section-editorial .product-description,
-.product-section-express .product-description {
-  margin-top: 0.65rem;
-  color: rgb(41 34 63 / 72%);
-}
-
-.product-section-editorial .price-row,
-.product-section-express .price-row {
-  margin-block: 1.4rem 1.2rem;
-  border-color: rgb(41 34 63 / 18%);
-}
-
-.product-section-editorial .price-row .micro-label,
-.product-section-express .price-row .micro-label,
-.product-section-editorial .demo-disclaimer,
-.product-section-express .demo-disclaimer,
-.product-section-editorial .product-facts dt,
-.product-section-express .product-facts dt,
-.product-section-editorial .field-help,
-.product-section-express .field-help {
-  color: rgb(41 34 63 / 66%);
-}
-
-.product-section-editorial .offer-clarity,
-.product-section-express .offer-clarity {
-  border-color: rgb(41 34 63 / 15%);
-  background: #ffffff;
-}
-
-.product-section-editorial .offer-clarity-icon,
-.product-section-express .offer-clarity-icon,
-.product-section-editorial .offer-clarity-label,
-.product-section-express .offer-clarity-label {
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-form .size-option span,
-.product-section-express .product-form .size-option span {
-  border-color: rgb(41 34 63 / 22%);
-  background: #ffffff;
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-form .size-option input:checked + span,
-.product-section-express .product-form .size-option input:checked + span {
-  border-color: var(--hero-night);
-  background: var(--hero-night);
-  color: var(--hero-paper);
-}
-
-.product-section-editorial .button-primary,
-.product-section-express .button-primary {
-  border-color: var(--hero-night);
-  background: var(--hero-night);
-  color: var(--hero-paper);
-}
-
-.product-section-editorial .button-primary:hover,
-.product-section-express .button-primary:hover {
-  border-color: var(--hero-pop);
-  background: var(--hero-pop);
-  color: var(--hero-night);
-}
-
-.product-section-editorial .button-secondary,
-.product-section-express .button-secondary {
-  border-color: var(--hero-night);
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-facts div,
-.product-section-express .product-facts div {
-  border-color: rgb(41 34 63 / 16%);
-}
-
-@media (width <= 900px) {
-  .product-section-editorial,
-  .product-section-express {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
-    gap: 2rem;
-  }
-
-  .product-section-editorial .product-visual,
-  .product-section-express .product-visual {
-    top: 6.5rem;
-  }
-}
-
-@media (width <= 680px) {
-  .product-section-editorial,
-  .product-section-express {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.5rem;
-    padding: 1.5rem 1.25rem 3rem;
-  }
-
-  .product-section-editorial .product-visual,
-  .product-section-express .product-visual {
-    position: relative;
-    top: auto;
-    width: calc(100% - 0.75rem);
-    margin-inline: auto;
-  }
-
-  .product-section-editorial .product-information,
-  .product-section-express .product-information {
-    padding: 1.25rem;
-    border-top: 4px solid var(--hero-pop);
-    border-left: 1px solid rgb(41 34 63 / 12%);
-  }
-
-  .product-section-editorial .product-information h1,
-  .product-section-express .product-information h1 {
-    max-width: 12ch;
-    font-size: clamp(3rem, 11vw, 4.6rem);
-  }
-}
-
-
-
-/* Poster-first composition: a full-width shirt stage, then a separate buying desk. */
-.product-section-editorial,
-.product-section-express {
+/* Poster-first composition: a wide shirt stage above a separate buying desk. */
+#main .poster-first-product {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: clamp(1.5rem, 3vw, 2.5rem);
@@ -2572,15 +2389,13 @@ body > .site-header.wrap {
   color: var(--hero-night);
 }
 
-.product-section-editorial .product-visual,
-.product-section-express .product-visual {
+#main .poster-first-product > .product-visual {
   position: relative;
   top: auto;
   display: grid;
   min-height: clamp(30rem, 58vw, 48rem);
   grid-template-rows: auto 1fr auto;
-  justify-items: center;
-  align-items: center;
+  place-items: center;
   padding: clamp(1.25rem, 3vw, 2.5rem);
   overflow: hidden;
   border: 1px solid rgb(41 34 63 / 18%);
@@ -2588,18 +2403,15 @@ body > .site-header.wrap {
   box-shadow: 14px 14px 0 var(--hero-canvas);
 }
 
-.product-section-editorial .visual-label,
-.product-section-express .visual-label,
-.product-section-editorial .image-caption,
-.product-section-express .image-caption {
+#main .poster-first-product .visual-label,
+#main .poster-first-product .image-caption {
   position: relative;
   inset: auto;
   z-index: 2;
   width: 100%;
 }
 
-.product-section-editorial .shirt-image,
-.product-section-express .shirt-image {
+#main .poster-first-product .shirt-image {
   width: auto;
   height: auto;
   max-width: min(66%, 42rem);
@@ -2609,26 +2421,23 @@ body > .site-header.wrap {
   filter: drop-shadow(0 1.2rem 1.4rem rgb(41 34 63 / 20%));
 }
 
-.product-section-editorial .hero-sticker-signal,
-.product-section-express .hero-sticker-signal {
+#main .poster-first-product .hero-sticker-signal {
   top: 32%;
   left: clamp(1.5rem, 7vw, 7rem);
 }
 
-.product-section-editorial .hero-sticker-note,
-.product-section-express .hero-sticker-note {
+#main .poster-first-product .hero-sticker-note {
   right: clamp(1.5rem, 7vw, 7rem);
   bottom: 28%;
 }
 
-.product-section-editorial .hero-sticker-number,
-.product-section-express .hero-sticker-number {
+#main .poster-first-product .hero-sticker-number {
   right: clamp(1.5rem, 8vw, 8rem);
   bottom: 8rem;
+  color: var(--hero-night);
 }
 
-.product-section-editorial .product-information,
-.product-section-express .product-information {
+#main .poster-first-product .product-information {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(19rem, 0.95fr);
   grid-template-areas:
@@ -2642,8 +2451,7 @@ body > .site-header.wrap {
     "offer form"
     "disclaimer facts";
   align-items: start;
-  column-gap: clamp(2rem, 6vw, 7rem);
-  row-gap: 0.8rem;
+  gap: 0.8rem clamp(2rem, 6vw, 7rem);
   max-width: none;
   margin: 0;
   padding: clamp(1.5rem, 4vw, 4rem);
@@ -2654,10 +2462,12 @@ body > .site-header.wrap {
   box-shadow: 0 14px 36px rgb(41 34 63 / 8%);
 }
 
-.product-section-editorial .product-information > .eyebrow,
-.product-section-express .product-information > .eyebrow { grid-area: eyebrow; }
-.product-section-editorial .product-information > h1,
-.product-section-express .product-information > h1 {
+#main .poster-first-product .product-information > .eyebrow {
+  grid-area: eyebrow;
+  color: var(--hero-night);
+}
+
+#main .poster-first-product .product-information > h1 {
   grid-area: title;
   max-width: 11ch;
   margin: 0.15rem 0 0;
@@ -2666,8 +2476,8 @@ body > .site-header.wrap {
   line-height: 0.94;
   letter-spacing: -0.06em;
 }
-.product-section-editorial .product-information > .product-intro,
-.product-section-express .product-information > .product-intro {
+
+#main .poster-first-product .product-information > .product-intro {
   grid-area: intro;
   max-width: 38rem;
   margin: 0.3rem 0 0.8rem;
@@ -2675,33 +2485,41 @@ body > .site-header.wrap {
   font-size: clamp(1.15rem, 2vw, 1.7rem);
   line-height: 1.45;
 }
-.product-section-editorial .product-information > .design-choice-note,
-.product-section-express .product-information > .design-choice-note { grid-area: design; }
-.product-section-editorial .product-information > .hero-make-link,
-.product-section-express .product-information > .hero-make-link { grid-area: cta; justify-self: start; }
-.product-section-editorial .product-information > .product-description,
-.product-section-express .product-information > .product-description {
+
+#main .poster-first-product .product-information > .design-choice-note {
+  grid-area: design;
+}
+
+#main .poster-first-product .product-information > .hero-make-link {
+  grid-area: cta;
+  justify-self: start;
+  border-color: var(--hero-night);
+  background: var(--hero-night);
+  color: var(--hero-paper);
+}
+
+#main .poster-first-product .product-information > .product-description {
   grid-area: description;
   max-width: 38rem;
   margin: 0.5rem 0 0;
   color: rgb(41 34 63 / 72%);
 }
-.product-section-editorial .product-information > .price-row,
-.product-section-express .product-information > .price-row {
+
+#main .poster-first-product .product-information > .price-row {
   grid-area: price;
   width: 100%;
   margin: 0.8rem 0 0;
   border-color: rgb(41 34 63 / 18%);
 }
-.product-section-editorial .product-information > .offer-clarity,
-.product-section-express .product-information > .offer-clarity {
+
+#main .poster-first-product .product-information > .offer-clarity {
   grid-area: offer;
   margin: 0.2rem 0 0;
   border-color: rgb(41 34 63 / 15%);
   background: #fff;
 }
-.product-section-editorial .product-information > .product-form,
-.product-section-express .product-information > .product-form {
+
+#main .poster-first-product .product-information > .product-form {
   grid-area: form;
   width: 100%;
   align-self: start;
@@ -2710,76 +2528,101 @@ body > .site-header.wrap {
   border: 1px solid rgb(41 34 63 / 16%);
   background: #fff;
 }
-.product-section-editorial .product-information > .demo-disclaimer,
-.product-section-express .product-information > .demo-disclaimer {
+
+#main .poster-first-product .product-information > .demo-disclaimer {
   grid-area: disclaimer;
   align-self: start;
   margin: 0.7rem 0 0;
   color: rgb(41 34 63 / 68%);
 }
-.product-section-editorial .product-information > .product-facts,
-.product-section-express .product-information > .product-facts {
+
+#main .poster-first-product .product-information > .product-facts {
   grid-area: facts;
   margin: 0.7rem 0 0;
 }
-.product-section-editorial .product-information .eyebrow,
-.product-section-express .product-information .eyebrow { color: var(--hero-night); }
-.product-section-editorial .product-information .status-dot,
-.product-section-express .product-information .status-dot { background: var(--hero-pop); }
-.product-section-editorial .product-information .field-help,
-.product-section-express .product-information .field-help,
-.product-section-editorial .product-information .product-facts dt,
-.product-section-express .product-information .product-facts dt {
+
+#main .poster-first-product .product-information .status-dot {
+  background: var(--hero-pop);
+}
+
+#main .poster-first-product .product-information .field-help,
+#main .poster-first-product .product-information .offer-clarity-label,
+#main .poster-first-product .product-information .offer-clarity-copy,
+#main .poster-first-product .product-information .product-facts dt {
   color: rgb(41 34 63 / 66%);
 }
-.product-section-editorial .product-information .size-option span,
-.product-section-express .product-information .size-option span {
+
+#main .poster-first-product .product-information .size-option span {
   border-color: rgb(41 34 63 / 22%);
   background: var(--hero-paper);
   color: var(--hero-night);
 }
-.product-section-editorial .product-information .size-option input:checked + span,
-.product-section-express .product-information .size-option input:checked + span {
+
+#main
+  .poster-first-product
+  .product-information
+  .size-option
+  input:checked
+  + span {
   border-color: var(--hero-night);
   background: var(--hero-night);
   color: var(--hero-paper);
 }
-.product-section-editorial .product-information .button-primary,
-.product-section-express .product-information .button-primary {
+
+#main .poster-first-product .product-information .button-primary {
   border-color: var(--hero-night);
   background: var(--hero-night);
   color: var(--hero-paper);
 }
-.product-section-editorial .product-information .product-facts div,
-.product-section-express .product-information .product-facts div { border-color: rgb(41 34 63 / 16%); }
+
+#main .poster-first-product .product-information .product-facts div {
+  border-color: rgb(41 34 63 / 16%);
+}
 
 @media (width <= 760px) {
-  .product-section-editorial .product-visual,
-  .product-section-express .product-visual {
+  #main .poster-first-product > .product-visual {
     min-height: 31rem;
   }
-  .product-section-editorial .shirt-image,
-  .product-section-express .shirt-image {
+
+  #main .poster-first-product .shirt-image {
     max-width: 76%;
     max-height: 24rem;
   }
-  .product-section-editorial .product-information,
-  .product-section-express .product-information {
+
+  #main .poster-first-product .product-information {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-      "eyebrow" "title" "intro" "design" "cta" "description"
-      "price" "offer" "form" "disclaimer" "facts";
-    row-gap: 1rem;
+      "eyebrow"
+      "title"
+      "intro"
+      "design"
+      "cta"
+      "description"
+      "price"
+      "offer"
+      "form"
+      "disclaimer"
+      "facts";
+    gap: 1rem;
     padding: 1.25rem;
   }
-  .product-section-editorial .product-information > .product-form,
-  .product-section-express .product-information > .product-form {
+
+  #main .poster-first-product .product-information > .product-form {
     padding: 1rem;
   }
-  .product-section-editorial .hero-sticker-signal,
-  .product-section-express .hero-sticker-signal { top: 27%; left: 0.8rem; }
-  .product-section-editorial .hero-sticker-note,
-  .product-section-express .hero-sticker-note { right: 0.8rem; bottom: 22%; }
-  .product-section-editorial .hero-sticker-number,
-  .product-section-express .hero-sticker-number { right: 1rem; bottom: 5rem; }
+
+  #main .poster-first-product .hero-sticker-signal {
+    top: 27%;
+    left: 0.8rem;
+  }
+
+  #main .poster-first-product .hero-sticker-note {
+    right: 0.8rem;
+    bottom: 22%;
+  }
+
+  #main .poster-first-product .hero-sticker-number {
+    right: 1rem;
+    bottom: 5rem;
+  }
 }
