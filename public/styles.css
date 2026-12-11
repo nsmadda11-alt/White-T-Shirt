@@ -2655,7 +2655,9 @@ body > .site-header.wrap {
 }
 
 .product-section-editorial .product-information > .eyebrow,
-.product-section-express .product-information > .eyebrow { grid-area: eyebrow; }
+.product-section-express .product-information > .eyebrow {
+  grid-area: eyebrow;
+}
 .product-section-editorial .product-information > h1,
 .product-section-express .product-information > h1 {
   grid-area: title;
@@ -2676,9 +2678,13 @@ body > .site-header.wrap {
   line-height: 1.45;
 }
 .product-section-editorial .product-information > .design-choice-note,
-.product-section-express .product-information > .design-choice-note { grid-area: design; }
+.product-section-express .product-information > .design-choice-note {
+  grid-area: design;
+}
 .product-section-editorial .product-information > .hero-make-link,
-.product-section-express .product-information > .hero-make-link { grid-area: cta; justify-self: start; }
+.product-section-express .product-information > .hero-make-link {
+  grid-area: cta; justify-self: start;
+}
 .product-section-editorial .product-information > .product-description,
 .product-section-express .product-information > .product-description {
   grid-area: description;
@@ -2723,9 +2729,13 @@ body > .site-header.wrap {
   margin: 0.7rem 0 0;
 }
 .product-section-editorial .product-information .eyebrow,
-.product-section-express .product-information .eyebrow { color: var(--hero-night); }
+.product-section-express .product-information .eyebrow {
+  color: var(--hero-night);
+}
 .product-section-editorial .product-information .status-dot,
-.product-section-express .product-information .status-dot { background: var(--hero-pop); }
+.product-section-express .product-information .status-dot {
+  background: var(--hero-pop);
+}
 .product-section-editorial .product-information .field-help,
 .product-section-express .product-information .field-help,
 .product-section-editorial .product-information .product-facts dt,
@@ -2751,7 +2761,9 @@ body > .site-header.wrap {
   color: var(--hero-paper);
 }
 .product-section-editorial .product-information .product-facts div,
-.product-section-express .product-information .product-facts div { border-color: rgb(41 34 63 / 16%); }
+.product-section-express .product-information .product-facts div {
+  border-color: rgb(41 34 63 / 16%);
+}
 
 @media (width <= 760px) {
   .product-section-editorial .product-visual,
@@ -2777,9 +2789,15 @@ body > .site-header.wrap {
     padding: 1rem;
   }
   .product-section-editorial .hero-sticker-signal,
-  .product-section-express .hero-sticker-signal { top: 27%; left: 0.8rem; }
+  .product-section-express .hero-sticker-signal {
+  top: 27%; left: 0.8rem;
+}
   .product-section-editorial .hero-sticker-note,
-  .product-section-express .hero-sticker-note { right: 0.8rem; bottom: 22%; }
+  .product-section-express .hero-sticker-note {
+  right: 0.8rem; bottom: 22%;
+}
   .product-section-editorial .hero-sticker-number,
-  .product-section-express .hero-sticker-number { right: 1rem; bottom: 5rem; }
+  .product-section-express .hero-sticker-number {
+  right: 1rem; bottom: 5rem;
+}
 }
