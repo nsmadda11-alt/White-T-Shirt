@@ -2619,3 +2619,30 @@ body > .site-header.wrap {
     bottom: 5rem;
   }
 }
+
+/* Keep accent details readable on the new light buying desk. */
+#main .product-section-editorial .hero-sticker-number,
+#main .product-section-express .hero-sticker-number {
+  color: var(--hero-night);
+}
+
+#main .product-section-editorial .hero-make-link,
+#main .product-section-express .hero-make-link {
+  border-color: var(--hero-night);
+  background: var(--hero-night);
+  color: var(--hero-paper);
+}
+
+#main .product-section-editorial .hero-make-link:hover,
+#main .product-section-express .hero-make-link:hover {
+  border-color: var(--hero-pop);
+  background: var(--hero-pop);
+  color: var(--hero-night);
+}
+
+#main .product-section-editorial .offer-clarity-label,
+#main .product-section-express .offer-clarity-label,
+#main .product-section-editorial .offer-clarity-copy,
+#main .product-section-express .offer-clarity-copy {
+  color: var(--hero-night);
+}
