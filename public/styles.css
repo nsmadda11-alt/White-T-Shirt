@@ -2724,12 +2724,14 @@ body > .site-header.wrap {
   background: var(--hero-paper);
   color: var(--hero-night);
 }
-#main .poster-first-product
+#main
+  .poster-first-product
   .product-information
   .size-option
   input:checked
   + span,
-#main .poster-first-product
+#main
+  .poster-first-product
   .product-information
   .size-option
   input:checked
