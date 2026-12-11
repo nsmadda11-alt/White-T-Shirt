@@ -2552,7 +2552,12 @@ body > .site-header.wrap {
   color: var(--hero-night);
 }
 
-#main .poster-first-product .product-information .size-option input:checked + span {
+#main
+  .poster-first-product
+  .product-information
+  .size-option
+  input:checked
+  + span {
   border-color: var(--hero-night);
   background: var(--hero-night);
   color: var(--hero-paper);
