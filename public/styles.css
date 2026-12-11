@@ -2560,7 +2560,6 @@ body > .site-header.wrap {
 }
 
 /* Poster-first composition: a full-width shirt stage, then a separate buying desk. */
-#main .poster-first-product,
 #main .poster-first-product {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -2570,7 +2569,6 @@ body > .site-header.wrap {
   color: var(--hero-night);
 }
 
-#main .poster-first-product .product-visual,
 #main .poster-first-product .product-visual {
   position: relative;
   top: auto;
@@ -2588,7 +2586,6 @@ body > .site-header.wrap {
 
 #main .poster-first-product .visual-label,
 #main .poster-first-product .visual-label,
-#main .poster-first-product .image-caption,
 #main .poster-first-product .image-caption {
   position: relative;
   inset: auto;
@@ -2596,7 +2593,6 @@ body > .site-header.wrap {
   width: 100%;
 }
 
-#main .poster-first-product .shirt-image,
 #main .poster-first-product .shirt-image {
   width: auto;
   height: auto;
@@ -2607,25 +2603,21 @@ body > .site-header.wrap {
   filter: drop-shadow(0 1.2rem 1.4rem rgb(41 34 63 / 20%));
 }
 
-#main .poster-first-product .hero-sticker-signal,
 #main .poster-first-product .hero-sticker-signal {
   top: 32%;
   left: clamp(1.5rem, 7vw, 7rem);
 }
 
-#main .poster-first-product .hero-sticker-note,
 #main .poster-first-product .hero-sticker-note {
   right: clamp(1.5rem, 7vw, 7rem);
   bottom: 28%;
 }
 
-#main .poster-first-product .hero-sticker-number,
 #main .poster-first-product .hero-sticker-number {
   right: clamp(1.5rem, 8vw, 8rem);
   bottom: 8rem;
 }
 
-#main .poster-first-product .product-information,
 #main .poster-first-product .product-information {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(19rem, 0.95fr);
@@ -2652,11 +2644,9 @@ body > .site-header.wrap {
   box-shadow: 0 14px 36px rgb(41 34 63 / 8%);
 }
 
-#main .poster-first-product .product-information > .eyebrow,
 #main .poster-first-product .product-information > .eyebrow {
   grid-area: eyebrow;
 }
-#main .poster-first-product .product-information > h1,
 #main .poster-first-product .product-information > h1 {
   grid-area: title;
   max-width: 11ch;
@@ -2666,7 +2656,6 @@ body > .site-header.wrap {
   line-height: 0.94;
   letter-spacing: -0.06em;
 }
-#main .poster-first-product .product-information > .product-intro,
 #main .poster-first-product .product-information > .product-intro {
   grid-area: intro;
   max-width: 38rem;
@@ -2675,37 +2664,31 @@ body > .site-header.wrap {
   font-size: clamp(1.15rem, 2vw, 1.7rem);
   line-height: 1.45;
 }
-#main .poster-first-product .product-information > .design-choice-note,
 #main .poster-first-product .product-information > .design-choice-note {
   grid-area: design;
 }
-#main .poster-first-product .product-information > .hero-make-link,
 #main .poster-first-product .product-information > .hero-make-link {
   grid-area: cta;
   justify-self: start;
 }
-#main .poster-first-product .product-information > .product-description,
 #main .poster-first-product .product-information > .product-description {
   grid-area: description;
   max-width: 38rem;
   margin: 0.5rem 0 0;
   color: rgb(41 34 63 / 72%);
 }
-#main .poster-first-product .product-information > .price-row,
 #main .poster-first-product .product-information > .price-row {
   grid-area: price;
   width: 100%;
   margin: 0.8rem 0 0;
   border-color: rgb(41 34 63 / 18%);
 }
-#main .poster-first-product .product-information > .offer-clarity,
 #main .poster-first-product .product-information > .offer-clarity {
   grid-area: offer;
   margin: 0.2rem 0 0;
   border-color: rgb(41 34 63 / 15%);
   background: #fff;
 }
-#main .poster-first-product .product-information > .product-form,
 #main .poster-first-product .product-information > .product-form {
   grid-area: form;
   width: 100%;
@@ -2715,33 +2698,27 @@ body > .site-header.wrap {
   border: 1px solid rgb(41 34 63 / 16%);
   background: #fff;
 }
-#main .poster-first-product .product-information > .demo-disclaimer,
 #main .poster-first-product .product-information > .demo-disclaimer {
   grid-area: disclaimer;
   align-self: start;
   margin: 0.7rem 0 0;
   color: rgb(41 34 63 / 68%);
 }
-#main .poster-first-product .product-information > .product-facts,
 #main .poster-first-product .product-information > .product-facts {
   grid-area: facts;
   margin: 0.7rem 0 0;
 }
-#main .poster-first-product .product-information .eyebrow,
 #main .poster-first-product .product-information .eyebrow {
   color: var(--hero-night);
 }
-#main .poster-first-product .product-information .status-dot,
 #main .poster-first-product .product-information .status-dot {
   background: var(--hero-pop);
 }
 #main .poster-first-product .product-information .field-help,
 #main .poster-first-product .product-information .field-help,
-#main .poster-first-product .product-information .product-facts dt,
 #main .poster-first-product .product-information .product-facts dt {
   color: rgb(41 34 63 / 66%);
 }
-#main .poster-first-product .product-information .size-option span,
 #main .poster-first-product .product-information .size-option span {
   border-color: rgb(41 34 63 / 22%);
   background: var(--hero-paper);
@@ -2761,28 +2738,23 @@ body > .site-header.wrap {
   background: var(--hero-night);
   color: var(--hero-paper);
 }
-#main .poster-first-product .product-information .button-primary,
 #main .poster-first-product .product-information .button-primary {
   border-color: var(--hero-night);
   background: var(--hero-night);
   color: var(--hero-paper);
 }
-#main .poster-first-product .product-information .product-facts div,
 #main .poster-first-product .product-information .product-facts div {
   border-color: rgb(41 34 63 / 16%);
 }
 
 @media (width <= 760px) {
-  #main .poster-first-product .product-visual,
   #main .poster-first-product .product-visual {
     min-height: 31rem;
   }
-  #main .poster-first-product .shirt-image,
   #main .poster-first-product .shirt-image {
     max-width: 76%;
     max-height: 24rem;
   }
-  #main .poster-first-product .product-information,
   #main .poster-first-product .product-information {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
@@ -2800,21 +2772,17 @@ body > .site-header.wrap {
     row-gap: 1rem;
     padding: 1.25rem;
   }
-  #main .poster-first-product .product-information > .product-form,
   #main .poster-first-product .product-information > .product-form {
     padding: 1rem;
   }
-  #main .poster-first-product .hero-sticker-signal,
   #main .poster-first-product .hero-sticker-signal {
     top: 27%;
     left: 0.8rem;
   }
-  #main .poster-first-product .hero-sticker-note,
   #main .poster-first-product .hero-sticker-note {
     right: 0.8rem;
     bottom: 22%;
   }
-  #main .poster-first-product .hero-sticker-number,
   #main .poster-first-product .hero-sticker-number {
     right: 1rem;
     bottom: 5rem;
