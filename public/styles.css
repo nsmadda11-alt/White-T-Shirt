@@ -2631,16 +2631,16 @@ body > .site-header.wrap {
 .product-section-express .product-information {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(19rem, 0.95fr);
-  grid-template-areas:;
-  "eyebrow form";
-  "title form";
-  "intro form";
-  "design form";
-  "cta form";
-  "description form";
-  "price form";
-  "offer form";
-  "disclaimer facts";
+  grid-template-areas:
+    "eyebrow form"
+    "title form"
+    "intro form"
+    "design form"
+    "cta form"
+    "description form"
+    "price form"
+    "offer form"
+    "disclaimer facts";
   align-items: start;
   column-gap: clamp(2rem, 6vw, 7rem);
   row-gap: 0.8rem;
