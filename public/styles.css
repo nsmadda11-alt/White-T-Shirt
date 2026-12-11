@@ -375,7 +375,7 @@ p + p {
 .offer-clarity-label,
 .demo-step-number {
   margin-bottom: 0.35rem;
-  color: var(--color-muted);
+  color: var(--hero-night);
   font-family: var(--font-mono);
   font-size: 0.62rem;
   text-transform: uppercase;
@@ -383,6 +383,7 @@ p + p {
 
 .offer-clarity-copy {
   margin-bottom: 0;
+  color: var(--hero-night);
   font-size: 0.76rem;
   line-height: 1.55;
 }
@@ -2433,6 +2434,7 @@ body > .site-header.wrap {
 #main .poster-first-product .hero-sticker-number {
   right: clamp(1.5rem, 8vw, 8rem);
   bottom: 8rem;
+  color: var(--hero-night);
 }
 
 #main .poster-first-product .product-information {
@@ -2491,6 +2493,9 @@ body > .site-header.wrap {
 #main .poster-first-product .product-information > .hero-make-link {
   grid-area: cta;
   justify-self: start;
+  border-color: var(--hero-night);
+  background: var(--hero-night);
+  color: var(--hero-paper);
 }
 
 #main .poster-first-product .product-information > .product-description {
@@ -2620,24 +2625,3 @@ body > .site-header.wrap {
   }
 }
 
-/* Keep accent details readable on the new light buying desk. */
-#main .poster-first-product .hero-sticker-number {
-  color: var(--hero-night);
-}
-
-#main .poster-first-product .product-information > .hero-make-link {
-  border-color: var(--hero-night);
-  background: var(--hero-night);
-  color: var(--hero-paper);
-}
-
-#main .poster-first-product .product-information > .hero-make-link:hover {
-  border-color: var(--hero-pop);
-  background: var(--hero-pop);
-  color: var(--hero-night);
-}
-
-#main .poster-first-product .offer-clarity-label,
-#main .poster-first-product .offer-clarity-copy {
-  color: var(--hero-night);
-}
