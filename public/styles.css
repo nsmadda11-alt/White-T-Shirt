@@ -2559,8 +2559,6 @@ body > .site-header.wrap {
   }
 }
 
-
-
 /* Poster-first composition: a full-width shirt stage, then a separate buying desk. */
 .product-section-editorial,
 .product-section-express {
@@ -2749,8 +2747,16 @@ body > .site-header.wrap {
   background: var(--hero-paper);
   color: var(--hero-night);
 }
-.product-section-editorial .product-information .size-option input:checked + span,
-.product-section-express .product-information .size-option input:checked + span {
+.product-section-editorial
+  .product-information
+  .size-option
+  input:checked
+  + span,
+.product-section-express
+  .product-information
+  .size-option
+  input:checked
+  + span {
   border-color: var(--hero-night);
   background: var(--hero-night);
   color: var(--hero-paper);
