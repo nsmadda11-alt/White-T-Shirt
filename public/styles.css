@@ -2546,6 +2546,8 @@ body > .site-header.wrap {
 }
 
 #main .poster-first-product .product-information .field-help,
+#main .poster-first-product .product-information .offer-clarity-label,
+#main .poster-first-product .product-information .offer-clarity-copy,
 #main .poster-first-product .product-information .product-facts dt {
   color: rgb(41 34 63 / 66%);
 }
