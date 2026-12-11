@@ -2378,187 +2378,6 @@ body > .site-header.wrap {
   }
 }
 
-/* Editorial product composition: product art stays in view beside the buying details. */
-.product-section-editorial,
-.product-section-express {
-  align-items: start;
-  grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
-  gap: clamp(1.75rem, 4.5vw, 5rem);
-  padding-block: clamp(2rem, 4vw, 3.5rem) 5rem;
-  overflow: visible;
-  background: var(--hero-paper);
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-visual,
-.product-section-express .product-visual {
-  position: sticky;
-  top: 7.5rem;
-  align-self: start;
-  border: 1px solid rgb(41 34 63 / 10%);
-  box-shadow: 12px 12px 0 var(--hero-canvas);
-}
-
-.product-section-editorial .product-information,
-.product-section-express .product-information {
-  align-self: start;
-  max-width: none;
-  margin: 0;
-  padding: clamp(1.25rem, 2.4vw, 2.5rem);
-  border: 1px solid rgb(41 34 63 / 12%);
-  border-left: 4px solid var(--hero-pop);
-  background: var(--hero-paper);
-  color: var(--hero-night);
-  box-shadow: 0 14px 36px rgb(41 34 63 / 9%);
-}
-
-.product-section-editorial .product-information h1,
-.product-section-express .product-information h1 {
-  max-width: 10ch;
-  margin-top: 0.9rem;
-  color: var(--hero-night);
-  font-size: clamp(3.2rem, 5.3vw, 5.2rem);
-  line-height: 0.99;
-  letter-spacing: -0.055em;
-}
-
-.product-section-editorial .eyebrow,
-.product-section-express .eyebrow {
-  color: var(--hero-night);
-}
-
-.product-section-editorial .status-dot,
-.product-section-express .status-dot {
-  background: var(--hero-pop);
-}
-
-.product-section-editorial .product-intro,
-.product-section-express .product-intro {
-  max-width: 34rem;
-  margin-top: 1rem;
-  color: var(--hero-night);
-  font-size: clamp(1.05rem, 1.55vw, 1.35rem);
-  line-height: 1.5;
-}
-
-.product-section-editorial .product-description,
-.product-section-express .product-description {
-  margin-top: 0.65rem;
-  color: rgb(41 34 63 / 72%);
-}
-
-.product-section-editorial .price-row,
-.product-section-express .price-row {
-  margin-block: 1.4rem 1.2rem;
-  border-color: rgb(41 34 63 / 18%);
-}
-
-.product-section-editorial .price-row .micro-label,
-.product-section-express .price-row .micro-label,
-.product-section-editorial .demo-disclaimer,
-.product-section-express .demo-disclaimer,
-.product-section-editorial .product-facts dt,
-.product-section-express .product-facts dt,
-.product-section-editorial .field-help,
-.product-section-express .field-help {
-  color: rgb(41 34 63 / 66%);
-}
-
-.product-section-editorial .offer-clarity,
-.product-section-express .offer-clarity {
-  border-color: rgb(41 34 63 / 15%);
-  background: #ffffff;
-}
-
-.product-section-editorial .offer-clarity-icon,
-.product-section-express .offer-clarity-icon,
-.product-section-editorial .offer-clarity-label,
-.product-section-express .offer-clarity-label {
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-form .size-option span,
-.product-section-express .product-form .size-option span {
-  border-color: rgb(41 34 63 / 22%);
-  background: #ffffff;
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-form .size-option input:checked + span,
-.product-section-express .product-form .size-option input:checked + span {
-  border-color: var(--hero-night);
-  background: var(--hero-night);
-  color: var(--hero-paper);
-}
-
-.product-section-editorial .button-primary,
-.product-section-express .button-primary {
-  border-color: var(--hero-night);
-  background: var(--hero-night);
-  color: var(--hero-paper);
-}
-
-.product-section-editorial .button-primary:hover,
-.product-section-express .button-primary:hover {
-  border-color: var(--hero-pop);
-  background: var(--hero-pop);
-  color: var(--hero-night);
-}
-
-.product-section-editorial .button-secondary,
-.product-section-express .button-secondary {
-  border-color: var(--hero-night);
-  color: var(--hero-night);
-}
-
-.product-section-editorial .product-facts div,
-.product-section-express .product-facts div {
-  border-color: rgb(41 34 63 / 16%);
-}
-
-@media (width <= 900px) {
-  .product-section-editorial,
-  .product-section-express {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
-    gap: 2rem;
-  }
-
-  .product-section-editorial .product-visual,
-  .product-section-express .product-visual {
-    top: 6.5rem;
-  }
-}
-
-@media (width <= 680px) {
-  .product-section-editorial,
-  .product-section-express {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.5rem;
-    padding: 1.5rem 1.25rem 3rem;
-  }
-
-  .product-section-editorial .product-visual,
-  .product-section-express .product-visual {
-    position: relative;
-    top: auto;
-    width: calc(100% - 0.75rem);
-    margin-inline: auto;
-  }
-
-  .product-section-editorial .product-information,
-  .product-section-express .product-information {
-    padding: 1.25rem;
-    border-top: 4px solid var(--hero-pop);
-    border-left: 1px solid rgb(41 34 63 / 12%);
-  }
-
-  .product-section-editorial .product-information h1,
-  .product-section-express .product-information h1 {
-    max-width: 12ch;
-    font-size: clamp(3rem, 11vw, 4.6rem);
-  }
-}
-
 /* Poster-first composition: a full-width shirt stage, then a separate buying desk. */
 #main .poster-first-product {
   display: grid;
@@ -2584,9 +2403,12 @@ body > .site-header.wrap {
   box-shadow: 14px 14px 0 var(--hero-canvas);
 }
 
-#main .poster-first-product .visual-label,
-#main .poster-first-product .visual-label,
-#main .poster-first-product .image-caption {
+#main
+  .poster-first-product
+  .visual-label$2
+  #main
+  .poster-first-product
+  .image-caption {
   position: relative;
   inset: auto;
   z-index: 2;
@@ -2714,9 +2536,15 @@ body > .site-header.wrap {
 #main .poster-first-product .product-information .status-dot {
   background: var(--hero-pop);
 }
-#main .poster-first-product .product-information .field-help,
-#main .poster-first-product .product-information .field-help,
-#main .poster-first-product .product-information .product-facts dt {
+#main
+  .poster-first-product
+  .product-information
+  .field-help$2
+  #main
+  .poster-first-product
+  .product-information
+  .product-facts
+  dt {
   color: rgb(41 34 63 / 66%);
 }
 #main .poster-first-product .product-information .size-option span {
